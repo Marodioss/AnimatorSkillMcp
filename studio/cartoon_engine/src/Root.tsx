@@ -6,10 +6,28 @@ import { ToastComicShort, TOAST_FRAMES } from "./videos/toast/ToastComic";
 import { ToastRubberHoseShort } from "./videos/toast/ToastRubberHose";
 import { ToastKurzgesagtShort } from "./videos/toast/ToastKurzgesagt";
 import { ImadEpisode1Short, IMAD_EP1_FRAMES } from "./videos/imad/ImadEpisode1";
+import { ArabastanEpisode, ARABASTAN_FRAMES } from "./videos/arabastan/ArabastanEpisode";
+import { RigTestShort, RIG_TEST_FRAMES } from "./videos/arabastan/RigTest";
 
 export const Root: React.FC = () => {
   return (
     <>
+      <Composition
+        id="RigTestShort"
+        component={RigTestShort}
+        durationInFrames={RIG_TEST_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ArabastanEp01Short"
+        component={ArabastanEpisode}
+        durationInFrames={ARABASTAN_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="ImadEpisode1Short"
         component={ImadEpisode1Short}

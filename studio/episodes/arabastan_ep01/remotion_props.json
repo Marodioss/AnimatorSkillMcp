@@ -1,0 +1,4269 @@
+{
+  "words": [
+    {
+      "w": "I",
+      "raw": "I",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 0.328,
+      "e": 0.368,
+      "f_start": 10,
+      "f_end": 11,
+      "viseme": "e"
+    },
+    {
+      "w": "love",
+      "raw": "love",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 0.386,
+      "e": 0.578,
+      "f_start": 12,
+      "f_end": 17,
+      "viseme": "o"
+    },
+    {
+      "w": "you.",
+      "raw": "you.",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 0.638,
+      "e": 0.868,
+      "f_start": 19,
+      "f_end": 26,
+      "viseme": "u"
+    },
+    {
+      "w": "Forgive",
+      "raw": "Forgive",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 1.468,
+      "e": 2.018,
+      "f_start": 44,
+      "f_end": 61,
+      "viseme": "fv"
+    },
+    {
+      "w": "me.",
+      "raw": "me.",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 2.125,
+      "e": 2.483,
+      "f_start": 64,
+      "f_end": 74,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Zayna,",
+      "raw": "Zayna,",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 2.792,
+      "e": 3.186,
+      "f_start": 84,
+      "f_end": 96,
+      "viseme": "ai"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 3.576,
+      "e": 3.696,
+      "f_start": 107,
+      "f_end": 111,
+      "viseme": "ai"
+    },
+    {
+      "w": "highland",
+      "raw": "highland",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 3.76,
+      "e": 4.256,
+      "f_start": 113,
+      "f_end": 128,
+      "viseme": "e"
+    },
+    {
+      "w": "sorceress,",
+      "raw": "sorceress,",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 4.336,
+      "e": 5.056,
+      "f_start": 130,
+      "f_end": 152,
+      "viseme": "o"
+    },
+    {
+      "w": "hunts",
+      "raw": "hunts",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.123,
+      "e": 5.456,
+      "f_start": 154,
+      "f_end": 164,
+      "viseme": "u"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.496,
+      "e": 5.616,
+      "f_start": 165,
+      "f_end": 168,
+      "viseme": "e"
+    },
+    {
+      "w": "father's",
+      "raw": "father's",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.673,
+      "e": 6.096,
+      "f_start": 170,
+      "f_end": 183,
+      "viseme": "fv"
+    },
+    {
+      "w": "killer.",
+      "raw": "killer.",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 6.153,
+      "e": 6.576,
+      "f_start": 185,
+      "f_end": 197,
+      "viseme": "e"
+    },
+    {
+      "w": "Love",
+      "raw": "Love",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 6.752,
+      "e": 7.456,
+      "f_start": 203,
+      "f_end": 224,
+      "viseme": "o"
+    },
+    {
+      "w": "may",
+      "raw": "may",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 7.516,
+      "e": 7.696,
+      "f_start": 225,
+      "f_end": 231,
+      "viseme": "mbp"
+    },
+    {
+      "w": "ruin",
+      "raw": "ruin",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 7.792,
+      "e": 8.176,
+      "f_start": 234,
+      "f_end": 245,
+      "viseme": "u"
+    },
+    {
+      "w": "everything.",
+      "raw": "everything.",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 8.227,
+      "e": 8.896,
+      "f_start": 247,
+      "f_end": 267,
+      "viseme": "e"
+    },
+    {
+      "w": "On",
+      "raw": "On",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 9.037,
+      "e": 9.197,
+      "f_start": 271,
+      "f_end": 276,
+      "viseme": "o"
+    },
+    {
+      "w": "Mount",
+      "raw": "Mount",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 9.25,
+      "e": 9.517,
+      "f_start": 278,
+      "f_end": 286,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Sulaym,",
+      "raw": "Sulaym,",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 9.597,
+      "e": 10.127,
+      "f_start": 288,
+      "f_end": 304,
+      "viseme": "u"
+    },
+    {
+      "w": "she",
+      "raw": "she",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 10.377,
+      "e": 10.557,
+      "f_start": 311,
+      "f_end": 317,
+      "viseme": "e"
+    },
+    {
+      "w": "hunts",
+      "raw": "hunts",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 10.624,
+      "e": 10.957,
+      "f_start": 319,
+      "f_end": 329,
+      "viseme": "u"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 10.997,
+      "e": 11.117,
+      "f_start": 330,
+      "f_end": 334,
+      "viseme": "e"
+    },
+    {
+      "w": "hidden",
+      "raw": "hidden",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 11.174,
+      "e": 11.517,
+      "f_start": 335,
+      "f_end": 346,
+      "viseme": "e"
+    },
+    {
+      "w": "Grand",
+      "raw": "Grand",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 11.624,
+      "e": 12.157,
+      "f_start": 349,
+      "f_end": 365,
+      "viseme": "ai"
+    },
+    {
+      "w": "Archmage.",
+      "raw": "Archmage.",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 12.221,
+      "e": 13.007,
+      "f_start": 367,
+      "f_end": 390,
+      "viseme": "e"
+    },
+    {
+      "w": "Where",
+      "raw": "Where",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.434,
+      "e": 13.484,
+      "f_start": 403,
+      "f_end": 405,
+      "viseme": "wq"
+    },
+    {
+      "w": "is",
+      "raw": "is",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.564,
+      "e": 13.724,
+      "f_start": 407,
+      "f_end": 412,
+      "viseme": "e"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.756,
+      "e": 13.884,
+      "f_start": 413,
+      "f_end": 417,
+      "viseme": "u"
+    },
+    {
+      "w": "Archmage?",
+      "raw": "Archmage?",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.964,
+      "e": 14.814,
+      "f_start": 419,
+      "f_end": 444,
+      "viseme": "e"
+    },
+    {
+      "w": "Bring",
+      "raw": "Bring",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 15.044,
+      "e": 15.244,
+      "f_start": 451,
+      "f_end": 457,
+      "viseme": "mbp"
+    },
+    {
+      "w": "him",
+      "raw": "him",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 15.324,
+      "e": 15.564,
+      "f_start": 460,
+      "f_end": 467,
+      "viseme": "e"
+    },
+    {
+      "w": "out!",
+      "raw": "out!",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 15.704,
+      "e": 16.204,
+      "f_start": 471,
+      "f_end": 486,
+      "viseme": "u"
+    },
+    {
+      "w": "Throw",
+      "raw": "Throw",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "s": 16.626,
+      "e": 16.693,
+      "f_start": 499,
+      "f_end": 501,
+      "viseme": "o"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "s": 16.793,
+      "e": 17.093,
+      "f_start": 504,
+      "f_end": 513,
+      "viseme": "e"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "s": 17.173,
+      "e": 17.333,
+      "f_start": 515,
+      "f_end": 520,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "s": 17.353,
+      "e": 17.413,
+      "f_start": 521,
+      "f_end": 522,
+      "viseme": "e"
+    },
+    {
+      "w": "wolves.",
+      "raw": "wolves.",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "s": 17.539,
+      "e": 18.343,
+      "f_start": 526,
+      "f_end": 550,
+      "viseme": "wq"
+    },
+    {
+      "w": "Malik,",
+      "raw": "Malik,",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 18.512,
+      "e": 19.152,
+      "f_start": 555,
+      "f_end": 575,
+      "viseme": "mbp"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 19.232,
+      "e": 19.312,
+      "f_start": 577,
+      "f_end": 579,
+      "viseme": "ai"
+    },
+    {
+      "w": "gentle",
+      "raw": "gentle",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 19.369,
+      "e": 19.712,
+      "f_start": 581,
+      "f_end": 591,
+      "viseme": "e"
+    },
+    {
+      "w": "shepherd,",
+      "raw": "shepherd,",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 19.774,
+      "e": 20.432,
+      "f_start": 593,
+      "f_end": 613,
+      "viseme": "e"
+    },
+    {
+      "w": "drives",
+      "raw": "drives",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 20.501,
+      "e": 20.912,
+      "f_start": 615,
+      "f_end": 627,
+      "viseme": "e"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 20.952,
+      "e": 21.072,
+      "f_start": 629,
+      "f_end": 632,
+      "viseme": "e"
+    },
+    {
+      "w": "wolves",
+      "raw": "wolves",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.129,
+      "e": 21.472,
+      "f_start": 634,
+      "f_end": 644,
+      "viseme": "wq"
+    },
+    {
+      "w": "off",
+      "raw": "off",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.572,
+      "e": 21.872,
+      "f_start": 647,
+      "f_end": 656,
+      "viseme": "o"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.932,
+      "e": 22.112,
+      "f_start": 658,
+      "f_end": 663,
+      "viseme": "ai"
+    },
+    {
+      "w": "carries",
+      "raw": "carries",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.172,
+      "e": 22.592,
+      "f_start": 665,
+      "f_end": 678,
+      "viseme": "e"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.632,
+      "e": 22.752,
+      "f_start": 679,
+      "f_end": 683,
+      "viseme": "e"
+    },
+    {
+      "w": "home.",
+      "raw": "home.",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.832,
+      "e": 23.202,
+      "f_start": 685,
+      "f_end": 696,
+      "viseme": "o"
+    },
+    {
+      "w": "Tend",
+      "raw": "Tend",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 23.39,
+      "e": 23.56,
+      "f_start": 702,
+      "f_end": 707,
+      "viseme": "e"
+    },
+    {
+      "w": "my",
+      "raw": "my",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 23.64,
+      "e": 23.8,
+      "f_start": 709,
+      "f_end": 714,
+      "viseme": "mbp"
+    },
+    {
+      "w": "flock",
+      "raw": "flock",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 23.867,
+      "e": 24.2,
+      "f_start": 716,
+      "f_end": 726,
+      "viseme": "fv"
+    },
+    {
+      "w": "five",
+      "raw": "five",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 24.264,
+      "e": 24.52,
+      "f_start": 728,
+      "f_end": 736,
+      "viseme": "fv"
+    },
+    {
+      "w": "years,",
+      "raw": "years,",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 24.587,
+      "e": 24.97,
+      "f_start": 738,
+      "f_end": 749,
+      "viseme": "e"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 25.28,
+      "e": 25.4,
+      "f_start": 758,
+      "f_end": 762,
+      "viseme": "ai"
+    },
+    {
+      "w": "I'll",
+      "raw": "I'll",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 25.44,
+      "e": 25.56,
+      "f_start": 763,
+      "f_end": 767,
+      "viseme": "e"
+    },
+    {
+      "w": "lead",
+      "raw": "lead",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 25.608,
+      "e": 25.8,
+      "f_start": 768,
+      "f_end": 774,
+      "viseme": "e"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 25.84,
+      "e": 25.96,
+      "f_start": 775,
+      "f_end": 779,
+      "viseme": "u"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 26.013,
+      "e": 26.12,
+      "f_start": 780,
+      "f_end": 784,
+      "viseme": "o"
+    },
+    {
+      "w": "him.",
+      "raw": "him.",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 26.16,
+      "e": 26.36,
+      "f_start": 785,
+      "f_end": 791,
+      "viseme": "e"
+    },
+    {
+      "w": "Five",
+      "raw": "Five",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 26.749,
+      "e": 26.834,
+      "f_start": 802,
+      "f_end": 805,
+      "viseme": "fv"
+    },
+    {
+      "w": "years.",
+      "raw": "years.",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 26.941,
+      "e": 27.524,
+      "f_start": 808,
+      "f_end": 826,
+      "viseme": "e"
+    },
+    {
+      "w": "Then",
+      "raw": "Then",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 27.762,
+      "e": 27.954,
+      "f_start": 833,
+      "f_end": 839,
+      "viseme": "e"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 27.994,
+      "e": 28.114,
+      "f_start": 840,
+      "f_end": 843,
+      "viseme": "e"
+    },
+    {
+      "w": "Archmage",
+      "raw": "Archmage",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 28.21,
+      "e": 28.994,
+      "f_start": 846,
+      "f_end": 870,
+      "viseme": "e"
+    },
+    {
+      "w": "dies.",
+      "raw": "dies.",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 29.138,
+      "e": 29.714,
+      "f_start": 874,
+      "f_end": 891,
+      "viseme": "e"
+    },
+    {
+      "w": "By",
+      "raw": "By",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 29.803,
+      "e": 29.963,
+      "f_start": 894,
+      "f_end": 899,
+      "viseme": "mbp"
+    },
+    {
+      "w": "year",
+      "raw": "year",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 30.011,
+      "e": 30.203,
+      "f_start": 900,
+      "f_end": 906,
+      "viseme": "e"
+    },
+    {
+      "w": "four,",
+      "raw": "four,",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 30.283,
+      "e": 30.653,
+      "f_start": 908,
+      "f_end": 920,
+      "viseme": "fv"
+    },
+    {
+      "w": "she's",
+      "raw": "she's",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 30.983,
+      "e": 31.243,
+      "f_start": 929,
+      "f_end": 937,
+      "viseme": "e"
+    },
+    {
+      "w": "his",
+      "raw": "his",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 31.303,
+      "e": 31.483,
+      "f_start": 939,
+      "f_end": 944,
+      "viseme": "e"
+    },
+    {
+      "w": "wife.",
+      "raw": "wife.",
+      "seg": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 31.563,
+      "e": 31.933,
+      "f_start": 947,
+      "f_end": 958,
+      "viseme": "wq"
+    },
+    {
+      "w": "Malik?",
+      "raw": "Malik?",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 32.683,
+      "e": 32.883,
+      "f_start": 980,
+      "f_end": 986,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Your",
+      "raw": "Your",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 32.979,
+      "e": 33.363,
+      "f_start": 989,
+      "f_end": 1001,
+      "viseme": "u"
+    },
+    {
+      "w": "side",
+      "raw": "side",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 33.411,
+      "e": 33.603,
+      "f_start": 1002,
+      "f_end": 1008,
+      "viseme": "e"
+    },
+    {
+      "w": "of",
+      "raw": "of",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 33.63,
+      "e": 33.683,
+      "f_start": 1009,
+      "f_end": 1010,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 33.703,
+      "e": 33.763,
+      "f_start": 1011,
+      "f_end": 1013,
+      "viseme": "e"
+    },
+    {
+      "w": "bed",
+      "raw": "bed",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 33.843,
+      "e": 34.083,
+      "f_start": 1015,
+      "f_end": 1022,
+      "viseme": "mbp"
+    },
+    {
+      "w": "is",
+      "raw": "is",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 34.136,
+      "e": 34.243,
+      "f_start": 1024,
+      "f_end": 1027,
+      "viseme": "e"
+    },
+    {
+      "w": "cold.",
+      "raw": "cold.",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 34.387,
+      "e": 35.043,
+      "f_start": 1032,
+      "f_end": 1051,
+      "viseme": "o"
+    },
+    {
+      "w": "His",
+      "raw": "His",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 35.132,
+      "e": 35.292,
+      "f_start": 1054,
+      "f_end": 1059,
+      "viseme": "e"
+    },
+    {
+      "w": "footprints",
+      "raw": "footprints",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 35.372,
+      "e": 36.092,
+      "f_start": 1061,
+      "f_end": 1083,
+      "viseme": "fv"
+    },
+    {
+      "w": "climb",
+      "raw": "climb",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.159,
+      "e": 36.492,
+      "f_start": 1085,
+      "f_end": 1095,
+      "viseme": "e"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.545,
+      "e": 36.652,
+      "f_start": 1096,
+      "f_end": 1100,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.672,
+      "e": 36.732,
+      "f_start": 1100,
+      "f_end": 1102,
+      "viseme": "e"
+    },
+    {
+      "w": "summit,",
+      "raw": "summit,",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.801,
+      "e": 37.262,
+      "f_start": 1104,
+      "f_end": 1118,
+      "viseme": "u"
+    },
+    {
+      "w": "where",
+      "raw": "where",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 37.652,
+      "e": 37.852,
+      "f_start": 1130,
+      "f_end": 1136,
+      "viseme": "wq"
+    },
+    {
+      "w": "hooded",
+      "raw": "hooded",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 37.9,
+      "e": 38.172,
+      "f_start": 1137,
+      "f_end": 1145,
+      "viseme": "u"
+    },
+    {
+      "w": "mages",
+      "raw": "mages",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 38.252,
+      "e": 38.732,
+      "f_start": 1148,
+      "f_end": 1162,
+      "viseme": "mbp"
+    },
+    {
+      "w": "kneel",
+      "raw": "kneel",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 38.792,
+      "e": 39.132,
+      "f_start": 1164,
+      "f_end": 1174,
+      "viseme": "e"
+    },
+    {
+      "w": "before",
+      "raw": "before",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 39.178,
+      "e": 39.452,
+      "f_start": 1175,
+      "f_end": 1184,
+      "viseme": "mbp"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 39.492,
+      "e": 39.532,
+      "f_start": 1185,
+      "f_end": 1186,
+      "viseme": "ai"
+    },
+    {
+      "w": "cloaked",
+      "raw": "cloaked",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 39.612,
+      "e": 40.092,
+      "f_start": 1188,
+      "f_end": 1203,
+      "viseme": "o"
+    },
+    {
+      "w": "figure.",
+      "raw": "figure.",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 40.161,
+      "e": 40.622,
+      "f_start": 1205,
+      "f_end": 1219,
+      "viseme": "fv"
+    },
+    {
+      "w": "No.",
+      "raw": "No.",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 41.315,
+      "e": 41.458,
+      "f_start": 1239,
+      "f_end": 1244,
+      "viseme": "o"
+    },
+    {
+      "w": "Malik?",
+      "raw": "Malik?",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 41.875,
+      "e": 42.288,
+      "f_start": 1256,
+      "f_end": 1269,
+      "viseme": "mbp"
+    },
+    {
+      "w": "I",
+      "raw": "I",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 42.39,
+      "e": 42.43,
+      "f_start": 1272,
+      "f_end": 1273,
+      "viseme": "e"
+    },
+    {
+      "w": "love",
+      "raw": "love",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 42.448,
+      "e": 42.64,
+      "f_start": 1273,
+      "f_end": 1279,
+      "viseme": "o"
+    },
+    {
+      "w": "you,",
+      "raw": "you,",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 42.66,
+      "e": 42.8,
+      "f_start": 1280,
+      "f_end": 1284,
+      "viseme": "u"
+    },
+    {
+      "w": "Zayna.",
+      "raw": "Zayna.",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 42.84,
+      "e": 43.2,
+      "f_start": 1285,
+      "f_end": 1296,
+      "viseme": "ai"
+    },
+    {
+      "w": "But",
+      "raw": "But",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 43.38,
+      "e": 43.92,
+      "f_start": 1301,
+      "f_end": 1318,
+      "viseme": "mbp"
+    },
+    {
+      "w": "this",
+      "raw": "this",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 43.968,
+      "e": 44.16,
+      "f_start": 1319,
+      "f_end": 1325,
+      "viseme": "e"
+    },
+    {
+      "w": "world",
+      "raw": "world",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 44.213,
+      "e": 44.48,
+      "f_start": 1326,
+      "f_end": 1334,
+      "viseme": "wq"
+    },
+    {
+      "w": "isn't",
+      "raw": "isn't",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 44.52,
+      "e": 44.72,
+      "f_start": 1336,
+      "f_end": 1342,
+      "viseme": "e"
+    },
+    {
+      "w": "for",
+      "raw": "for",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 44.76,
+      "e": 44.88,
+      "f_start": 1343,
+      "f_end": 1346,
+      "viseme": "fv"
+    },
+    {
+      "w": "women.",
+      "raw": "women.",
+      "seg": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 44.933,
+      "e": 45.28,
+      "f_start": 1348,
+      "f_end": 1358,
+      "viseme": "wq"
+    },
+    {
+      "w": "Sleep,",
+      "raw": "Sleep,",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 45.636,
+      "e": 45.769,
+      "f_start": 1369,
+      "f_end": 1373,
+      "viseme": "e"
+    },
+    {
+      "w": "my",
+      "raw": "my",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 45.822,
+      "e": 45.929,
+      "f_start": 1375,
+      "f_end": 1378,
+      "viseme": "mbp"
+    },
+    {
+      "w": "love.",
+      "raw": "love.",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "s": 46.009,
+      "e": 46.379,
+      "f_start": 1380,
+      "f_end": 1391,
+      "viseme": "o"
+    },
+    {
+      "w": "The",
+      "raw": "The",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 46.538,
+      "e": 46.618,
+      "f_start": 1396,
+      "f_end": 1399,
+      "viseme": "e"
+    },
+    {
+      "w": "blade",
+      "raw": "blade",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 46.711,
+      "e": 47.178,
+      "f_start": 1401,
+      "f_end": 1415,
+      "viseme": "mbp"
+    },
+    {
+      "w": "is",
+      "raw": "is",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 47.285,
+      "e": 47.498,
+      "f_start": 1419,
+      "f_end": 1425,
+      "viseme": "e"
+    },
+    {
+      "w": "black",
+      "raw": "black",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 47.565,
+      "e": 47.898,
+      "f_start": 1427,
+      "f_end": 1437,
+      "viseme": "mbp"
+    },
+    {
+      "w": "frost.",
+      "raw": "frost.",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 48.005,
+      "e": 48.588,
+      "f_start": 1440,
+      "f_end": 1458,
+      "viseme": "fv"
+    },
+    {
+      "w": "She",
+      "raw": "She",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 48.998,
+      "e": 49.658,
+      "f_start": 1470,
+      "f_end": 1490,
+      "viseme": "e"
+    },
+    {
+      "w": "stumbles",
+      "raw": "stumbles",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 49.765,
+      "e": 50.298,
+      "f_start": 1493,
+      "f_end": 1509,
+      "viseme": "u"
+    },
+    {
+      "w": "off",
+      "raw": "off",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 50.358,
+      "e": 50.538,
+      "f_start": 1511,
+      "f_end": 1516,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 50.578,
+      "e": 50.698,
+      "f_start": 1517,
+      "f_end": 1521,
+      "viseme": "e"
+    },
+    {
+      "w": "cliff.",
+      "raw": "cliff.",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 50.778,
+      "e": 51.228,
+      "f_start": 1523,
+      "f_end": 1537,
+      "viseme": "e"
+    },
+    {
+      "w": "Wind,",
+      "raw": "Wind,",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 51.784,
+      "e": 51.914,
+      "f_start": 1554,
+      "f_end": 1557,
+      "viseme": "wq"
+    },
+    {
+      "w": "catch",
+      "raw": "catch",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 52.237,
+      "e": 52.504,
+      "f_start": 1567,
+      "f_end": 1575,
+      "viseme": "ai"
+    },
+    {
+      "w": "me!",
+      "raw": "me!",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 52.611,
+      "e": 52.904,
+      "f_start": 1578,
+      "f_end": 1587,
+      "viseme": "mbp"
+    },
+    {
+      "w": "She",
+      "raw": "She",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 53.213,
+      "e": 53.373,
+      "f_start": 1596,
+      "f_end": 1601,
+      "viseme": "e"
+    },
+    {
+      "w": "lands",
+      "raw": "lands",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 53.453,
+      "e": 53.853,
+      "f_start": 1604,
+      "f_end": 1616,
+      "viseme": "ai"
+    },
+    {
+      "w": "broken,",
+      "raw": "broken,",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 53.944,
+      "e": 54.543,
+      "f_start": 1618,
+      "f_end": 1636,
+      "viseme": "mbp"
+    },
+    {
+      "w": "but",
+      "raw": "but",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 54.953,
+      "e": 55.133,
+      "f_start": 1649,
+      "f_end": 1654,
+      "viseme": "mbp"
+    },
+    {
+      "w": "breathing.",
+      "raw": "breathing.",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 55.189,
+      "e": 55.743,
+      "f_start": 1656,
+      "f_end": 1672,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Would",
+      "raw": "Would",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 56.226,
+      "e": 57.693,
+      "f_start": 1687,
+      "f_end": 1731,
+      "viseme": "wq"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.753,
+      "e": 57.933,
+      "f_start": 1733,
+      "f_end": 1738,
+      "viseme": "u"
+    },
+    {
+      "w": "ever",
+      "raw": "ever",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.013,
+      "e": 58.333,
+      "f_start": 1740,
+      "f_end": 1750,
+      "viseme": "e"
+    },
+    {
+      "w": "trust",
+      "raw": "trust",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.426,
+      "e": 58.893,
+      "f_start": 1753,
+      "f_end": 1767,
+      "viseme": "u"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.933,
+      "e": 58.973,
+      "f_start": 1768,
+      "f_end": 1769,
+      "viseme": "ai"
+    },
+    {
+      "w": "kind",
+      "raw": "kind",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 59.069,
+      "e": 59.453,
+      "f_start": 1772,
+      "f_end": 1784,
+      "viseme": "e"
+    },
+    {
+      "w": "stranger",
+      "raw": "stranger",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 59.524,
+      "e": 60.093,
+      "f_start": 1786,
+      "f_end": 1803,
+      "viseme": "e"
+    },
+    {
+      "w": "again?",
+      "raw": "again?",
+      "seg": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.186,
+      "e": 60.703,
+      "f_start": 1806,
+      "f_end": 1821,
+      "viseme": "e"
+    },
+    {
+      "w": "Comment",
+      "raw": "Comment",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.878,
+      "e": 61.158,
+      "f_start": 1826,
+      "f_end": 1835,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.198,
+      "e": 61.318,
+      "f_start": 1836,
+      "f_end": 1840,
+      "viseme": "e"
+    },
+    {
+      "w": "moment",
+      "raw": "moment",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.375,
+      "e": 61.718,
+      "f_start": 1841,
+      "f_end": 1852,
+      "viseme": "mbp"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.758,
+      "e": 61.878,
+      "f_start": 1853,
+      "f_end": 1856,
+      "viseme": "u"
+    },
+    {
+      "w": "knew",
+      "raw": "knew",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.958,
+      "e": 62.278,
+      "f_start": 1859,
+      "f_end": 1868,
+      "viseme": "e"
+    },
+    {
+      "w": "he",
+      "raw": "he",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.331,
+      "e": 62.438,
+      "f_start": 1870,
+      "f_end": 1873,
+      "viseme": "e"
+    },
+    {
+      "w": "was",
+      "raw": "was",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.498,
+      "e": 62.678,
+      "f_start": 1875,
+      "f_end": 1880,
+      "viseme": "wq"
+    },
+    {
+      "w": "lying.",
+      "raw": "lying.",
+      "seg": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.758,
+      "e": 63.208,
+      "f_start": 1883,
+      "f_end": 1896,
+      "viseme": "e"
+    },
+    {
+      "w": "Something",
+      "raw": "Something",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.758,
+      "e": 63.83,
+      "f_start": 1913,
+      "f_end": 1915,
+      "viseme": "o"
+    },
+    {
+      "w": "drags",
+      "raw": "drags",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.937,
+      "e": 64.47,
+      "f_start": 1918,
+      "f_end": 1934,
+      "viseme": "ai"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 64.53,
+      "e": 64.71,
+      "f_start": 1936,
+      "f_end": 1941,
+      "viseme": "e"
+    },
+    {
+      "w": "into",
+      "raw": "into",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 64.79,
+      "e": 65.11,
+      "f_start": 1944,
+      "f_end": 1953,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.13,
+      "e": 65.19,
+      "f_start": 1954,
+      "f_end": 1956,
+      "viseme": "e"
+    },
+    {
+      "w": "dark,",
+      "raw": "dark,",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.286,
+      "e": 65.72,
+      "f_start": 1959,
+      "f_end": 1972,
+      "viseme": "ai"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.27,
+      "e": 66.39,
+      "f_start": 1988,
+      "f_end": 1992,
+      "viseme": "ai"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.45,
+      "e": 66.63,
+      "f_start": 1994,
+      "f_end": 1999,
+      "viseme": "e"
+    },
+    {
+      "w": "father's",
+      "raw": "father's",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.687,
+      "e": 67.19,
+      "f_start": 2001,
+      "f_end": 2016,
+      "viseme": "fv"
+    },
+    {
+      "w": "killer",
+      "raw": "killer",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 67.259,
+      "e": 67.67,
+      "f_start": 2018,
+      "f_end": 2030,
+      "viseme": "e"
+    },
+    {
+      "w": "still",
+      "raw": "still",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 67.763,
+      "e": 68.23,
+      "f_start": 2033,
+      "f_end": 2047,
+      "viseme": "e"
+    },
+    {
+      "w": "walks",
+      "raw": "walks",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.323,
+      "e": 68.79,
+      "f_start": 2050,
+      "f_end": 2064,
+      "viseme": "wq"
+    },
+    {
+      "w": "free.",
+      "raw": "free.",
+      "seg": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.886,
+      "e": 69.35,
+      "f_start": 2067,
+      "f_end": 2080,
+      "viseme": "fv"
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "scene": 1,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "start": 0.25,
+      "end": 2.483,
+      "dur": 2.233,
+      "f_start": 8,
+      "f_end": 74,
+      "word_count": 5,
+      "text": "I love you. Forgive me."
+    },
+    {
+      "id": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 2.625,
+      "end": 8.896,
+      "dur": 6.271,
+      "f_start": 79,
+      "f_end": 267,
+      "word_count": 12,
+      "text": "Zayna, a highland sorceress, hunts her father's killer. Love may ruin everything."
+    },
+    {
+      "id": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 9.037,
+      "end": 13.197,
+      "dur": 4.16,
+      "f_start": 271,
+      "f_end": 396,
+      "word_count": 9,
+      "text": "On Mount Sulaym, she hunts the hidden Grand Archmage."
+    },
+    {
+      "id": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 13.286,
+      "end": 16.204,
+      "dur": 2.918,
+      "f_start": 399,
+      "f_end": 486,
+      "word_count": 7,
+      "text": "Where is your Archmage? Bring him out!"
+    },
+    {
+      "id": 5,
+      "scene": 3,
+      "speaker": "elder_mage",
+      "actor": "elder_mage",
+      "lip_sync": false,
+      "start": 16.293,
+      "end": 18.423,
+      "dur": 2.13,
+      "f_start": 489,
+      "f_end": 553,
+      "word_count": 5,
+      "text": "Throw her to the wolves."
+    },
+    {
+      "id": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 18.512,
+      "end": 23.289,
+      "dur": 4.777,
+      "f_start": 555,
+      "f_end": 699,
+      "word_count": 12,
+      "text": "Malik, a gentle shepherd, drives the wolves off and carries her home."
+    },
+    {
+      "id": 7,
+      "scene": 4,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "start": 23.378,
+      "end": 26.36,
+      "dur": 2.982,
+      "f_start": 701,
+      "f_end": 791,
+      "word_count": 11,
+      "text": "Tend my flock five years, and I'll lead you to him."
+    },
+    {
+      "id": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 26.449,
+      "end": 29.714,
+      "dur": 3.265,
+      "f_start": 793,
+      "f_end": 891,
+      "word_count": 6,
+      "text": "Five years. Then the Archmage dies."
+    },
+    {
+      "id": 9,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 29.803,
+      "end": 32.054,
+      "dur": 2.251,
+      "f_start": 894,
+      "f_end": 962,
+      "word_count": 6,
+      "text": "By year four, she's his wife."
+    },
+    {
+      "id": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 32.143,
+      "end": 35.043,
+      "dur": 2.9,
+      "f_start": 964,
+      "f_end": 1051,
+      "word_count": 8,
+      "text": "Malik? Your side of the bed is cold."
+    },
+    {
+      "id": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 35.132,
+      "end": 40.706,
+      "dur": 5.574,
+      "f_start": 1054,
+      "f_end": 1221,
+      "word_count": 14,
+      "text": "His footprints climb to the summit, where hooded mages kneel before a cloaked figure."
+    },
+    {
+      "id": 12,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 40.795,
+      "end": 42.288,
+      "dur": 1.494,
+      "f_start": 1224,
+      "f_end": 1269,
+      "word_count": 2,
+      "text": "No. Malik?"
+    },
+    {
+      "id": 13,
+      "scene": 5,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "start": 42.378,
+      "end": 45.28,
+      "dur": 2.902,
+      "f_start": 1271,
+      "f_end": 1358,
+      "word_count": 10,
+      "text": "I love you, Zayna. But this world isn't for women."
+    },
+    {
+      "id": 14,
+      "scene": 6,
+      "speaker": "malik",
+      "actor": "malik",
+      "lip_sync": true,
+      "start": 45.369,
+      "end": 46.449,
+      "dur": 1.08,
+      "f_start": 1361,
+      "f_end": 1393,
+      "word_count": 3,
+      "text": "Sleep, my love."
+    },
+    {
+      "id": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 46.538,
+      "end": 51.418,
+      "dur": 4.88,
+      "f_start": 1396,
+      "f_end": 1543,
+      "word_count": 10,
+      "text": "The blade is black frost. She stumbles off the cliff."
+    },
+    {
+      "id": 16,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 51.507,
+      "end": 53.124,
+      "dur": 1.617,
+      "f_start": 1545,
+      "f_end": 1594,
+      "word_count": 3,
+      "text": "Wind, catch me!"
+    },
+    {
+      "id": 17,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 53.213,
+      "end": 60.777,
+      "dur": 7.564,
+      "f_start": 1596,
+      "f_end": 1823,
+      "word_count": 13,
+      "text": "She lands broken, but breathing. Would you ever trust a kind stranger again?"
+    },
+    {
+      "id": 18,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 60.866,
+      "end": 63.261,
+      "dur": 2.395,
+      "f_start": 1826,
+      "f_end": 1898,
+      "word_count": 8,
+      "text": "Comment the moment you knew he was lying."
+    },
+    {
+      "id": 19,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 63.35,
+      "end": 69.35,
+      "dur": 6.0,
+      "f_start": 1900,
+      "f_end": 2080,
+      "word_count": 13,
+      "text": "Something drags her into the dark, and her father's killer still walks free."
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 41,
+      "name": "cold_embrace",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "embrace",
+          "expr": "calm",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 2,
+      "a": 41,
+      "b": 81,
+      "name": "cold_blade",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "ominous",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hit": 65
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 3,
+      "a": 81,
+      "b": 151,
+      "name": "open_highland",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 131
+        }
+      ],
+      "location": "pasture"
+    },
+    {
+      "id": 4,
+      "a": 151,
+      "b": 200,
+      "name": "open_hunt",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 186
+        }
+      ],
+      "location": "mountain_path"
+    },
+    {
+      "id": 5,
+      "a": 200,
+      "b": 268,
+      "name": "open_love",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 6,
+      "a": 268,
+      "b": 332,
+      "name": "goal_summit",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "locTitle": "MOUNT SULAYM",
+      "locSub": "PEAK OF THE MAGES"
+    },
+    {
+      "id": 7,
+      "a": 332,
+      "b": 400,
+      "name": "goal_search",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "point",
+          "expr": "focus",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 368
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 8,
+      "a": 400,
+      "b": 496,
+      "name": "goal_demand",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.62,
+            0.0,
+            -0.2
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.25,
+          "z": -1.05,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.75,
+          "z": -0.75,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.95,
+          "z": -1.35,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 9,
+      "a": 496,
+      "b": 552,
+      "name": "goal_mages_hurl",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.62,
+            0.0,
+            -0.2
+          ],
+          "facing": 1,
+          "hit": 527
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.25,
+          "z": -1.05,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.75,
+          "z": -0.75,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.95,
+          "z": -1.35,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 10,
+      "a": 552,
+      "b": 612,
+      "name": "obst_shepherd",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.45,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "ringColor": "#ffa040"
+        }
+      ],
+      "location": "valley_snow",
+      "locTitle": "THE VALLEY",
+      "locSub": "BELOW THE PEAK",
+      "extras": [
+        {
+          "kind": "wolf",
+          "mode": "snarl",
+          "x": -1.2,
+          "z": -0.9,
+          "seed": 4
+        },
+        {
+          "kind": "wolf",
+          "mode": "prowl",
+          "x": 1.25,
+          "z": -1.3,
+          "facing": -1,
+          "move": [
+            -0.3,
+            0.2
+          ],
+          "seed": 2
+        }
+      ],
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 11,
+      "a": 612,
+      "b": 655,
+      "name": "obst_drive_wolves",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.45,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "ringColor": "#ffa040",
+          "hit": 616
+        }
+      ],
+      "location": "valley_snow",
+      "extras": [
+        {
+          "kind": "wolf",
+          "mode": "flee",
+          "x": -0.9,
+          "z": -0.9,
+          "move": [
+            -1.4,
+            -0.5
+          ],
+          "seed": 5
+        },
+        {
+          "kind": "wolf",
+          "mode": "flee",
+          "x": -0.3,
+          "z": -1.6,
+          "move": [
+            -1.6,
+            -0.3
+          ],
+          "seed": 6
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "a": 655,
+      "b": 699,
+      "name": "obst_carry_home",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            -0.05,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "shepherd"
+        },
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "sorrow",
+          "pos": [
+            0.25,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE SHEPHERD'S HUT"
+    },
+    {
+      "id": 13,
+      "a": 699,
+      "b": 755,
+      "name": "obst_price",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            -0.6,
+            0.0,
+            -0.8
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 14,
+      "a": 755,
+      "b": 799,
+      "name": "obst_price_listen",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_right",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.6
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 15,
+      "a": 799,
+      "b": 891,
+      "name": "obst_vow",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.4
+          ]
+        }
+      ],
+      "location": "pasture",
+      "locTitle": "THE HIGH PASTURE",
+      "extras": [
+        {
+          "kind": "sheep",
+          "x": -0.95,
+          "z": -0.8,
+          "seed": 1
+        },
+        {
+          "kind": "sheep",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "sheep",
+          "x": 0.35,
+          "z": -1.7,
+          "seed": 3
+        },
+        {
+          "kind": "sheep",
+          "x": -0.45,
+          "z": -2.3,
+          "facing": -1,
+          "seed": 4
+        },
+        {
+          "kind": "sheep",
+          "x": 1.4,
+          "z": -1.9,
+          "seed": 5
+        },
+        {
+          "kind": "sheep",
+          "x": -1.5,
+          "z": -1.6,
+          "facing": -1,
+          "seed": 6
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 16,
+      "a": 891,
+      "b": 977,
+      "name": "turn_wife",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "FOUR YEARS LATER"
+    },
+    {
+      "id": 17,
+      "a": 977,
+      "b": 1051,
+      "name": "turn_bed_empty",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "shock",
+          "pos": [
+            0.38,
+            0.0,
+            -0.75
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 981
+        }
+      ],
+      "location": "shepherd_hut",
+      "camTarget": [
+        0.62,
+        0.0,
+        -1.0
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 18,
+      "a": 1051,
+      "b": 1127,
+      "name": "turn_footprints",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "focus",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "move": [
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "mountain_path",
+      "locTitle": "THE PATH TO THE SUMMIT"
+    },
+    {
+      "id": 19,
+      "a": 1127,
+      "b": 1172,
+      "name": "turn_kneeling_circle",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.55,
+          "z": -1.25,
+          "seed": 3
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.6,
+          "z": -1.3,
+          "facing": -1,
+          "seed": 4
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.0,
+          "z": -0.9,
+          "scale": 1.15,
+          "seed": 9
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 20,
+      "a": 1172,
+      "b": 1236,
+      "name": "turn_cloaked_figure",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.0,
+          "z": -0.7,
+          "scale": 1.2,
+          "seed": 9
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": -0.75,
+          "z": -0.35,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.75,
+          "z": -0.4,
+          "facing": -1,
+          "seed": 2
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 21,
+      "a": 1236,
+      "b": 1269,
+      "name": "turn_reveal_malik",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "turn_reveal",
+          "expr": "smirk",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "hit": 1257
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.95,
+          "z": -1.2,
+          "facing": -1,
+          "seed": 2
+        }
+      ],
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 22,
+      "a": 1269,
+      "b": 1298,
+      "name": "turn_malik_love",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "calm",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "cliff_edge",
+      "locTitle": "THE CLIFF EDGE",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 23,
+      "a": 1298,
+      "b": 1366,
+      "name": "turn_malik_world",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 24,
+      "a": 1366,
+      "b": 1393,
+      "name": "pay_whisper",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 25,
+      "a": 1393,
+      "b": 1467,
+      "name": "pay_blade",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 1441
+        },
+        {
+          "id": "malik",
+          "action": "point",
+          "expr": "fierce",
+          "pos": [
+            0.32,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hit": 1402
+        }
+      ],
+      "location": "cliff_edge",
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.4
+      ]
+    },
+    {
+      "id": 26,
+      "a": 1467,
+      "b": 1551,
+      "name": "pay_stumble",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            0.0,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "move": [
+            0.0,
+            -0.4
+          ],
+          "hit": 1494
+        }
+      ],
+      "location": "cliff_edge"
+    },
+    {
+      "id": 27,
+      "a": 1551,
+      "b": 1593,
+      "name": "pay_fall_spell",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "falling",
+          "expr": "mystic",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 1568
+        }
+      ],
+      "location": "fall_abyss",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 28,
+      "a": 1593,
+      "b": 1684,
+      "name": "pay_land",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 1605
+        }
+      ],
+      "location": "valley_snow"
+    },
+    {
+      "id": 29,
+      "a": 1684,
+      "b": 1765,
+      "name": "pay_question",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hold": true
+        }
+      ],
+      "location": "valley_snow"
+    },
+    {
+      "id": 30,
+      "a": 1765,
+      "b": 1823,
+      "name": "pay_kind_stranger",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "costume": "shepherd",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ]
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 31,
+      "a": 1823,
+      "b": 1910,
+      "name": "cta_archmage",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "ominous",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.55,
+          "z": -1.25,
+          "seed": 3
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.6,
+          "z": -1.3,
+          "facing": -1,
+          "seed": 4
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "a": 1910,
+      "b": 1985,
+      "name": "loop_shadow",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "pos": [
+            0.25,
+            0.0,
+            -0.3
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "valley_snow",
+      "extras": [
+        {
+          "kind": "shadow",
+          "x": -0.75,
+          "z": -0.75,
+          "move": [
+            0.35,
+            0.15
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "a": 1985,
+      "b": 2040,
+      "name": "loop_killer",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "cliff_edge",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.0,
+          "z": -0.7,
+          "scale": 1.15,
+          "seed": 7
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 34,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "EPISODE I • THE SHEPHERD'S MASK"
+    }
+  ],
+  "episodeMeta": {
+    "episode_num": 1,
+    "slug": "arabastan_ep01",
+    "title": "The Shepherd's Mask",
+    "arc_id": "arc1_emerald_oath",
+    "arc_title": "Arc 1: The Emerald Oath",
+    "world_preset": "frost",
+    "hook_headline": "HER HUSBAND WAS THE ARCHMAGE.",
+    "hud_left_label": "TALES OF THE NINE RINGS",
+    "hud_left_value": "EPISODE I • THE SHEPHERD'S MASK",
+    "hud_right_badge": "ARC I • EP 01",
+    "cta_headline": "SHE FELL. SHE LIVED.",
+    "cta_subline": "WHO DRAGGED HER FROM THE SNOW?",
+    "cta_keyword": "MASK",
+    "source_chapters": [
+      1,
+      12
+    ],
+    "source_pages": [
+      [
+        17,
+        24
+      ],
+      [
+        253,
+        255
+      ]
+    ],
+    "source_page_range": [
+      17,
+      255
+    ],
+    "cast": [
+      "zayna",
+      "malik"
+    ],
+    "template_windows_sec": {
+      "cold_open": [
+        0.0,
+        2.0
+      ],
+      "opener": [
+        2.0,
+        7.0
+      ],
+      "story": [
+        7.0,
+        60.0
+      ],
+      "cliffhanger": [
+        60.0,
+        70.0
+      ]
+    },
+    "premise": {
+      "lead": "zayna",
+      "name": "Zayna",
+      "tag": "a highland sorceress",
+      "goal": "hunts her father's killer",
+      "stakes": "Love may ruin everything",
+      "status": "alive",
+      "wishes_left": null,
+      "text": "Zayna, a highland sorceress, hunts her father's killer. Love may ruin everything."
+    },
+    "cold_open": "I love you. Forgive me.",
+    "beats": {
+      "goal": [
+        {
+          "speaker": "narrator",
+          "text": "On Mount Sulaym, she hunts the hidden Grand Archmage."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Where is your Archmage? Bring him out!"
+        },
+        {
+          "speaker": "elder_mage",
+          "text": "Throw her to the wolves."
+        }
+      ],
+      "obstacle": [
+        {
+          "speaker": "narrator",
+          "text": "Malik, a gentle shepherd, drives the wolves off and carries her home."
+        },
+        {
+          "speaker": "malik",
+          "text": "Tend my flock five years, and I'll lead you to him."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Five years. Then the Archmage dies."
+        }
+      ],
+      "turn": [
+        {
+          "speaker": "narrator",
+          "text": "By year four, she's his wife."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Malik? Your side of the bed is cold."
+        },
+        {
+          "speaker": "narrator",
+          "text": "His footprints climb to the summit, where hooded mages kneel before a cloaked figure."
+        },
+        {
+          "speaker": "zayna",
+          "text": "No. Malik?"
+        },
+        {
+          "speaker": "malik",
+          "text": "I love you, Zayna. But this world isn't for women."
+        }
+      ],
+      "payoff": [
+        {
+          "speaker": "malik",
+          "text": "Sleep, my love."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The blade is black frost. She stumbles off the cliff."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Wind, catch me!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "She lands broken, but breathing. Would you ever trust a kind stranger again?"
+        }
+      ]
+    },
+    "cliffhanger": {
+      "cta": "Comment the moment you knew he was lying.",
+      "loop_line": "Something drags her into the dark, and her father's killer still walks free."
+    },
+    "viewer_question": "Would you ever trust a kind stranger again?",
+    "narration": [
+      {
+        "section": "cold_open",
+        "speaker": "malik",
+        "text": "I love you. Forgive me.",
+        "emotion": "whispers",
+        "t_start": 0.0,
+        "t_end": 2.0,
+        "id": 1,
+        "lip_sync": true,
+        "word_count": 5
+      },
+      {
+        "section": "opener",
+        "speaker": "narrator",
+        "text": "Zayna, a highland sorceress, hunts her father's killer. Love may ruin everything.",
+        "emotion": "intrigued",
+        "t_start": 2.0,
+        "t_end": 7.0,
+        "id": 2,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "goal",
+        "speaker": "narrator",
+        "text": "On Mount Sulaym, she hunts the hidden Grand Archmage.",
+        "emotion": "",
+        "t_start": 7.0,
+        "t_end": 11.01,
+        "id": 3,
+        "lip_sync": false,
+        "word_count": 9
+      },
+      {
+        "section": "goal",
+        "speaker": "zayna",
+        "text": "Where is your Archmage? Bring him out!",
+        "emotion": "furious",
+        "t_start": 11.01,
+        "t_end": 14.13,
+        "id": 4,
+        "lip_sync": true,
+        "word_count": 7
+      },
+      {
+        "section": "goal",
+        "speaker": "elder_mage",
+        "text": "Throw her to the wolves.",
+        "emotion": "menacing",
+        "t_start": 14.13,
+        "t_end": 16.35,
+        "id": 5,
+        "lip_sync": false,
+        "word_count": 5
+      },
+      {
+        "section": "obstacle",
+        "speaker": "narrator",
+        "text": "Malik, a gentle shepherd, drives the wolves off and carries her home.",
+        "emotion": "",
+        "t_start": 16.35,
+        "t_end": 21.7,
+        "id": 6,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "obstacle",
+        "speaker": "malik",
+        "text": "Tend my flock five years, and I'll lead you to him.",
+        "emotion": "warm",
+        "t_start": 21.7,
+        "t_end": 26.6,
+        "id": 7,
+        "lip_sync": true,
+        "word_count": 11
+      },
+      {
+        "section": "obstacle",
+        "speaker": "zayna",
+        "text": "Five years. Then the Archmage dies.",
+        "emotion": "determined",
+        "t_start": 26.6,
+        "t_end": 29.27,
+        "id": 8,
+        "lip_sync": true,
+        "word_count": 6
+      },
+      {
+        "section": "turn",
+        "speaker": "narrator",
+        "text": "By year four, she's his wife.",
+        "emotion": "",
+        "t_start": 29.27,
+        "t_end": 31.94,
+        "id": 9,
+        "lip_sync": false,
+        "word_count": 6
+      },
+      {
+        "section": "turn",
+        "speaker": "zayna",
+        "text": "Malik? Your side of the bed is cold.",
+        "emotion": "whispers",
+        "t_start": 31.94,
+        "t_end": 35.5,
+        "id": 10,
+        "lip_sync": true,
+        "word_count": 8
+      },
+      {
+        "section": "turn",
+        "speaker": "narrator",
+        "text": "His footprints climb to the summit, where hooded mages kneel before a cloaked figure.",
+        "emotion": "",
+        "t_start": 35.5,
+        "t_end": 41.74,
+        "id": 11,
+        "lip_sync": false,
+        "word_count": 14
+      },
+      {
+        "section": "turn",
+        "speaker": "zayna",
+        "text": "No. Malik?",
+        "emotion": "shocked",
+        "t_start": 41.74,
+        "t_end": 42.63,
+        "id": 12,
+        "lip_sync": true,
+        "word_count": 2
+      },
+      {
+        "section": "turn",
+        "speaker": "malik",
+        "text": "I love you, Zayna. But this world isn't for women.",
+        "emotion": "cold",
+        "t_start": 42.63,
+        "t_end": 47.08,
+        "id": 13,
+        "lip_sync": true,
+        "word_count": 10
+      },
+      {
+        "section": "payoff",
+        "speaker": "malik",
+        "text": "Sleep, my love.",
+        "emotion": "whispers",
+        "t_start": 47.08,
+        "t_end": 48.42,
+        "id": 14,
+        "lip_sync": true,
+        "word_count": 3
+      },
+      {
+        "section": "payoff",
+        "speaker": "narrator",
+        "text": "The blade is black frost. She stumbles off the cliff.",
+        "emotion": "",
+        "t_start": 48.42,
+        "t_end": 52.87,
+        "id": 15,
+        "lip_sync": false,
+        "word_count": 10
+      },
+      {
+        "section": "payoff",
+        "speaker": "zayna",
+        "text": "Wind, catch me!",
+        "emotion": "desperate",
+        "t_start": 52.87,
+        "t_end": 54.21,
+        "id": 16,
+        "lip_sync": true,
+        "word_count": 3
+      },
+      {
+        "section": "payoff",
+        "speaker": "narrator",
+        "text": "She lands broken, but breathing. Would you ever trust a kind stranger again?",
+        "emotion": "",
+        "t_start": 54.21,
+        "t_end": 60.0,
+        "id": 17,
+        "lip_sync": false,
+        "word_count": 13
+      },
+      {
+        "section": "cta",
+        "speaker": "narrator",
+        "text": "Comment the moment you knew he was lying.",
+        "emotion": "warm",
+        "t_start": 60.0,
+        "t_end": 63.24,
+        "id": 18,
+        "lip_sync": false,
+        "word_count": 8
+      },
+      {
+        "section": "loop",
+        "speaker": "narrator",
+        "text": "Something drags her into the dark, and her father's killer still walks free.",
+        "emotion": "suspenseful",
+        "t_start": 63.24,
+        "t_end": 68.5,
+        "id": 19,
+        "lip_sync": false,
+        "word_count": 13
+      }
+    ],
+    "spoken_word_count": 157,
+    "events": [
+      "zayna_seeks_grand_archmage",
+      "valley_beating",
+      "shepherd_rescue",
+      "five_year_bargain",
+      "marriage_to_malik",
+      "malik_revealed_as_archmage",
+      "summit_betrayal_blade",
+      "cliff_fall_feather_spell"
+    ],
+    "state_delta": {
+      "characters": {
+        "zayna": {
+          "status": "broken_survivor",
+          "location": "mt_sulaym_cliffs",
+          "rings_held": [],
+          "tag": "a highland sorceress",
+          "goal": "hunts her father's killer",
+          "stakes": "Love may ruin everything"
+        },
+        "malik": {
+          "status": "grand_archmage",
+          "location": "mt_sulaym"
+        }
+      },
+      "rings": {
+        "emerald_pact_ring": null
+      }
+    },
+    "continuity_before": {
+      "lead_status": "alive",
+      "wishes_left": null,
+      "events_told_count": 0
+    },
+    "shot_beats": [
+      {
+        "world": "frost",
+        "light": "warm",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "gentle",
+            "pose": "warm_gaze"
+          },
+          {
+            "id": "malik",
+            "expr": "calm",
+            "pose": "stand_shepherd"
+          }
+        ],
+        "insert": null
+      },
+      {
+        "world": "frost",
+        "light": "frost",
+        "actors": [
+          {
+            "id": "malik",
+            "expr": "stern",
+            "pose": "betray_shed"
+          }
+        ],
+        "insert": null
+      },
+      {
+        "world": "frost",
+        "light": "alert",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "shock",
+            "pose": "cliff_stumble"
+          },
+          {
+            "id": "malik",
+            "expr": "fierce",
+            "pose": "betray_lunge"
+          }
+        ],
+        "insert": "obsidian_blade"
+      },
+      {
+        "world": "frost",
+        "light": "frost",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "sorrow",
+            "pose": "kneel_snow"
+          }
+        ],
+        "insert": null
+      }
+    ]
+  },
+  "audioFile": "mix_arabastan_ep01.wav"
+}

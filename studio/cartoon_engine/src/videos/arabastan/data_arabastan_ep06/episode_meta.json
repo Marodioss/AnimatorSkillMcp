@@ -1,0 +1,417 @@
+{
+  "episode_num": 6,
+  "slug": "arabastan_ep06",
+  "title": "The Joined Brow",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "SHE GAVE UP MAGIC FOR A FAMILY.",
+  "hook_banner": "ELOPING WITH NO BAGS?",
+  "hook_style": "question",
+  "hook_choices": [
+    "RED FLAG",
+    "GREEN FLAG"
+  ],
+  "premise_card": false,
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "THE JOINED BROW",
+  "hud_right_badge": "ARC I • EP 06",
+  "cta_headline": "DON'T HURT HER.",
+  "cta_subline": "HE NEVER PACKED A BAG.",
+  "cta_keyword": "BROW",
+  "source_chapters": [
+    13
+  ],
+  "source_pages": [
+    [
+      259,
+      266
+    ]
+  ],
+  "source_page_range": [
+    259,
+    266
+  ],
+  "cast": [
+    "zayna",
+    "taranom"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "a homeless sorceress",
+    "goal": "wants a quiet life",
+    "stakes": "Her magic must stay hidden",
+    "status": "throne_victor",
+    "wishes_left": 2,
+    "text": "Zayna, a homeless sorceress, wants a quiet life. Her magic must stay hidden."
+  },
+  "cold_open": "Bags? We won't need bags.",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "taranom",
+        "text": "Aunt Zayna, the village seamstress, guess what? I'm running away to get married!"
+      },
+      {
+        "speaker": "zayna",
+        "text": "With the cattle merchant's son? His family forbids it."
+      },
+      {
+        "speaker": "taranom",
+        "text": "He loves me, Aunt. We leave in three nights."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Years ago, an old woman pulled a ragged stranger from the snow."
+      },
+      {
+        "speaker": "village_elder",
+        "text": "From today, we are your family."
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "narrator",
+        "text": "So Zayna buried her magic and helped raise Taranom, the joined-brow girl."
+      },
+      {
+        "speaker": "merchant_son",
+        "text": "I'll make her a queen, Aunt. Silk, gold, a house of our own."
+      },
+      {
+        "speaker": "narrator",
+        "text": "But he brings no bags, and his smile never reaches his eyes."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "zayna",
+        "text": "If you hurt her, you'll answer to me."
+      },
+      {
+        "speaker": "merchant_son",
+        "text": "To a seamstress? Ha... Of course, Aunt."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Zayna slips her silver ring onto Taranom's finger. A wedding gift, with a spell hidden inside."
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "taranom",
+        "text": "Be happy for me, Aunt."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Three nights later, Taranom is gone."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Would you have stopped her?"
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Comment your biggest red flag.",
+    "loop_line": "Three days later, his mother announces his wedding, to another girl. So why didn't he need bags?"
+  },
+  "viewer_question": "Would you have stopped her?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "merchant_son",
+      "text": "Bags? We won't need bags.",
+      "emotion": "charming",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": true,
+      "word_count": 5
+    },
+    {
+      "section": "goal",
+      "speaker": "taranom",
+      "text": "Aunt Zayna, the village seamstress, guess what? I'm running away to get married!",
+      "emotion": "excited",
+      "t_start": 7.0,
+      "t_end": 12.18,
+      "id": 2,
+      "lip_sync": true,
+      "word_count": 13
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "With the cattle merchant's son? His family forbids it.",
+      "emotion": "wary",
+      "t_start": 12.18,
+      "t_end": 15.77,
+      "id": 3,
+      "lip_sync": true,
+      "word_count": 9
+    },
+    {
+      "section": "goal",
+      "speaker": "taranom",
+      "text": "He loves me, Aunt. We leave in three nights.",
+      "emotion": "dreamy",
+      "t_start": 15.77,
+      "t_end": 19.35,
+      "id": 4,
+      "lip_sync": true,
+      "word_count": 9
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "Years ago, an old woman pulled a ragged stranger from the snow.",
+      "emotion": "",
+      "t_start": 19.35,
+      "t_end": 24.14,
+      "id": 5,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "goal",
+      "speaker": "village_elder",
+      "text": "From today, we are your family.",
+      "emotion": "warm",
+      "t_start": 24.14,
+      "t_end": 26.53,
+      "id": 6,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "So Zayna buried her magic and helped raise Taranom, the joined-brow girl.",
+      "emotion": "",
+      "t_start": 26.53,
+      "t_end": 31.31,
+      "id": 7,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "obstacle",
+      "speaker": "merchant_son",
+      "text": "I'll make her a queen, Aunt. Silk, gold, a house of our own.",
+      "emotion": "charming",
+      "t_start": 31.31,
+      "t_end": 36.49,
+      "id": 8,
+      "lip_sync": true,
+      "word_count": 13
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "But he brings no bags, and his smile never reaches his eyes.",
+      "emotion": "",
+      "t_start": 36.49,
+      "t_end": 41.27,
+      "id": 9,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "If you hurt her, you'll answer to me.",
+      "emotion": "threatening",
+      "t_start": 41.27,
+      "t_end": 44.46,
+      "id": 10,
+      "lip_sync": true,
+      "word_count": 8
+    },
+    {
+      "section": "turn",
+      "speaker": "merchant_son",
+      "text": "To a seamstress? Ha... Of course, Aunt.",
+      "emotion": "mocking",
+      "t_start": 44.46,
+      "t_end": 47.25,
+      "id": 11,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "Zayna slips her silver ring onto Taranom's finger. A wedding gift, with a spell hidden inside.",
+      "emotion": "",
+      "t_start": 47.25,
+      "t_end": 53.62,
+      "id": 12,
+      "lip_sync": false,
+      "word_count": 16
+    },
+    {
+      "section": "payoff",
+      "speaker": "taranom",
+      "text": "Be happy for me, Aunt.",
+      "emotion": "tearful",
+      "t_start": 53.62,
+      "t_end": 55.62,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 5
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Three nights later, Taranom is gone.",
+      "emotion": "",
+      "t_start": 55.62,
+      "t_end": 58.01,
+      "id": 14,
+      "lip_sync": false,
+      "word_count": 6
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Would you have stopped her?",
+      "emotion": "",
+      "t_start": 58.01,
+      "t_end": 60.0,
+      "id": 15,
+      "lip_sync": false,
+      "word_count": 5
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Comment your biggest red flag.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 61.93,
+      "id": 16,
+      "lip_sync": false,
+      "word_count": 5
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "Three days later, his mother announces his wedding, to another girl. So why didn't he need bags?",
+      "emotion": "suspenseful",
+      "t_start": 61.93,
+      "t_end": 68.5,
+      "id": 17,
+      "lip_sync": false,
+      "word_count": 17
+    }
+  ],
+  "spoken_word_count": 160,
+  "events": [
+    "lands_in_village",
+    "adopted_by_old_woman",
+    "years_of_tailoring",
+    "taranom_loves_merchant_son",
+    "elopement_plan",
+    "wedding_gift_ring"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "village_seamstress",
+        "location": "mountain_village",
+        "tag": "a homeless sorceress",
+        "goal": "wants a quiet life",
+        "stakes": "Her magic must stay hidden"
+      },
+      "taranom": {
+        "status": "eloping",
+        "location": "mountain_village"
+      }
+    }
+  },
+  "continuity_before": {
+    "lead_status": "throne_victor",
+    "wishes_left": 2,
+    "events_told_count": 31
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "warm",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "resolve",
+          "pose": "stand_ring"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "taranom",
+          "expr": "shock",
+          "pose": "stand_cloak"
+        },
+        {
+          "id": "zayna",
+          "expr": "stern",
+          "pose": "stand_ring"
+        }
+      ],
+      "insert": "sigil_wheel"
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "fierce",
+          "pose": "stand_ring"
+        },
+        {
+          "id": "taranom",
+          "expr": "stern",
+          "pose": "stand_cloak"
+        }
+      ],
+      "insert": "burned_grimoire"
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "taranom",
+          "expr": "mystic",
+          "pose": "stand_cloak"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}

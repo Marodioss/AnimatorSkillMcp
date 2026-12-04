@@ -1,0 +1,950 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 42,
+      "name": "cold_bags",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hit": 10
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 2,
+      "a": 42,
+      "b": 83,
+      "name": "cold_taranom_smile",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 3,
+      "a": 83,
+      "b": 163,
+      "name": "goal_news",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "calm",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE VILLAGE",
+      "locSub": "BELOW THE PEAKS",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 4,
+      "a": 163,
+      "b": 220,
+      "name": "goal_elope",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hit": 195
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 5,
+      "a": 220,
+      "b": 276,
+      "name": "goal_wary",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 6,
+      "a": 276,
+      "b": 340,
+      "name": "goal_forbid",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_right",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 7,
+      "a": 340,
+      "b": 384,
+      "name": "goal_loves",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 8,
+      "a": 384,
+      "b": 429,
+      "name": "goal_three_nights",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 9,
+      "a": 429,
+      "b": 491,
+      "name": "goal_past",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "valley_snow",
+      "locTitle": "YEARS AGO"
+    },
+    {
+      "id": 10,
+      "a": 491,
+      "b": 571,
+      "name": "goal_rescued",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "sorrow",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "embrace",
+          "expr": "gentle",
+          "costume": "granny",
+          "voice": "village_elder",
+          "scale": 0.9,
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 11,
+      "a": 571,
+      "b": 635,
+      "name": "goal_family",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "granny",
+          "voice": "village_elder",
+          "scale": 0.9,
+          "pos": [
+            0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 12,
+      "a": 635,
+      "b": 702,
+      "name": "obst_buried",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "calm",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 13,
+      "a": 702,
+      "b": 813,
+      "name": "obst_raise",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.6
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.2,
+            0.0,
+            -0.55
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "mountain_village",
+      "locTitle": "THE VILLAGE",
+      "locSub": "YEARS LATER"
+    },
+    {
+      "id": 14,
+      "a": 813,
+      "b": 861,
+      "name": "obst_queen",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hit": 834
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 15,
+      "a": 861,
+      "b": 928,
+      "name": "obst_silk",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 16,
+      "a": 928,
+      "b": 974,
+      "name": "obst_dream",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 17,
+      "a": 974,
+      "b": 1033,
+      "name": "obst_no_bags",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "smirk",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "camTarget": [
+        0.42,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": 18,
+      "a": 1033,
+      "b": 1132,
+      "name": "obst_smile",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "ominous",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 19,
+      "a": 1132,
+      "b": 1228,
+      "name": "turn_warn",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1,
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 20,
+      "a": 1228,
+      "b": 1326,
+      "name": "turn_laugh",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 21,
+      "a": 1326,
+      "b": 1441,
+      "name": "turn_ring_gift",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "ringColor": "#cfe3ff",
+          "hit": 1342
+        },
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 22,
+      "a": 1441,
+      "b": 1479,
+      "name": "turn_gift_face",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 23,
+      "a": 1479,
+      "b": 1562,
+      "name": "turn_spell",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "extreme_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "ringColor": "#cfe3ff",
+          "hit": 1500
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 24,
+      "a": 1562,
+      "b": 1617,
+      "name": "pay_happy",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "sorrow",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 25,
+      "a": 1617,
+      "b": 1723,
+      "name": "pay_gone",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [],
+      "location": "mountain_village",
+      "locTitle": "THREE NIGHTS LATER"
+    },
+    {
+      "id": 26,
+      "a": 1723,
+      "b": 1775,
+      "name": "pay_question",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 27,
+      "a": 1775,
+      "b": 1839,
+      "name": "cta_flag",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "smirk",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.0,
+            0.0,
+            -0.55
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 28,
+      "a": 1839,
+      "b": 1929,
+      "name": "loop_wedding",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 29,
+      "a": 1929,
+      "b": 1985,
+      "name": "loop_shock",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 30,
+      "a": 1985,
+      "b": 2040,
+      "name": "loop_where",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "ringColor": "#3dff9e",
+          "hit": 2026
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 31,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THE JOINED BROW"
+    }
+  ]
+}

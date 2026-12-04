@@ -1,0 +1,447 @@
+{
+  "episode_num": 1,
+  "slug": "arabastan_ep01",
+  "title": "The Shepherd's Mask",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "HER HUSBAND WAS THE ARCHMAGE.",
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "EPISODE I • THE SHEPHERD'S MASK",
+  "hud_right_badge": "ARC I • EP 01",
+  "cta_headline": "SHE FELL. SHE LIVED.",
+  "cta_subline": "WHO DRAGGED HER FROM THE SNOW?",
+  "cta_keyword": "MASK",
+  "source_chapters": [
+    1,
+    12
+  ],
+  "source_pages": [
+    [
+      17,
+      24
+    ],
+    [
+      253,
+      255
+    ]
+  ],
+  "source_page_range": [
+    17,
+    255
+  ],
+  "cast": [
+    "zayna",
+    "malik"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "a highland sorceress",
+    "goal": "hunts her father's killer",
+    "stakes": "Love may ruin everything",
+    "status": "alive",
+    "wishes_left": null,
+    "text": "Zayna, a highland sorceress, hunts her father's killer. Love may ruin everything."
+  },
+  "cold_open": "I love you. Forgive me.",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "narrator",
+        "text": "On Mount Sulaym, she hunts the hidden Grand Archmage."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Where is your Archmage? Bring him out!"
+      },
+      {
+        "speaker": "elder_mage",
+        "text": "Throw her to the wolves."
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "narrator",
+        "text": "Malik, a gentle shepherd, drives the wolves off and carries her home."
+      },
+      {
+        "speaker": "malik",
+        "text": "Tend my flock five years, and I'll lead you to him."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Five years. Then the Archmage dies."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "narrator",
+        "text": "By year four, she's his wife."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Malik? Your side of the bed is cold."
+      },
+      {
+        "speaker": "narrator",
+        "text": "His footprints climb to the summit, where hooded mages kneel before a cloaked figure."
+      },
+      {
+        "speaker": "zayna",
+        "text": "No. Malik?"
+      },
+      {
+        "speaker": "malik",
+        "text": "I love you, Zayna. But this world isn't for women."
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "malik",
+        "text": "Sleep, my love."
+      },
+      {
+        "speaker": "narrator",
+        "text": "The blade is black frost. She stumbles off the cliff."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Wind, catch me!"
+      },
+      {
+        "speaker": "narrator",
+        "text": "She lands broken, but breathing. Would you ever trust a kind stranger again?"
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Comment the moment you knew he was lying.",
+    "loop_line": "Something drags her into the dark, and her father's killer still walks free."
+  },
+  "viewer_question": "Would you ever trust a kind stranger again?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "malik",
+      "text": "I love you. Forgive me.",
+      "emotion": "whispers",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": true,
+      "word_count": 5
+    },
+    {
+      "section": "opener",
+      "speaker": "narrator",
+      "text": "Zayna, a highland sorceress, hunts her father's killer. Love may ruin everything.",
+      "emotion": "intrigued",
+      "t_start": 2.0,
+      "t_end": 7.0,
+      "id": 2,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "On Mount Sulaym, she hunts the hidden Grand Archmage.",
+      "emotion": "",
+      "t_start": 7.0,
+      "t_end": 11.01,
+      "id": 3,
+      "lip_sync": false,
+      "word_count": 9
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "Where is your Archmage? Bring him out!",
+      "emotion": "furious",
+      "t_start": 11.01,
+      "t_end": 14.13,
+      "id": 4,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "goal",
+      "speaker": "elder_mage",
+      "text": "Throw her to the wolves.",
+      "emotion": "menacing",
+      "t_start": 14.13,
+      "t_end": 16.35,
+      "id": 5,
+      "lip_sync": false,
+      "word_count": 5
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "Malik, a gentle shepherd, drives the wolves off and carries her home.",
+      "emotion": "",
+      "t_start": 16.35,
+      "t_end": 21.7,
+      "id": 6,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "obstacle",
+      "speaker": "malik",
+      "text": "Tend my flock five years, and I'll lead you to him.",
+      "emotion": "warm",
+      "t_start": 21.7,
+      "t_end": 26.6,
+      "id": 7,
+      "lip_sync": true,
+      "word_count": 11
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "Five years. Then the Archmage dies.",
+      "emotion": "determined",
+      "t_start": 26.6,
+      "t_end": 29.27,
+      "id": 8,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "By year four, she's his wife.",
+      "emotion": "",
+      "t_start": 29.27,
+      "t_end": 31.94,
+      "id": 9,
+      "lip_sync": false,
+      "word_count": 6
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "Malik? Your side of the bed is cold.",
+      "emotion": "whispers",
+      "t_start": 31.94,
+      "t_end": 35.5,
+      "id": 10,
+      "lip_sync": true,
+      "word_count": 8
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "His footprints climb to the summit, where hooded mages kneel before a cloaked figure.",
+      "emotion": "",
+      "t_start": 35.5,
+      "t_end": 41.74,
+      "id": 11,
+      "lip_sync": false,
+      "word_count": 14
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "No. Malik?",
+      "emotion": "shocked",
+      "t_start": 41.74,
+      "t_end": 42.63,
+      "id": 12,
+      "lip_sync": true,
+      "word_count": 2
+    },
+    {
+      "section": "turn",
+      "speaker": "malik",
+      "text": "I love you, Zayna. But this world isn't for women.",
+      "emotion": "cold",
+      "t_start": 42.63,
+      "t_end": 47.08,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 10
+    },
+    {
+      "section": "payoff",
+      "speaker": "malik",
+      "text": "Sleep, my love.",
+      "emotion": "whispers",
+      "t_start": 47.08,
+      "t_end": 48.42,
+      "id": 14,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "The blade is black frost. She stumbles off the cliff.",
+      "emotion": "",
+      "t_start": 48.42,
+      "t_end": 52.87,
+      "id": 15,
+      "lip_sync": false,
+      "word_count": 10
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Wind, catch me!",
+      "emotion": "desperate",
+      "t_start": 52.87,
+      "t_end": 54.21,
+      "id": 16,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "She lands broken, but breathing. Would you ever trust a kind stranger again?",
+      "emotion": "",
+      "t_start": 54.21,
+      "t_end": 60.0,
+      "id": 17,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Comment the moment you knew he was lying.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 63.24,
+      "id": 18,
+      "lip_sync": false,
+      "word_count": 8
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "Something drags her into the dark, and her father's killer still walks free.",
+      "emotion": "suspenseful",
+      "t_start": 63.24,
+      "t_end": 68.5,
+      "id": 19,
+      "lip_sync": false,
+      "word_count": 13
+    }
+  ],
+  "spoken_word_count": 157,
+  "events": [
+    "zayna_seeks_grand_archmage",
+    "valley_beating",
+    "shepherd_rescue",
+    "five_year_bargain",
+    "marriage_to_malik",
+    "malik_revealed_as_archmage",
+    "summit_betrayal_blade",
+    "cliff_fall_feather_spell"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "broken_survivor",
+        "location": "mt_sulaym_cliffs",
+        "rings_held": [],
+        "tag": "a highland sorceress",
+        "goal": "hunts her father's killer",
+        "stakes": "Love may ruin everything"
+      },
+      "malik": {
+        "status": "grand_archmage",
+        "location": "mt_sulaym"
+      }
+    },
+    "rings": {
+      "emerald_pact_ring": null
+    }
+  },
+  "continuity_before": {
+    "lead_status": "alive",
+    "wishes_left": null,
+    "events_told_count": 0
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "warm",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "gentle",
+          "pose": "warm_gaze"
+        },
+        {
+          "id": "malik",
+          "expr": "calm",
+          "pose": "stand_shepherd"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "frost",
+      "actors": [
+        {
+          "id": "malik",
+          "expr": "stern",
+          "pose": "betray_shed"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "shock",
+          "pose": "cliff_stumble"
+        },
+        {
+          "id": "malik",
+          "expr": "fierce",
+          "pose": "betray_lunge"
+        }
+      ],
+      "insert": "obsidian_blade"
+    },
+    {
+      "world": "frost",
+      "light": "frost",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "sorrow",
+          "pose": "kneel_snow"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}

@@ -44,3 +44,6 @@ temp_*/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local engine backups made before re-renders (kept on disk, not in git)
+*.bak_*

@@ -1,0 +1,59 @@
+{
+  "episode": "The Emerald Pact",
+  "slug": "arabastan_ep03",
+  "characters": [
+    {
+      "id": "zayna",
+      "name": "Zayna",
+      "coven": "frost_circle",
+      "role": "Highland mage & Frost Circle founder; father Harith slain by Jassar; betrayed by Malik; wields Emerald Pact Ring (3 wishes)",
+      "status_at_start": "self_taught_adept",
+      "rings_held": [],
+      "visual_spec": {
+        "skin": "#e8be9e",
+        "primary": "#4b3b75",
+        "secondary": "#d9c382",
+        "hair": "#1f1b24",
+        "iris": "#2fc973",
+        "height_scale": 1.0,
+        "accessories": [
+          "indigo_hooded_cloak",
+          "gold_trim_veil",
+          "wooden_prayer_beads",
+          "emerald_ring_aura"
+        ],
+        "signature_prop": "prayer_beads"
+      },
+      "voice": {
+        "archetype": "Mature commanding female",
+        "elevenlabs_voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+        "elevenlabs_name": "Alice",
+        "edge_tts_voice": "en-US-AriaNeural"
+      }
+    },
+    {
+      "id": "narrator",
+      "name": "Chronicler",
+      "coven": "meta",
+      "role": "Atmospheric dark-fantasy narrator guiding the 70-second episodic chronicle",
+      "status_at_start": "meta",
+      "rings_held": [],
+      "visual_spec": {
+        "skin": "#e8be9e",
+        "primary": "#241726",
+        "secondary": "#e8b84b",
+        "hair": "#241726",
+        "iris": "#e8b84b",
+        "height_scale": 1.0,
+        "accessories": [],
+        "signature_prop": "chronicle"
+      },
+      "voice": {
+        "archetype": "Warm captivating dark-fantasy storyteller",
+        "elevenlabs_voice_id": "ClJgKDmNG7k80szipMzi",
+        "elevenlabs_name": "User Selected Narrator (ClJgKDmNG7k80szipMzi)",
+        "edge_tts_voice": "en-GB-RyanNeural"
+      }
+    }
+  ]
+}

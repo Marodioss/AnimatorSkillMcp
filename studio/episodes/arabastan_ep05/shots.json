@@ -1,0 +1,960 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 28,
+      "name": "cold_hood",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "turn_reveal",
+          "expr": "ominous",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b",
+          "hit": 21
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 2,
+      "a": 28,
+      "b": 98,
+      "name": "cold_throne",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "smirk",
+          "pos": [
+            -0.15,
+            0.0,
+            -0.4
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna",
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 3,
+      "a": 98,
+      "b": 146,
+      "name": "goal_cliff",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.15,
+            0.0,
+            -0.4
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna",
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 4,
+      "a": 146,
+      "b": 221,
+      "name": "goal_husband",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "smirk",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 5,
+      "a": 221,
+      "b": 305,
+      "name": "goal_climbed",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "stern",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "smirk",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 6,
+      "a": 305,
+      "b": 373,
+      "name": "goal_ring_tease",
+      "light": "frost",
+      "insert": "emerald_ring",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TWO WISHES LEFT",
+      "insertSub": "WILL SHE USE THEM?"
+    },
+    {
+      "id": 7,
+      "a": 373,
+      "b": 402,
+      "name": "goal_use_them",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "point",
+          "expr": "smirk",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b",
+          "hit": 377
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 8,
+      "a": 402,
+      "b": 494,
+      "name": "goal_staff",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "ominous",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b",
+          "hit": 444
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 9,
+      "a": 494,
+      "b": 565,
+      "name": "goal_duel_wide",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 514
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle",
+      "locTitle": "THE SUMMIT",
+      "locSub": "UNTIL DAWN"
+    },
+    {
+      "id": 10,
+      "a": 565,
+      "b": 619,
+      "name": "goal_clash",
+      "light": "frost",
+      "insert": "macro_clash_impact",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THRONE OF ASH • 2 WISHES KEPT"
+    },
+    {
+      "id": 11,
+      "a": 619,
+      "b": 720,
+      "name": "goal_melt",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "arc_orbit",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 688
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 12,
+      "a": 720,
+      "b": 753,
+      "name": "obst_taunt",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 13,
+      "a": 753,
+      "b": 801,
+      "name": "obst_die_proud",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 777
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b",
+          "hit": 764
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 14,
+      "a": 801,
+      "b": 873,
+      "name": "obst_reach",
+      "light": "frost",
+      "insert": "macro_ring_restraint",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THRONE OF ASH • 2 WISHES KEPT"
+    },
+    {
+      "id": 15,
+      "a": 873,
+      "b": 940,
+      "name": "obst_stops",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "resolve",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 16,
+      "a": 940,
+      "b": 990,
+      "name": "obst_no_wish",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 17,
+      "a": 990,
+      "b": 1035,
+      "name": "obst_hands",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1015
+        },
+        {
+          "id": "malik",
+          "action": "shield",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "ringColor": "#ff3b6b"
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 18,
+      "a": 1035,
+      "b": 1106,
+      "name": "turn_wound",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1061
+        },
+        {
+          "id": "malik",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hit": 1091
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 19,
+      "a": 1106,
+      "b": 1198,
+      "name": "turn_mighty",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 20,
+      "a": 1198,
+      "b": 1268,
+      "name": "turn_kneel",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.35,
+            0.0,
+            -0.55
+          ],
+          "facing": -1,
+          "hit": 1228
+        }
+      ],
+      "location": "summit_circle",
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.55
+      ]
+    },
+    {
+      "id": 21,
+      "a": 1268,
+      "b": 1346,
+      "name": "turn_love",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.35,
+            0.0,
+            -0.55
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 22,
+      "a": 1346,
+      "b": 1398,
+      "name": "turn_doubt",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 23,
+      "a": 1398,
+      "b": 1468,
+      "name": "turn_memory_fall",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "falling",
+          "expr": "shock",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 1437
+        }
+      ],
+      "location": "fall_abyss"
+    },
+    {
+      "id": 24,
+      "a": 1468,
+      "b": 1531,
+      "name": "turn_would_you",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.35,
+            0.0,
+            -0.55
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 25,
+      "a": 1531,
+      "b": 1567,
+      "name": "pay_not",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 26,
+      "a": 1567,
+      "b": 1632,
+      "name": "pay_snap",
+      "light": "frost",
+      "insert": "staff_snap",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THRONE OF ASH • 2 WISHES KEPT"
+    },
+    {
+      "id": 27,
+      "a": 1632,
+      "b": 1747,
+      "name": "pay_drain",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "collapse",
+          "expr": "sorrow",
+          "pos": [
+            0.35,
+            0.0,
+            -0.55
+          ],
+          "facing": -1,
+          "hit": 1669
+        }
+      ],
+      "location": "summit_circle",
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.55
+      ]
+    },
+    {
+      "id": 28,
+      "a": 1747,
+      "b": 1817,
+      "name": "pay_warning",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "kneel",
+          "expr": "ominous",
+          "pos": [
+            0.35,
+            0.0,
+            -0.55
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 29,
+      "a": 1817,
+      "b": 1852,
+      "name": "pay_watch",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1821
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 30,
+      "a": 1852,
+      "b": 1922,
+      "name": "cta_walk",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "stern",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.6
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "cliff_edge"
+    },
+    {
+      "id": 31,
+      "a": 1922,
+      "b": 2040,
+      "name": "loop_throne",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "throne",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.22,
+            -0.95
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "camTarget": [
+        0.0,
+        0.6,
+        -0.95
+      ],
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 32,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THRONE OF ASH • 2 WISHES KEPT"
+    }
+  ]
+}
