@@ -1,0 +1,1333 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 41,
+      "name": "cold_return",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 24
+        }
+      ],
+      "location": "mountain_path",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 2,
+      "a": 41,
+      "b": 78,
+      "name": "cold_mages_laugh",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.6,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 3,
+      "a": 78,
+      "b": 116,
+      "name": "goal_miss_me",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "smirk",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 4,
+      "a": 116,
+      "b": 144,
+      "name": "goal_kill_her",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.6,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 5,
+      "a": 144,
+      "b": 176,
+      "name": "goal_flick",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 152
+        }
+      ],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.2,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 6,
+      "a": 176,
+      "b": 268,
+      "name": "goal_three",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.6,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 7,
+      "a": 268,
+      "b": 327,
+      "name": "goal_fallen",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [],
+      "location": "mountain_path",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.35,
+          "z": -1.0,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.85,
+          "z": -0.7,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 1.0,
+          "z": -1.4,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.6,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 8,
+      "a": 327,
+      "b": 413,
+      "name": "goal_council",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "stern",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "locTitle": "THE SUMMIT",
+      "locSub": "THIRTY MAGES",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        },
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": -0.2,
+          "z": -1.9,
+          "seed": 12
+        },
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.25,
+          "z": -2.0,
+          "facing": -1,
+          "seed": 13
+        },
+        {
+          "kind": "shadow",
+          "x": 1.35,
+          "z": -1.9,
+          "scale": 0.9,
+          "seed": 5
+        },
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "a": 413,
+      "b": 485,
+      "name": "goal_spirits",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": -0.2,
+          "z": -1.9,
+          "seed": 12
+        },
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.25,
+          "z": -2.0,
+          "facing": -1,
+          "seed": 13
+        },
+        {
+          "kind": "shadow",
+          "x": 1.35,
+          "z": -1.9,
+          "scale": 0.9,
+          "seed": 5
+        }
+      ],
+      "camTarget": [
+        0.6,
+        0.0,
+        -1.9
+      ]
+    },
+    {
+      "id": 10,
+      "a": 485,
+      "b": 560,
+      "name": "goal_captives",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        -0.75,
+        0.0,
+        -1.3
+      ]
+    },
+    {
+      "id": 11,
+      "a": 560,
+      "b": 641,
+      "name": "obst_sneer",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.55,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 12,
+      "a": 641,
+      "b": 683,
+      "name": "obst_chain_her",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        -0.75,
+        0.0,
+        -1.3
+      ]
+    },
+    {
+      "id": 13,
+      "a": 683,
+      "b": 742,
+      "name": "obst_feed_her",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 14,
+      "a": 742,
+      "b": 785,
+      "name": "obst_defiant",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 15,
+      "a": 785,
+      "b": 835,
+      "name": "obst_not_you",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        }
+      ],
+      "camTarget": [
+        0.55,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 16,
+      "a": 835,
+      "b": 901,
+      "name": "obst_threat",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": -0.2,
+          "z": -1.9,
+          "seed": 12
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.25,
+          "z": -2.0,
+          "facing": -1,
+          "seed": 13
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -1.2
+      ]
+    },
+    {
+      "id": 17,
+      "a": 901,
+      "b": 967,
+      "name": "turn_ring",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 951
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 18,
+      "a": 967,
+      "b": 1013,
+      "name": "turn_command",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 988
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 19,
+      "a": 1013,
+      "b": 1077,
+      "name": "turn_marid",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "fierce",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.2,
+          "z": -1.6,
+          "speaker": "marid",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        -0.1,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 20,
+      "a": 1077,
+      "b": 1103,
+      "name": "turn_wish",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 21,
+      "a": 1103,
+      "b": 1169,
+      "name": "turn_spare",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        -0.75,
+        0.0,
+        -1.3
+      ]
+    },
+    {
+      "id": 22,
+      "a": 1169,
+      "b": 1201,
+      "name": "pay_storm",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "stern",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.3,
+          "z": -1.9,
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 23,
+      "a": 1201,
+      "b": 1270,
+      "name": "pay_silence",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "chained",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 24,
+      "a": 1270,
+      "b": 1340,
+      "name": "pay_freed",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -1.2
+      ]
+    },
+    {
+      "id": 25,
+      "a": 1340,
+      "b": 1412,
+      "name": "pay_walk_free",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        },
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": 1.05,
+          "z": -1.5,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        -0.75,
+        0.0,
+        -1.3
+      ]
+    },
+    {
+      "id": 26,
+      "a": 1412,
+      "b": 1524,
+      "name": "pay_kneel",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        }
+      ],
+      "camTarget": [
+        0.55,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 27,
+      "a": 1524,
+      "b": 1612,
+      "name": "pay_warning",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.55,
+          "z": -0.9,
+          "facing": -1,
+          "scale": 1.05,
+          "seed": 11
+        }
+      ],
+      "camTarget": [
+        0.55,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 28,
+      "a": 1612,
+      "b": 1691,
+      "name": "pay_let_him",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.35
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 29,
+      "a": 1691,
+      "b": 1758,
+      "name": "pay_question",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "stern",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.6
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.95,
+          "z": -1.2,
+          "seed": 1
+        },
+        {
+          "kind": "captive",
+          "mode": "free",
+          "x": -0.55,
+          "z": -1.6,
+          "seed": 2
+        }
+      ],
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 30,
+      "a": 1758,
+      "b": 1867,
+      "name": "cta_throne",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "throne",
+          "expr": "smirk",
+          "pos": [
+            0.0,
+            0.22,
+            -0.95
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "summit_circle",
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 31,
+      "a": 1867,
+      "b": 1941,
+      "name": "loop_throne",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "throne",
+          "expr": "smirk",
+          "pos": [
+            0.0,
+            0.22,
+            -0.95
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "summit_circle",
+      "locTitle": "TWO WISHES LEFT",
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 32,
+      "a": 1941,
+      "b": 2040,
+      "name": "loop_ring",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "throne",
+          "expr": "smirk",
+          "pos": [
+            0.0,
+            0.22,
+            -0.95
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "summit_circle",
+      "props": [
+        "throne"
+      ]
+    },
+    {
+      "id": 33,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "WISH 1 / 3 SPENT"
+    }
+  ]
+}

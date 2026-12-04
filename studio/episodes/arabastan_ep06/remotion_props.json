@@ -1,0 +1,3848 @@
+{
+  "words": [
+    {
+      "w": "Bags?",
+      "raw": "Bags?",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 0.3,
+      "e": 0.508,
+      "f_start": 9,
+      "f_end": 15,
+      "viseme": "mbp"
+    },
+    {
+      "w": "We",
+      "raw": "We",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 0.775,
+      "e": 1.308,
+      "f_start": 23,
+      "f_end": 39,
+      "viseme": "wq"
+    },
+    {
+      "w": "won't",
+      "raw": "won't",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 1.328,
+      "e": 1.468,
+      "f_start": 40,
+      "f_end": 44,
+      "viseme": "wq"
+    },
+    {
+      "w": "need",
+      "raw": "need",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 1.5,
+      "e": 1.628,
+      "f_start": 45,
+      "f_end": 49,
+      "viseme": "e"
+    },
+    {
+      "w": "bags.",
+      "raw": "bags.",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 1.74,
+      "e": 2.238,
+      "f_start": 52,
+      "f_end": 67,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Aunt",
+      "raw": "Aunt",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 2.854,
+      "e": 2.894,
+      "f_start": 86,
+      "f_end": 87,
+      "viseme": "u"
+    },
+    {
+      "w": "Zayna,",
+      "raw": "Zayna,",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 2.96,
+      "e": 3.36,
+      "f_start": 89,
+      "f_end": 101,
+      "viseme": "ai"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 3.38,
+      "e": 3.44,
+      "f_start": 101,
+      "f_end": 103,
+      "viseme": "e"
+    },
+    {
+      "w": "village",
+      "raw": "village",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 3.49,
+      "e": 3.84,
+      "f_start": 105,
+      "f_end": 115,
+      "viseme": "fv"
+    },
+    {
+      "w": "seamstress,",
+      "raw": "seamstress,",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 3.904,
+      "e": 4.6,
+      "f_start": 117,
+      "f_end": 138,
+      "viseme": "e"
+    },
+    {
+      "w": "guess",
+      "raw": "guess",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 4.62,
+      "e": 4.72,
+      "f_start": 139,
+      "f_end": 142,
+      "viseme": "u"
+    },
+    {
+      "w": "what?",
+      "raw": "what?",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 4.784,
+      "e": 5.09,
+      "f_start": 144,
+      "f_end": 153,
+      "viseme": "wq"
+    },
+    {
+      "w": "I'm",
+      "raw": "I'm",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 5.52,
+      "e": 5.68,
+      "f_start": 166,
+      "f_end": 170,
+      "viseme": "e"
+    },
+    {
+      "w": "running",
+      "raw": "running",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 5.71,
+      "e": 5.92,
+      "f_start": 171,
+      "f_end": 178,
+      "viseme": "u"
+    },
+    {
+      "w": "away",
+      "raw": "away",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 5.968,
+      "e": 6.16,
+      "f_start": 179,
+      "f_end": 185,
+      "viseme": "o"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 6.187,
+      "e": 6.24,
+      "f_start": 186,
+      "f_end": 187,
+      "viseme": "o"
+    },
+    {
+      "w": "get",
+      "raw": "get",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 6.28,
+      "e": 6.4,
+      "f_start": 188,
+      "f_end": 192,
+      "viseme": "e"
+    },
+    {
+      "w": "married!",
+      "raw": "married!",
+      "seg": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 6.47,
+      "e": 7.04,
+      "f_start": 194,
+      "f_end": 211,
+      "viseme": "mbp"
+    },
+    {
+      "w": "With",
+      "raw": "With",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 7.433,
+      "e": 7.481,
+      "f_start": 223,
+      "f_end": 224,
+      "viseme": "wq"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 7.521,
+      "e": 7.641,
+      "f_start": 226,
+      "f_end": 229,
+      "viseme": "e"
+    },
+    {
+      "w": "cattle",
+      "raw": "cattle",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 7.698,
+      "e": 8.041,
+      "f_start": 231,
+      "f_end": 241,
+      "viseme": "e"
+    },
+    {
+      "w": "merchant's",
+      "raw": "merchant's",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 8.103,
+      "e": 8.681,
+      "f_start": 243,
+      "f_end": 260,
+      "viseme": "mbp"
+    },
+    {
+      "w": "son?",
+      "raw": "son?",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 8.781,
+      "e": 9.161,
+      "f_start": 263,
+      "f_end": 275,
+      "viseme": "o"
+    },
+    {
+      "w": "His",
+      "raw": "His",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 9.301,
+      "e": 9.721,
+      "f_start": 279,
+      "f_end": 292,
+      "viseme": "e"
+    },
+    {
+      "w": "family",
+      "raw": "family",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 9.778,
+      "e": 10.121,
+      "f_start": 293,
+      "f_end": 304,
+      "viseme": "fv"
+    },
+    {
+      "w": "forbids",
+      "raw": "forbids",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 10.169,
+      "e": 10.601,
+      "f_start": 305,
+      "f_end": 318,
+      "viseme": "fv"
+    },
+    {
+      "w": "it.",
+      "raw": "it.",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 10.734,
+      "e": 11.051,
+      "f_start": 322,
+      "f_end": 332,
+      "viseme": "e"
+    },
+    {
+      "w": "He",
+      "raw": "He",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 11.418,
+      "e": 11.458,
+      "f_start": 343,
+      "f_end": 344,
+      "viseme": "e"
+    },
+    {
+      "w": "loves",
+      "raw": "loves",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 11.496,
+      "e": 11.829,
+      "f_start": 345,
+      "f_end": 355,
+      "viseme": "o"
+    },
+    {
+      "w": "me,",
+      "raw": "me,",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 11.909,
+      "e": 12.149,
+      "f_start": 357,
+      "f_end": 364,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Aunt.",
+      "raw": "Aunt.",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 12.245,
+      "e": 12.679,
+      "f_start": 367,
+      "f_end": 380,
+      "viseme": "u"
+    },
+    {
+      "w": "We",
+      "raw": "We",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 12.896,
+      "e": 13.029,
+      "f_start": 387,
+      "f_end": 391,
+      "viseme": "wq"
+    },
+    {
+      "w": "leave",
+      "raw": "leave",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 13.069,
+      "e": 13.269,
+      "f_start": 392,
+      "f_end": 398,
+      "viseme": "e"
+    },
+    {
+      "w": "in",
+      "raw": "in",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 13.296,
+      "e": 13.349,
+      "f_start": 399,
+      "f_end": 400,
+      "viseme": "e"
+    },
+    {
+      "w": "three",
+      "raw": "three",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 13.389,
+      "e": 13.589,
+      "f_start": 402,
+      "f_end": 408,
+      "viseme": "e"
+    },
+    {
+      "w": "nights.",
+      "raw": "nights.",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 13.669,
+      "e": 14.149,
+      "f_start": 410,
+      "f_end": 424,
+      "viseme": "e"
+    },
+    {
+      "w": "Years",
+      "raw": "Years",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 14.415,
+      "e": 14.655,
+      "f_start": 432,
+      "f_end": 440,
+      "viseme": "e"
+    },
+    {
+      "w": "ago,",
+      "raw": "ago,",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 14.775,
+      "e": 15.185,
+      "f_start": 443,
+      "f_end": 456,
+      "viseme": "o"
+    },
+    {
+      "w": "an",
+      "raw": "an",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 15.508,
+      "e": 15.615,
+      "f_start": 465,
+      "f_end": 468,
+      "viseme": "ai"
+    },
+    {
+      "w": "old",
+      "raw": "old",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 15.695,
+      "e": 15.935,
+      "f_start": 471,
+      "f_end": 478,
+      "viseme": "o"
+    },
+    {
+      "w": "woman",
+      "raw": "woman",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 16.015,
+      "e": 16.415,
+      "f_start": 480,
+      "f_end": 492,
+      "viseme": "wq"
+    },
+    {
+      "w": "pulled",
+      "raw": "pulled",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 16.461,
+      "e": 16.735,
+      "f_start": 494,
+      "f_end": 502,
+      "viseme": "mbp"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 16.775,
+      "e": 16.815,
+      "f_start": 503,
+      "f_end": 504,
+      "viseme": "ai"
+    },
+    {
+      "w": "ragged",
+      "raw": "ragged",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 16.915,
+      "e": 17.375,
+      "f_start": 507,
+      "f_end": 521,
+      "viseme": "e"
+    },
+    {
+      "w": "stranger",
+      "raw": "stranger",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 17.428,
+      "e": 17.855,
+      "f_start": 523,
+      "f_end": 536,
+      "viseme": "e"
+    },
+    {
+      "w": "from",
+      "raw": "from",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 17.887,
+      "e": 18.015,
+      "f_start": 537,
+      "f_end": 540,
+      "viseme": "fv"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 18.055,
+      "e": 18.175,
+      "f_start": 542,
+      "f_end": 545,
+      "viseme": "e"
+    },
+    {
+      "w": "snow.",
+      "raw": "snow.",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 18.271,
+      "e": 18.735,
+      "f_start": 548,
+      "f_end": 562,
+      "viseme": "o"
+    },
+    {
+      "w": "From",
+      "raw": "From",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 19.13,
+      "e": 19.17,
+      "f_start": 574,
+      "f_end": 575,
+      "viseme": "fv"
+    },
+    {
+      "w": "today,",
+      "raw": "today,",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 19.229,
+      "e": 19.612,
+      "f_start": 577,
+      "f_end": 588,
+      "viseme": "o"
+    },
+    {
+      "w": "we",
+      "raw": "we",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 19.935,
+      "e": 20.042,
+      "f_start": 598,
+      "f_end": 601,
+      "viseme": "wq"
+    },
+    {
+      "w": "are",
+      "raw": "are",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 20.082,
+      "e": 20.202,
+      "f_start": 602,
+      "f_end": 606,
+      "viseme": "e"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 20.234,
+      "e": 20.362,
+      "f_start": 607,
+      "f_end": 611,
+      "viseme": "u"
+    },
+    {
+      "w": "family.",
+      "raw": "family.",
+      "seg": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "s": 20.431,
+      "e": 21.002,
+      "f_start": 613,
+      "f_end": 630,
+      "viseme": "fv"
+    },
+    {
+      "w": "So",
+      "raw": "So",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.269,
+      "e": 21.509,
+      "f_start": 638,
+      "f_end": 645,
+      "viseme": "o"
+    },
+    {
+      "w": "Zayna",
+      "raw": "Zayna",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.589,
+      "e": 21.989,
+      "f_start": 648,
+      "f_end": 660,
+      "viseme": "ai"
+    },
+    {
+      "w": "buried",
+      "raw": "buried",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.058,
+      "e": 22.469,
+      "f_start": 662,
+      "f_end": 674,
+      "viseme": "mbp"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.509,
+      "e": 22.629,
+      "f_start": 675,
+      "f_end": 679,
+      "viseme": "e"
+    },
+    {
+      "w": "magic",
+      "raw": "magic",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.709,
+      "e": 23.109,
+      "f_start": 681,
+      "f_end": 693,
+      "viseme": "mbp"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 23.189,
+      "e": 23.429,
+      "f_start": 696,
+      "f_end": 703,
+      "viseme": "ai"
+    },
+    {
+      "w": "helped",
+      "raw": "helped",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 23.486,
+      "e": 23.829,
+      "f_start": 705,
+      "f_end": 715,
+      "viseme": "e"
+    },
+    {
+      "w": "raise",
+      "raw": "raise",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 23.896,
+      "e": 24.229,
+      "f_start": 717,
+      "f_end": 727,
+      "viseme": "e"
+    },
+    {
+      "w": "Taranom,",
+      "raw": "Taranom,",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 24.309,
+      "e": 25.079,
+      "f_start": 729,
+      "f_end": 752,
+      "viseme": "o"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 25.309,
+      "e": 25.429,
+      "f_start": 759,
+      "f_end": 763,
+      "viseme": "e"
+    },
+    {
+      "w": "joined-brow",
+      "raw": "joined-brow",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 25.498,
+      "e": 26.309,
+      "f_start": 765,
+      "f_end": 789,
+      "viseme": "o"
+    },
+    {
+      "w": "girl.",
+      "raw": "girl.",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 26.405,
+      "e": 26.839,
+      "f_start": 792,
+      "f_end": 805,
+      "viseme": "e"
+    },
+    {
+      "w": "I'll",
+      "raw": "I'll",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 27.185,
+      "e": 27.305,
+      "f_start": 816,
+      "f_end": 819,
+      "viseme": "e"
+    },
+    {
+      "w": "make",
+      "raw": "make",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 27.353,
+      "e": 27.545,
+      "f_start": 821,
+      "f_end": 826,
+      "viseme": "mbp"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 27.565,
+      "e": 27.625,
+      "f_start": 827,
+      "f_end": 829,
+      "viseme": "e"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 27.665,
+      "e": 27.705,
+      "f_start": 830,
+      "f_end": 831,
+      "viseme": "ai"
+    },
+    {
+      "w": "queen,",
+      "raw": "queen,",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 27.772,
+      "e": 28.185,
+      "f_start": 833,
+      "f_end": 846,
+      "viseme": "wq"
+    },
+    {
+      "w": "Aunt.",
+      "raw": "Aunt.",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 28.249,
+      "e": 28.585,
+      "f_start": 847,
+      "f_end": 858,
+      "viseme": "u"
+    },
+    {
+      "w": "Silk,",
+      "raw": "Silk,",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 28.809,
+      "e": 29.755,
+      "f_start": 864,
+      "f_end": 893,
+      "viseme": "e"
+    },
+    {
+      "w": "gold,",
+      "raw": "gold,",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 30.281,
+      "e": 30.715,
+      "f_start": 908,
+      "f_end": 921,
+      "viseme": "o"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 31.025,
+      "e": 31.145,
+      "f_start": 931,
+      "f_end": 934,
+      "viseme": "ai"
+    },
+    {
+      "w": "house",
+      "raw": "house",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 31.198,
+      "e": 31.465,
+      "f_start": 936,
+      "f_end": 944,
+      "viseme": "u"
+    },
+    {
+      "w": "of",
+      "raw": "of",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 31.518,
+      "e": 31.625,
+      "f_start": 946,
+      "f_end": 949,
+      "viseme": "o"
+    },
+    {
+      "w": "our",
+      "raw": "our",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 31.665,
+      "e": 31.785,
+      "f_start": 950,
+      "f_end": 954,
+      "viseme": "u"
+    },
+    {
+      "w": "own.",
+      "raw": "own.",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 31.865,
+      "e": 32.155,
+      "f_start": 956,
+      "f_end": 965,
+      "viseme": "o"
+    },
+    {
+      "w": "But",
+      "raw": "But",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 32.58,
+      "e": 32.74,
+      "f_start": 977,
+      "f_end": 982,
+      "viseme": "mbp"
+    },
+    {
+      "w": "he",
+      "raw": "he",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 32.793,
+      "e": 32.9,
+      "f_start": 984,
+      "f_end": 987,
+      "viseme": "e"
+    },
+    {
+      "w": "brings",
+      "raw": "brings",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 32.969,
+      "e": 33.38,
+      "f_start": 989,
+      "f_end": 1001,
+      "viseme": "mbp"
+    },
+    {
+      "w": "no",
+      "raw": "no",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 33.46,
+      "e": 33.62,
+      "f_start": 1004,
+      "f_end": 1009,
+      "viseme": "o"
+    },
+    {
+      "w": "bags,",
+      "raw": "bags,",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 33.748,
+      "e": 34.31,
+      "f_start": 1012,
+      "f_end": 1029,
+      "viseme": "mbp"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 34.52,
+      "e": 34.58,
+      "f_start": 1036,
+      "f_end": 1037,
+      "viseme": "ai"
+    },
+    {
+      "w": "his",
+      "raw": "his",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 34.64,
+      "e": 34.82,
+      "f_start": 1039,
+      "f_end": 1045,
+      "viseme": "e"
+    },
+    {
+      "w": "smile",
+      "raw": "smile",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 34.913,
+      "e": 35.38,
+      "f_start": 1047,
+      "f_end": 1061,
+      "viseme": "e"
+    },
+    {
+      "w": "never",
+      "raw": "never",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 35.487,
+      "e": 36.02,
+      "f_start": 1065,
+      "f_end": 1081,
+      "viseme": "e"
+    },
+    {
+      "w": "reaches",
+      "raw": "reaches",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.09,
+      "e": 36.58,
+      "f_start": 1083,
+      "f_end": 1097,
+      "viseme": "e"
+    },
+    {
+      "w": "his",
+      "raw": "his",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.62,
+      "e": 36.74,
+      "f_start": 1099,
+      "f_end": 1102,
+      "viseme": "e"
+    },
+    {
+      "w": "eyes.",
+      "raw": "eyes.",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.852,
+      "e": 37.451,
+      "f_start": 1106,
+      "f_end": 1124,
+      "viseme": "e"
+    },
+    {
+      "w": "If",
+      "raw": "If",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 37.838,
+      "e": 37.878,
+      "f_start": 1135,
+      "f_end": 1136,
+      "viseme": "e"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 37.925,
+      "e": 38.105,
+      "f_start": 1138,
+      "f_end": 1143,
+      "viseme": "u"
+    },
+    {
+      "w": "hurt",
+      "raw": "hurt",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 38.185,
+      "e": 38.505,
+      "f_start": 1146,
+      "f_end": 1155,
+      "viseme": "u"
+    },
+    {
+      "w": "her,",
+      "raw": "her,",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 38.565,
+      "e": 38.795,
+      "f_start": 1157,
+      "f_end": 1164,
+      "viseme": "e"
+    },
+    {
+      "w": "you'll",
+      "raw": "you'll",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 39.185,
+      "e": 39.465,
+      "f_start": 1176,
+      "f_end": 1184,
+      "viseme": "u"
+    },
+    {
+      "w": "answer",
+      "raw": "answer",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 39.545,
+      "e": 40.025,
+      "f_start": 1186,
+      "f_end": 1201,
+      "viseme": "e"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 40.105,
+      "e": 40.265,
+      "f_start": 1203,
+      "f_end": 1208,
+      "viseme": "o"
+    },
+    {
+      "w": "me.",
+      "raw": "me.",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 40.425,
+      "e": 40.745,
+      "f_start": 1213,
+      "f_end": 1222,
+      "viseme": "mbp"
+    },
+    {
+      "w": "To",
+      "raw": "To",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 41.036,
+      "e": 41.076,
+      "f_start": 1231,
+      "f_end": 1232,
+      "viseme": "o"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 41.143,
+      "e": 41.223,
+      "f_start": 1234,
+      "f_end": 1237,
+      "viseme": "ai"
+    },
+    {
+      "w": "seamstress?",
+      "raw": "seamstress?",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 41.303,
+      "e": 42.263,
+      "f_start": 1239,
+      "f_end": 1268,
+      "viseme": "e"
+    },
+    {
+      "w": "Ha...",
+      "raw": "Ha...",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 42.316,
+      "e": 42.503,
+      "f_start": 1269,
+      "f_end": 1275,
+      "viseme": "ai"
+    },
+    {
+      "w": "Of",
+      "raw": "Of",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 42.663,
+      "e": 42.983,
+      "f_start": 1280,
+      "f_end": 1289,
+      "viseme": "o"
+    },
+    {
+      "w": "course,",
+      "raw": "course,",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 43.052,
+      "e": 43.543,
+      "f_start": 1292,
+      "f_end": 1306,
+      "viseme": "u"
+    },
+    {
+      "w": "Aunt.",
+      "raw": "Aunt.",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "s": 43.607,
+      "e": 44.023,
+      "f_start": 1308,
+      "f_end": 1321,
+      "viseme": "u"
+    },
+    {
+      "w": "Zayna",
+      "raw": "Zayna",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 44.29,
+      "e": 44.61,
+      "f_start": 1329,
+      "f_end": 1338,
+      "viseme": "ai"
+    },
+    {
+      "w": "slips",
+      "raw": "slips",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 44.69,
+      "e": 45.09,
+      "f_start": 1341,
+      "f_end": 1353,
+      "viseme": "e"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 45.13,
+      "e": 45.25,
+      "f_start": 1354,
+      "f_end": 1358,
+      "viseme": "e"
+    },
+    {
+      "w": "silver",
+      "raw": "silver",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 45.319,
+      "e": 45.73,
+      "f_start": 1360,
+      "f_end": 1372,
+      "viseme": "e"
+    },
+    {
+      "w": "ring",
+      "raw": "ring",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 45.826,
+      "e": 46.21,
+      "f_start": 1375,
+      "f_end": 1386,
+      "viseme": "e"
+    },
+    {
+      "w": "onto",
+      "raw": "onto",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 46.29,
+      "e": 46.61,
+      "f_start": 1389,
+      "f_end": 1398,
+      "viseme": "o"
+    },
+    {
+      "w": "Taranom's",
+      "raw": "Taranom's",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 46.69,
+      "e": 47.25,
+      "f_start": 1401,
+      "f_end": 1418,
+      "viseme": "o"
+    },
+    {
+      "w": "finger.",
+      "raw": "finger.",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 47.307,
+      "e": 47.73,
+      "f_start": 1419,
+      "f_end": 1432,
+      "viseme": "fv"
+    },
+    {
+      "w": "A",
+      "raw": "A",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 48.13,
+      "e": 48.53,
+      "f_start": 1444,
+      "f_end": 1456,
+      "viseme": "ai"
+    },
+    {
+      "w": "wedding",
+      "raw": "wedding",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 48.57,
+      "e": 48.85,
+      "f_start": 1457,
+      "f_end": 1466,
+      "viseme": "wq"
+    },
+    {
+      "w": "gift,",
+      "raw": "gift,",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 48.93,
+      "e": 49.33,
+      "f_start": 1468,
+      "f_end": 1480,
+      "viseme": "e"
+    },
+    {
+      "w": "with",
+      "raw": "with",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 49.41,
+      "e": 49.73,
+      "f_start": 1482,
+      "f_end": 1492,
+      "viseme": "wq"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 49.81,
+      "e": 49.89,
+      "f_start": 1494,
+      "f_end": 1497,
+      "viseme": "ai"
+    },
+    {
+      "w": "spell",
+      "raw": "spell",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 49.97,
+      "e": 50.37,
+      "f_start": 1499,
+      "f_end": 1511,
+      "viseme": "e"
+    },
+    {
+      "w": "hidden",
+      "raw": "hidden",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 50.416,
+      "e": 50.69,
+      "f_start": 1512,
+      "f_end": 1521,
+      "viseme": "e"
+    },
+    {
+      "w": "inside.",
+      "raw": "inside.",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 50.793,
+      "e": 51.49,
+      "f_start": 1524,
+      "f_end": 1545,
+      "viseme": "e"
+    },
+    {
+      "w": "Be",
+      "raw": "Be",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 52.176,
+      "e": 52.283,
+      "f_start": 1565,
+      "f_end": 1568,
+      "viseme": "mbp"
+    },
+    {
+      "w": "happy",
+      "raw": "happy",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 52.35,
+      "e": 52.683,
+      "f_start": 1570,
+      "f_end": 1580,
+      "viseme": "ai"
+    },
+    {
+      "w": "for",
+      "raw": "for",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 52.743,
+      "e": 52.923,
+      "f_start": 1582,
+      "f_end": 1588,
+      "viseme": "fv"
+    },
+    {
+      "w": "me,",
+      "raw": "me,",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 52.976,
+      "e": 53.163,
+      "f_start": 1589,
+      "f_end": 1595,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Aunt.",
+      "raw": "Aunt.",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "s": 53.243,
+      "e": 53.723,
+      "f_start": 1597,
+      "f_end": 1612,
+      "viseme": "u"
+    },
+    {
+      "w": "Three",
+      "raw": "Three",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 53.989,
+      "e": 54.229,
+      "f_start": 1620,
+      "f_end": 1627,
+      "viseme": "e"
+    },
+    {
+      "w": "nights",
+      "raw": "nights",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 54.286,
+      "e": 54.629,
+      "f_start": 1629,
+      "f_end": 1639,
+      "viseme": "e"
+    },
+    {
+      "w": "later,",
+      "raw": "later,",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 54.709,
+      "e": 55.159,
+      "f_start": 1641,
+      "f_end": 1655,
+      "viseme": "e"
+    },
+    {
+      "w": "Taranom",
+      "raw": "Taranom",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 55.549,
+      "e": 56.229,
+      "f_start": 1666,
+      "f_end": 1687,
+      "viseme": "o"
+    },
+    {
+      "w": "is",
+      "raw": "is",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 56.336,
+      "e": 56.549,
+      "f_start": 1690,
+      "f_end": 1696,
+      "viseme": "e"
+    },
+    {
+      "w": "gone.",
+      "raw": "gone.",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 56.661,
+      "e": 57.269,
+      "f_start": 1700,
+      "f_end": 1718,
+      "viseme": "o"
+    },
+    {
+      "w": "Would",
+      "raw": "Would",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.536,
+      "e": 57.776,
+      "f_start": 1726,
+      "f_end": 1733,
+      "viseme": "wq"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.796,
+      "e": 57.856,
+      "f_start": 1734,
+      "f_end": 1736,
+      "viseme": "u"
+    },
+    {
+      "w": "have",
+      "raw": "have",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.904,
+      "e": 58.096,
+      "f_start": 1737,
+      "f_end": 1743,
+      "viseme": "e"
+    },
+    {
+      "w": "stopped",
+      "raw": "stopped",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.146,
+      "e": 58.496,
+      "f_start": 1744,
+      "f_end": 1755,
+      "viseme": "o"
+    },
+    {
+      "w": "her?",
+      "raw": "her?",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.536,
+      "e": 58.706,
+      "f_start": 1756,
+      "f_end": 1761,
+      "viseme": "e"
+    },
+    {
+      "w": "Comment",
+      "raw": "Comment",
+      "seg": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 59.271,
+      "e": 59.388,
+      "f_start": 1778,
+      "f_end": 1782,
+      "viseme": "o"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 59.436,
+      "e": 59.628,
+      "f_start": 1783,
+      "f_end": 1789,
+      "viseme": "u"
+    },
+    {
+      "w": "biggest",
+      "raw": "biggest",
+      "seg": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 59.688,
+      "e": 60.108,
+      "f_start": 1791,
+      "f_end": 1803,
+      "viseme": "mbp"
+    },
+    {
+      "w": "red",
+      "raw": "red",
+      "seg": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.168,
+      "e": 60.348,
+      "f_start": 1805,
+      "f_end": 1810,
+      "viseme": "e"
+    },
+    {
+      "w": "flag.",
+      "raw": "flag.",
+      "seg": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.46,
+      "e": 60.988,
+      "f_start": 1814,
+      "f_end": 1830,
+      "viseme": "fv"
+    },
+    {
+      "w": "Three",
+      "raw": "Three",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.405,
+      "e": 61.445,
+      "f_start": 1842,
+      "f_end": 1843,
+      "viseme": "e"
+    },
+    {
+      "w": "days",
+      "raw": "days",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.525,
+      "e": 61.845,
+      "f_start": 1846,
+      "f_end": 1855,
+      "viseme": "ai"
+    },
+    {
+      "w": "later,",
+      "raw": "later,",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.912,
+      "e": 62.295,
+      "f_start": 1857,
+      "f_end": 1869,
+      "viseme": "e"
+    },
+    {
+      "w": "his",
+      "raw": "his",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.525,
+      "e": 62.645,
+      "f_start": 1876,
+      "f_end": 1879,
+      "viseme": "e"
+    },
+    {
+      "w": "mother",
+      "raw": "mother",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.702,
+      "e": 63.045,
+      "f_start": 1881,
+      "f_end": 1891,
+      "viseme": "mbp"
+    },
+    {
+      "w": "announces",
+      "raw": "announces",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.101,
+      "e": 63.605,
+      "f_start": 1893,
+      "f_end": 1908,
+      "viseme": "u"
+    },
+    {
+      "w": "his",
+      "raw": "his",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.645,
+      "e": 63.765,
+      "f_start": 1909,
+      "f_end": 1913,
+      "viseme": "e"
+    },
+    {
+      "w": "wedding,",
+      "raw": "wedding,",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.815,
+      "e": 64.245,
+      "f_start": 1914,
+      "f_end": 1927,
+      "viseme": "wq"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 64.405,
+      "e": 64.725,
+      "f_start": 1932,
+      "f_end": 1942,
+      "viseme": "o"
+    },
+    {
+      "w": "another",
+      "raw": "another",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 64.785,
+      "e": 65.205,
+      "f_start": 1944,
+      "f_end": 1956,
+      "viseme": "o"
+    },
+    {
+      "w": "girl.",
+      "raw": "girl.",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.285,
+      "e": 65.685,
+      "f_start": 1959,
+      "f_end": 1971,
+      "viseme": "e"
+    },
+    {
+      "w": "So",
+      "raw": "So",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.272,
+      "e": 67.445,
+      "f_start": 1988,
+      "f_end": 2023,
+      "viseme": "o"
+    },
+    {
+      "w": "why",
+      "raw": "why",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 67.505,
+      "e": 67.685,
+      "f_start": 2025,
+      "f_end": 2031,
+      "viseme": "wq"
+    },
+    {
+      "w": "didn't",
+      "raw": "didn't",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 67.733,
+      "e": 68.005,
+      "f_start": 2032,
+      "f_end": 2040,
+      "viseme": "e"
+    },
+    {
+      "w": "he",
+      "raw": "he",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.032,
+      "e": 68.085,
+      "f_start": 2041,
+      "f_end": 2043,
+      "viseme": "e"
+    },
+    {
+      "w": "need",
+      "raw": "need",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.149,
+      "e": 68.405,
+      "f_start": 2044,
+      "f_end": 2052,
+      "viseme": "e"
+    },
+    {
+      "w": "bags?",
+      "raw": "bags?",
+      "seg": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.533,
+      "e": 69.095,
+      "f_start": 2056,
+      "f_end": 2073,
+      "viseme": "mbp"
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "scene": 1,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "start": 0.056,
+      "end": 2.324,
+      "dur": 2.268,
+      "f_start": 2,
+      "f_end": 70,
+      "word_count": 5,
+      "text": "Bags? We won't need bags."
+    },
+    {
+      "id": 2,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "start": 2.749,
+      "end": 7.04,
+      "dur": 4.291,
+      "f_start": 82,
+      "f_end": 211,
+      "word_count": 13,
+      "text": "Aunt Zayna, the village seamstress, guess what? I'm running away to get married!"
+    },
+    {
+      "id": 3,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 7.306,
+      "end": 11.115,
+      "dur": 3.809,
+      "f_start": 219,
+      "f_end": 333,
+      "word_count": 9,
+      "text": "With the cattle merchant's son? His family forbids it."
+    },
+    {
+      "id": 4,
+      "scene": 3,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "start": 11.382,
+      "end": 14.149,
+      "dur": 2.767,
+      "f_start": 341,
+      "f_end": 424,
+      "word_count": 9,
+      "text": "He loves me, Aunt. We leave in three nights."
+    },
+    {
+      "id": 5,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 14.415,
+      "end": 18.735,
+      "dur": 4.32,
+      "f_start": 432,
+      "f_end": 562,
+      "word_count": 12,
+      "text": "Years ago, an old woman pulled a ragged stranger from the snow."
+    },
+    {
+      "id": 6,
+      "scene": 3,
+      "speaker": "village_elder",
+      "actor": "village_elder",
+      "lip_sync": true,
+      "start": 19.002,
+      "end": 21.002,
+      "dur": 2.0,
+      "f_start": 570,
+      "f_end": 630,
+      "word_count": 6,
+      "text": "From today, we are your family."
+    },
+    {
+      "id": 7,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 21.269,
+      "end": 26.906,
+      "dur": 5.637,
+      "f_start": 638,
+      "f_end": 807,
+      "word_count": 12,
+      "text": "So Zayna buried her magic and helped raise Taranom, the joined-brow girl."
+    },
+    {
+      "id": 8,
+      "scene": 4,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "start": 27.173,
+      "end": 32.313,
+      "dur": 5.14,
+      "f_start": 815,
+      "f_end": 969,
+      "word_count": 13,
+      "text": "I'll make her a queen, Aunt. Silk, gold, a house of our own."
+    },
+    {
+      "id": 9,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 32.58,
+      "end": 37.451,
+      "dur": 4.872,
+      "f_start": 977,
+      "f_end": 1124,
+      "word_count": 12,
+      "text": "But he brings no bags, and his smile never reaches his eyes."
+    },
+    {
+      "id": 10,
+      "scene": 5,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 37.718,
+      "end": 40.745,
+      "dur": 3.027,
+      "f_start": 1132,
+      "f_end": 1222,
+      "word_count": 8,
+      "text": "If you hurt her, you'll answer to me."
+    },
+    {
+      "id": 11,
+      "scene": 5,
+      "speaker": "merchant_son",
+      "actor": "merchant_son",
+      "lip_sync": true,
+      "start": 41.012,
+      "end": 44.023,
+      "dur": 3.011,
+      "f_start": 1230,
+      "f_end": 1321,
+      "word_count": 7,
+      "text": "To a seamstress? Ha... Of course, Aunt."
+    },
+    {
+      "id": 12,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 44.29,
+      "end": 51.49,
+      "dur": 7.2,
+      "f_start": 1329,
+      "f_end": 1545,
+      "word_count": 16,
+      "text": "Zayna slips her silver ring onto Taranom's finger. A wedding gift, with a spell hidden inside."
+    },
+    {
+      "id": 13,
+      "scene": 6,
+      "speaker": "taranom",
+      "actor": "taranom",
+      "lip_sync": true,
+      "start": 51.756,
+      "end": 53.723,
+      "dur": 1.966,
+      "f_start": 1553,
+      "f_end": 1612,
+      "word_count": 5,
+      "text": "Be happy for me, Aunt."
+    },
+    {
+      "id": 14,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 53.989,
+      "end": 57.269,
+      "dur": 3.28,
+      "f_start": 1620,
+      "f_end": 1718,
+      "word_count": 6,
+      "text": "Three nights later, Taranom is gone."
+    },
+    {
+      "id": 15,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 57.536,
+      "end": 58.797,
+      "dur": 1.26,
+      "f_start": 1726,
+      "f_end": 1764,
+      "word_count": 5,
+      "text": "Would you have stopped her?"
+    },
+    {
+      "id": 16,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 59.063,
+      "end": 60.988,
+      "dur": 1.924,
+      "f_start": 1772,
+      "f_end": 1830,
+      "word_count": 5,
+      "text": "Comment your biggest red flag."
+    },
+    {
+      "id": 17,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 61.254,
+      "end": 69.156,
+      "dur": 7.902,
+      "f_start": 1838,
+      "f_end": 2075,
+      "word_count": 17,
+      "text": "Three days later, his mother announces his wedding, to another girl. So why didn't he need bags?"
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 42,
+      "name": "cold_bags",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hit": 10
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 2,
+      "a": 42,
+      "b": 83,
+      "name": "cold_taranom_smile",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 3,
+      "a": 83,
+      "b": 163,
+      "name": "goal_news",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "calm",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE VILLAGE",
+      "locSub": "BELOW THE PEAKS",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 4,
+      "a": 163,
+      "b": 220,
+      "name": "goal_elope",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hit": 195
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 5,
+      "a": 220,
+      "b": 276,
+      "name": "goal_wary",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 6,
+      "a": 276,
+      "b": 340,
+      "name": "goal_forbid",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_right",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 7,
+      "a": 340,
+      "b": 384,
+      "name": "goal_loves",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 8,
+      "a": 384,
+      "b": 429,
+      "name": "goal_three_nights",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 9,
+      "a": 429,
+      "b": 491,
+      "name": "goal_past",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "valley_snow",
+      "locTitle": "YEARS AGO"
+    },
+    {
+      "id": 10,
+      "a": 491,
+      "b": 571,
+      "name": "goal_rescued",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "sorrow",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "embrace",
+          "expr": "gentle",
+          "costume": "granny",
+          "voice": "village_elder",
+          "scale": 0.9,
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 11,
+      "a": 571,
+      "b": 635,
+      "name": "goal_family",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "granny",
+          "voice": "village_elder",
+          "scale": 0.9,
+          "pos": [
+            0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 12,
+      "a": 635,
+      "b": 702,
+      "name": "obst_buried",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "calm",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 13,
+      "a": 702,
+      "b": 813,
+      "name": "obst_raise",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.6
+          ],
+          "facing": 1
+        },
+        {
+          "id": "taranom",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.2,
+            0.0,
+            -0.55
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "mountain_village",
+      "locTitle": "THE VILLAGE",
+      "locSub": "YEARS LATER"
+    },
+    {
+      "id": 14,
+      "a": 813,
+      "b": 861,
+      "name": "obst_queen",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hit": 834
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 15,
+      "a": 861,
+      "b": 928,
+      "name": "obst_silk",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 16,
+      "a": 928,
+      "b": 974,
+      "name": "obst_dream",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 17,
+      "a": 974,
+      "b": 1033,
+      "name": "obst_no_bags",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "smirk",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "camTarget": [
+        0.42,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": 18,
+      "a": 1033,
+      "b": 1132,
+      "name": "obst_smile",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "ominous",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 19,
+      "a": 1132,
+      "b": 1228,
+      "name": "turn_warn",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1,
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 20,
+      "a": 1228,
+      "b": 1326,
+      "name": "turn_laugh",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.42
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 21,
+      "a": 1326,
+      "b": 1441,
+      "name": "turn_ring_gift",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "gentle",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "ringColor": "#cfe3ff",
+          "hit": 1342
+        },
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 22,
+      "a": 1441,
+      "b": 1479,
+      "name": "turn_gift_face",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 23,
+      "a": 1479,
+      "b": 1562,
+      "name": "turn_spell",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "extreme_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            -0.42,
+            0.0,
+            -0.4
+          ],
+          "facing": 1,
+          "ringColor": "#cfe3ff",
+          "hit": 1500
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 24,
+      "a": 1562,
+      "b": 1617,
+      "name": "pay_happy",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "taranom",
+          "action": "talk",
+          "expr": "sorrow",
+          "pos": [
+            0.42,
+            0.0,
+            -0.45
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "taranom"
+    },
+    {
+      "id": 25,
+      "a": 1617,
+      "b": 1723,
+      "name": "pay_gone",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [],
+      "location": "mountain_village",
+      "locTitle": "THREE NIGHTS LATER"
+    },
+    {
+      "id": 26,
+      "a": 1723,
+      "b": 1775,
+      "name": "pay_question",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 27,
+      "a": 1775,
+      "b": 1839,
+      "name": "cta_flag",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "smirk",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.0,
+            0.0,
+            -0.55
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village"
+    },
+    {
+      "id": 28,
+      "a": 1839,
+      "b": 1929,
+      "name": "loop_wedding",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "costume": "merchant",
+          "voice": "merchant_son",
+          "pos": [
+            0.42,
+            0.0,
+            -0.5
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 29,
+      "a": 1929,
+      "b": 1985,
+      "name": "loop_shock",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 30,
+      "a": 1985,
+      "b": 2040,
+      "name": "loop_where",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "ringColor": "#3dff9e",
+          "hit": 2026
+        }
+      ],
+      "location": "mountain_village",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 31,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "THE JOINED BROW"
+    }
+  ],
+  "episodeMeta": {
+    "episode_num": 6,
+    "slug": "arabastan_ep06",
+    "title": "The Joined Brow",
+    "arc_id": "arc1_emerald_oath",
+    "arc_title": "Arc 1: The Emerald Oath",
+    "world_preset": "frost",
+    "hook_headline": "SHE GAVE UP MAGIC FOR A FAMILY.",
+    "hook_banner": "ELOPING WITH NO BAGS?",
+    "hook_style": "question",
+    "hook_choices": [
+      "RED FLAG",
+      "GREEN FLAG"
+    ],
+    "premise_card": false,
+    "hud_left_label": "TALES OF THE NINE RINGS",
+    "hud_left_value": "THE JOINED BROW",
+    "hud_right_badge": "ARC I • EP 06",
+    "cta_headline": "DON'T HURT HER.",
+    "cta_subline": "HE NEVER PACKED A BAG.",
+    "cta_keyword": "BROW",
+    "source_chapters": [
+      13
+    ],
+    "source_pages": [
+      [
+        259,
+        266
+      ]
+    ],
+    "source_page_range": [
+      259,
+      266
+    ],
+    "cast": [
+      "zayna",
+      "taranom"
+    ],
+    "template_windows_sec": {
+      "cold_open": [
+        0.0,
+        2.0
+      ],
+      "opener": [
+        2.0,
+        7.0
+      ],
+      "story": [
+        7.0,
+        60.0
+      ],
+      "cliffhanger": [
+        60.0,
+        70.0
+      ]
+    },
+    "premise": {
+      "lead": "zayna",
+      "name": "Zayna",
+      "tag": "a homeless sorceress",
+      "goal": "wants a quiet life",
+      "stakes": "Her magic must stay hidden",
+      "status": "throne_victor",
+      "wishes_left": 2,
+      "text": "Zayna, a homeless sorceress, wants a quiet life. Her magic must stay hidden."
+    },
+    "cold_open": "Bags? We won't need bags.",
+    "beats": {
+      "goal": [
+        {
+          "speaker": "taranom",
+          "text": "Aunt Zayna, the village seamstress, guess what? I'm running away to get married!"
+        },
+        {
+          "speaker": "zayna",
+          "text": "With the cattle merchant's son? His family forbids it."
+        },
+        {
+          "speaker": "taranom",
+          "text": "He loves me, Aunt. We leave in three nights."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Years ago, an old woman pulled a ragged stranger from the snow."
+        },
+        {
+          "speaker": "village_elder",
+          "text": "From today, we are your family."
+        }
+      ],
+      "obstacle": [
+        {
+          "speaker": "narrator",
+          "text": "So Zayna buried her magic and helped raise Taranom, the joined-brow girl."
+        },
+        {
+          "speaker": "merchant_son",
+          "text": "I'll make her a queen, Aunt. Silk, gold, a house of our own."
+        },
+        {
+          "speaker": "narrator",
+          "text": "But he brings no bags, and his smile never reaches his eyes."
+        }
+      ],
+      "turn": [
+        {
+          "speaker": "zayna",
+          "text": "If you hurt her, you'll answer to me."
+        },
+        {
+          "speaker": "merchant_son",
+          "text": "To a seamstress? Ha... Of course, Aunt."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Zayna slips her silver ring onto Taranom's finger. A wedding gift, with a spell hidden inside."
+        }
+      ],
+      "payoff": [
+        {
+          "speaker": "taranom",
+          "text": "Be happy for me, Aunt."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Three nights later, Taranom is gone."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Would you have stopped her?"
+        }
+      ]
+    },
+    "cliffhanger": {
+      "cta": "Comment your biggest red flag.",
+      "loop_line": "Three days later, his mother announces his wedding, to another girl. So why didn't he need bags?"
+    },
+    "viewer_question": "Would you have stopped her?",
+    "narration": [
+      {
+        "section": "cold_open",
+        "speaker": "merchant_son",
+        "text": "Bags? We won't need bags.",
+        "emotion": "charming",
+        "t_start": 0.0,
+        "t_end": 2.0,
+        "id": 1,
+        "lip_sync": true,
+        "word_count": 5
+      },
+      {
+        "section": "goal",
+        "speaker": "taranom",
+        "text": "Aunt Zayna, the village seamstress, guess what? I'm running away to get married!",
+        "emotion": "excited",
+        "t_start": 7.0,
+        "t_end": 12.18,
+        "id": 2,
+        "lip_sync": true,
+        "word_count": 13
+      },
+      {
+        "section": "goal",
+        "speaker": "zayna",
+        "text": "With the cattle merchant's son? His family forbids it.",
+        "emotion": "wary",
+        "t_start": 12.18,
+        "t_end": 15.77,
+        "id": 3,
+        "lip_sync": true,
+        "word_count": 9
+      },
+      {
+        "section": "goal",
+        "speaker": "taranom",
+        "text": "He loves me, Aunt. We leave in three nights.",
+        "emotion": "dreamy",
+        "t_start": 15.77,
+        "t_end": 19.35,
+        "id": 4,
+        "lip_sync": true,
+        "word_count": 9
+      },
+      {
+        "section": "goal",
+        "speaker": "narrator",
+        "text": "Years ago, an old woman pulled a ragged stranger from the snow.",
+        "emotion": "",
+        "t_start": 19.35,
+        "t_end": 24.14,
+        "id": 5,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "goal",
+        "speaker": "village_elder",
+        "text": "From today, we are your family.",
+        "emotion": "warm",
+        "t_start": 24.14,
+        "t_end": 26.53,
+        "id": 6,
+        "lip_sync": true,
+        "word_count": 6
+      },
+      {
+        "section": "obstacle",
+        "speaker": "narrator",
+        "text": "So Zayna buried her magic and helped raise Taranom, the joined-brow girl.",
+        "emotion": "",
+        "t_start": 26.53,
+        "t_end": 31.31,
+        "id": 7,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "obstacle",
+        "speaker": "merchant_son",
+        "text": "I'll make her a queen, Aunt. Silk, gold, a house of our own.",
+        "emotion": "charming",
+        "t_start": 31.31,
+        "t_end": 36.49,
+        "id": 8,
+        "lip_sync": true,
+        "word_count": 13
+      },
+      {
+        "section": "obstacle",
+        "speaker": "narrator",
+        "text": "But he brings no bags, and his smile never reaches his eyes.",
+        "emotion": "",
+        "t_start": 36.49,
+        "t_end": 41.27,
+        "id": 9,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "turn",
+        "speaker": "zayna",
+        "text": "If you hurt her, you'll answer to me.",
+        "emotion": "threatening",
+        "t_start": 41.27,
+        "t_end": 44.46,
+        "id": 10,
+        "lip_sync": true,
+        "word_count": 8
+      },
+      {
+        "section": "turn",
+        "speaker": "merchant_son",
+        "text": "To a seamstress? Ha... Of course, Aunt.",
+        "emotion": "mocking",
+        "t_start": 44.46,
+        "t_end": 47.25,
+        "id": 11,
+        "lip_sync": true,
+        "word_count": 7
+      },
+      {
+        "section": "turn",
+        "speaker": "narrator",
+        "text": "Zayna slips her silver ring onto Taranom's finger. A wedding gift, with a spell hidden inside.",
+        "emotion": "",
+        "t_start": 47.25,
+        "t_end": 53.62,
+        "id": 12,
+        "lip_sync": false,
+        "word_count": 16
+      },
+      {
+        "section": "payoff",
+        "speaker": "taranom",
+        "text": "Be happy for me, Aunt.",
+        "emotion": "tearful",
+        "t_start": 53.62,
+        "t_end": 55.62,
+        "id": 13,
+        "lip_sync": true,
+        "word_count": 5
+      },
+      {
+        "section": "payoff",
+        "speaker": "narrator",
+        "text": "Three nights later, Taranom is gone.",
+        "emotion": "",
+        "t_start": 55.62,
+        "t_end": 58.01,
+        "id": 14,
+        "lip_sync": false,
+        "word_count": 6
+      },
+      {
+        "section": "payoff",
+        "speaker": "narrator",
+        "text": "Would you have stopped her?",
+        "emotion": "",
+        "t_start": 58.01,
+        "t_end": 60.0,
+        "id": 15,
+        "lip_sync": false,
+        "word_count": 5
+      },
+      {
+        "section": "cta",
+        "speaker": "narrator",
+        "text": "Comment your biggest red flag.",
+        "emotion": "warm",
+        "t_start": 60.0,
+        "t_end": 61.93,
+        "id": 16,
+        "lip_sync": false,
+        "word_count": 5
+      },
+      {
+        "section": "loop",
+        "speaker": "narrator",
+        "text": "Three days later, his mother announces his wedding, to another girl. So why didn't he need bags?",
+        "emotion": "suspenseful",
+        "t_start": 61.93,
+        "t_end": 68.5,
+        "id": 17,
+        "lip_sync": false,
+        "word_count": 17
+      }
+    ],
+    "spoken_word_count": 160,
+    "events": [
+      "lands_in_village",
+      "adopted_by_old_woman",
+      "years_of_tailoring",
+      "taranom_loves_merchant_son",
+      "elopement_plan",
+      "wedding_gift_ring"
+    ],
+    "state_delta": {
+      "characters": {
+        "zayna": {
+          "status": "village_seamstress",
+          "location": "mountain_village",
+          "tag": "a homeless sorceress",
+          "goal": "wants a quiet life",
+          "stakes": "Her magic must stay hidden"
+        },
+        "taranom": {
+          "status": "eloping",
+          "location": "mountain_village"
+        }
+      }
+    },
+    "continuity_before": {
+      "lead_status": "throne_victor",
+      "wishes_left": 2,
+      "events_told_count": 31
+    },
+    "shot_beats": [
+      {
+        "world": "frost",
+        "light": "warm",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "resolve",
+            "pose": "stand_ring"
+          }
+        ],
+        "insert": null
+      },
+      {
+        "world": "frost",
+        "light": "alert",
+        "actors": [
+          {
+            "id": "taranom",
+            "expr": "shock",
+            "pose": "stand_cloak"
+          },
+          {
+            "id": "zayna",
+            "expr": "stern",
+            "pose": "stand_ring"
+          }
+        ],
+        "insert": "sigil_wheel"
+      },
+      {
+        "world": "frost",
+        "light": "mystic",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "fierce",
+            "pose": "stand_ring"
+          },
+          {
+            "id": "taranom",
+            "expr": "stern",
+            "pose": "stand_cloak"
+          }
+        ],
+        "insert": "burned_grimoire"
+      },
+      {
+        "world": "frost",
+        "light": "alert",
+        "actors": [
+          {
+            "id": "taranom",
+            "expr": "mystic",
+            "pose": "stand_cloak"
+          }
+        ],
+        "insert": null
+      }
+    ]
+  },
+  "audioFile": "mix_arabastan_ep06.wav"
+}

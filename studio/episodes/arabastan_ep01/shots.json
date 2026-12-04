@@ -1,0 +1,1355 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 41,
+      "name": "cold_embrace",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "embrace",
+          "expr": "calm",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 2,
+      "a": 41,
+      "b": 81,
+      "name": "cold_blade",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "ominous",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hit": 65
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 3,
+      "a": 81,
+      "b": 151,
+      "name": "open_highland",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 131
+        }
+      ],
+      "location": "pasture"
+    },
+    {
+      "id": 4,
+      "a": 151,
+      "b": 200,
+      "name": "open_hunt",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 186
+        }
+      ],
+      "location": "mountain_path"
+    },
+    {
+      "id": 5,
+      "a": 200,
+      "b": 268,
+      "name": "open_love",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 6,
+      "a": 268,
+      "b": 332,
+      "name": "goal_summit",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "locTitle": "MOUNT SULAYM",
+      "locSub": "PEAK OF THE MAGES"
+    },
+    {
+      "id": 7,
+      "a": 332,
+      "b": 400,
+      "name": "goal_search",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "point",
+          "expr": "focus",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 368
+        }
+      ],
+      "location": "summit_circle"
+    },
+    {
+      "id": 8,
+      "a": 400,
+      "b": 496,
+      "name": "goal_demand",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.62,
+            0.0,
+            -0.2
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.25,
+          "z": -1.05,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.75,
+          "z": -0.75,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.95,
+          "z": -1.35,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 9,
+      "a": 496,
+      "b": 552,
+      "name": "goal_mages_hurl",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.62,
+            0.0,
+            -0.2
+          ],
+          "facing": 1,
+          "hit": 527
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.25,
+          "z": -1.05,
+          "facing": -1,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.75,
+          "z": -0.75,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.95,
+          "z": -1.35,
+          "facing": -1,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 10,
+      "a": 552,
+      "b": 612,
+      "name": "obst_shepherd",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            0.45,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "ringColor": "#ffa040"
+        }
+      ],
+      "location": "valley_snow",
+      "locTitle": "THE VALLEY",
+      "locSub": "BELOW THE PEAK",
+      "extras": [
+        {
+          "kind": "wolf",
+          "mode": "snarl",
+          "x": -1.2,
+          "z": -0.9,
+          "seed": 4
+        },
+        {
+          "kind": "wolf",
+          "mode": "prowl",
+          "x": 1.25,
+          "z": -1.3,
+          "facing": -1,
+          "move": [
+            -0.3,
+            0.2
+          ],
+          "seed": 2
+        }
+      ],
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 11,
+      "a": 612,
+      "b": 655,
+      "name": "obst_drive_wolves",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.45,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "ringColor": "#ffa040",
+          "hit": 616
+        }
+      ],
+      "location": "valley_snow",
+      "extras": [
+        {
+          "kind": "wolf",
+          "mode": "flee",
+          "x": -0.9,
+          "z": -0.9,
+          "move": [
+            -1.4,
+            -0.5
+          ],
+          "seed": 5
+        },
+        {
+          "kind": "wolf",
+          "mode": "flee",
+          "x": -0.3,
+          "z": -1.6,
+          "move": [
+            -1.6,
+            -0.3
+          ],
+          "seed": 6
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "a": 655,
+      "b": 699,
+      "name": "obst_carry_home",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "walk_in",
+          "expr": "gentle",
+          "pos": [
+            -0.05,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "shepherd"
+        },
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "sorrow",
+          "pos": [
+            0.25,
+            0.0,
+            -0.4
+          ],
+          "facing": 1
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE SHEPHERD'S HUT"
+    },
+    {
+      "id": 13,
+      "a": 699,
+      "b": 755,
+      "name": "obst_price",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            -0.6,
+            0.0,
+            -0.8
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 14,
+      "a": 755,
+      "b": 799,
+      "name": "obst_price_listen",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_right",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.6
+          ],
+          "facing": 1
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "gentle",
+          "pos": [
+            0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "shepherd",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 15,
+      "a": 799,
+      "b": 891,
+      "name": "obst_vow",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.4
+          ]
+        }
+      ],
+      "location": "pasture",
+      "locTitle": "THE HIGH PASTURE",
+      "extras": [
+        {
+          "kind": "sheep",
+          "x": -0.95,
+          "z": -0.8,
+          "seed": 1
+        },
+        {
+          "kind": "sheep",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "sheep",
+          "x": 0.35,
+          "z": -1.7,
+          "seed": 3
+        },
+        {
+          "kind": "sheep",
+          "x": -0.45,
+          "z": -2.3,
+          "facing": -1,
+          "seed": 4
+        },
+        {
+          "kind": "sheep",
+          "x": 1.4,
+          "z": -1.9,
+          "seed": 5
+        },
+        {
+          "kind": "sheep",
+          "x": -1.5,
+          "z": -1.6,
+          "facing": -1,
+          "seed": 6
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 16,
+      "a": 891,
+      "b": 977,
+      "name": "turn_wife",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "embrace",
+          "expr": "gentle",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "costume": "shepherd"
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "FOUR YEARS LATER"
+    },
+    {
+      "id": 17,
+      "a": 977,
+      "b": 1051,
+      "name": "turn_bed_empty",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "shock",
+          "pos": [
+            0.38,
+            0.0,
+            -0.75
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 981
+        }
+      ],
+      "location": "shepherd_hut",
+      "camTarget": [
+        0.62,
+        0.0,
+        -1.0
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 18,
+      "a": 1051,
+      "b": 1127,
+      "name": "turn_footprints",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "focus",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "move": [
+            0.0,
+            -0.5
+          ]
+        }
+      ],
+      "location": "mountain_path",
+      "locTitle": "THE PATH TO THE SUMMIT"
+    },
+    {
+      "id": 19,
+      "a": 1127,
+      "b": 1172,
+      "name": "turn_kneeling_circle",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.55,
+          "z": -1.25,
+          "seed": 3
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.6,
+          "z": -1.3,
+          "facing": -1,
+          "seed": 4
+        },
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.0,
+          "z": -0.9,
+          "scale": 1.15,
+          "seed": 9
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 20,
+      "a": 1172,
+      "b": 1236,
+      "name": "turn_cloaked_figure",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "cast",
+          "x": 0.0,
+          "z": -0.7,
+          "scale": 1.2,
+          "seed": 9
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": -0.75,
+          "z": -0.35,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.75,
+          "z": -0.4,
+          "facing": -1,
+          "seed": 2
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 21,
+      "a": 1236,
+      "b": 1269,
+      "name": "turn_reveal_malik",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "turn_reveal",
+          "expr": "smirk",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "hit": 1257
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "bow",
+          "x": 0.95,
+          "z": -1.2,
+          "facing": -1,
+          "seed": 2
+        }
+      ],
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 22,
+      "a": 1269,
+      "b": 1298,
+      "name": "turn_malik_love",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife"
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "calm",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1
+        }
+      ],
+      "location": "cliff_edge",
+      "locTitle": "THE CLIFF EDGE",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 23,
+      "a": 1298,
+      "b": 1366,
+      "name": "turn_malik_world",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "ots_left",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            -0.5,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            0.5,
+            0.0,
+            -0.44
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 24,
+      "a": 1366,
+      "b": 1393,
+      "name": "pay_whisper",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.19,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        },
+        {
+          "id": "malik",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            0.19,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hold": true
+        }
+      ],
+      "location": "cliff_edge",
+      "focusSpeaker": "malik"
+    },
+    {
+      "id": 25,
+      "a": 1393,
+      "b": 1467,
+      "name": "pay_blade",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.3,
+            0.0,
+            -0.36
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 1441
+        },
+        {
+          "id": "malik",
+          "action": "point",
+          "expr": "fierce",
+          "pos": [
+            0.32,
+            0.0,
+            -0.42
+          ],
+          "facing": -1,
+          "hit": 1402
+        }
+      ],
+      "location": "cliff_edge",
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.4
+      ]
+    },
+    {
+      "id": 26,
+      "a": 1467,
+      "b": 1551,
+      "name": "pay_stumble",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            0.0,
+            0.0,
+            -0.45
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "move": [
+            0.0,
+            -0.4
+          ],
+          "hit": 1494
+        }
+      ],
+      "location": "cliff_edge"
+    },
+    {
+      "id": 27,
+      "a": 1551,
+      "b": 1593,
+      "name": "pay_fall_spell",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "falling",
+          "expr": "mystic",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 1568
+        }
+      ],
+      "location": "fall_abyss",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 28,
+      "a": 1593,
+      "b": 1684,
+      "name": "pay_land",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 1605
+        }
+      ],
+      "location": "valley_snow"
+    },
+    {
+      "id": 29,
+      "a": 1684,
+      "b": 1765,
+      "name": "pay_question",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hold": true
+        }
+      ],
+      "location": "valley_snow"
+    },
+    {
+      "id": 30,
+      "a": 1765,
+      "b": 1823,
+      "name": "pay_kind_stranger",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "idle",
+          "expr": "gentle",
+          "costume": "shepherd",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ]
+        }
+      ],
+      "location": "shepherd_hut"
+    },
+    {
+      "id": 31,
+      "a": 1823,
+      "b": 1910,
+      "name": "cta_archmage",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "ominous",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.55,
+          "z": -1.25,
+          "seed": 3
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.6,
+          "z": -1.3,
+          "facing": -1,
+          "seed": 4
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "a": 1910,
+      "b": 1985,
+      "name": "loop_shadow",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "pos": [
+            0.25,
+            0.0,
+            -0.3
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "valley_snow",
+      "extras": [
+        {
+          "kind": "shadow",
+          "x": -0.75,
+          "z": -0.75,
+          "move": [
+            0.35,
+            0.15
+          ],
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "a": 1985,
+      "b": 2040,
+      "name": "loop_killer",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "cliff_edge",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "stand",
+          "x": 0.0,
+          "z": -0.7,
+          "scale": 1.15,
+          "seed": 7
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 34,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "EPISODE I • THE SHEPHERD'S MASK"
+    }
+  ]
+}

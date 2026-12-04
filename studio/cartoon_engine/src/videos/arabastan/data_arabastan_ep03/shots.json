@@ -1,0 +1,1223 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 28,
+      "name": "cold_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 13
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 2,
+      "a": 28,
+      "b": 73,
+      "name": "cold_ram_react",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 3,
+      "a": 73,
+      "b": 143,
+      "name": "open_flight",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.5,
+            -0.3
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "ice_needle",
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 4,
+      "a": 143,
+      "b": 204,
+      "name": "open_weapon",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 160
+        }
+      ],
+      "location": "mountain_path"
+    },
+    {
+      "id": 5,
+      "a": 204,
+      "b": 256,
+      "name": "open_malik",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "ominous",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "a": 256,
+      "b": 326,
+      "name": "goal_cottage",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "sorrow",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE EMPTY COTTAGE",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "a": 326,
+      "b": 385,
+      "name": "goal_ram_close",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 8,
+      "a": 385,
+      "b": 439,
+      "name": "goal_talking_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 9,
+      "a": 439,
+      "b": 484,
+      "name": "goal_ram_speaks",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 10,
+      "a": 484,
+      "b": 551,
+      "name": "goal_power_waits",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 11,
+      "a": 551,
+      "b": 624,
+      "name": "obst_midnight",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 603
+        }
+      ],
+      "location": "aryan_sanctum",
+      "locTitle": "MOUNT ARYAN",
+      "locSub": "THE SAGE'S SANCTUM",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "a": 624,
+      "b": 678,
+      "name": "obst_beard",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 13,
+      "a": 678,
+      "b": 771,
+      "name": "obst_sage_reveal",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 14,
+      "a": 771,
+      "b": 816,
+      "name": "obst_knows",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 15,
+      "a": 816,
+      "b": 905,
+      "name": "obst_offer",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.05,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 16,
+      "a": 905,
+      "b": 954,
+      "name": "obst_price",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 17,
+      "a": 954,
+      "b": 1003,
+      "name": "obst_cost",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 18,
+      "a": 1003,
+      "b": 1063,
+      "name": "obst_cost_react",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 19,
+      "a": 1063,
+      "b": 1128,
+      "name": "turn_training",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "arc_orbit",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1107
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.75,
+          "z": -1.0,
+          "facing": -1,
+          "speaker": null,
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "a": 1128,
+      "b": 1197,
+      "name": "turn_training_cu",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "focus",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1170
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 21,
+      "a": 1197,
+      "b": 1296,
+      "name": "turn_ring",
+      "light": "frost",
+      "insert": "emerald_ring",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "THE EMERALD PACT",
+      "insertSub": "THREE COMMANDS"
+    },
+    {
+      "id": 22,
+      "a": 1296,
+      "b": 1336,
+      "name": "turn_ring_glow",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1318
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 23,
+      "a": 1336,
+      "b": 1435,
+      "name": "turn_marid",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "shock",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1343
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.2,
+          "z": -1.6,
+          "speaker": "marid",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        -0.1,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 24,
+      "a": 1435,
+      "b": 1488,
+      "name": "pay_rule",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 25,
+      "a": 1488,
+      "b": 1553,
+      "name": "pay_rule_listen",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 26,
+      "a": 1553,
+      "b": 1616,
+      "name": "pay_vow",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 27,
+      "a": 1616,
+      "b": 1701,
+      "name": "pay_warning",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.05,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 28,
+      "a": 1701,
+      "b": 1734,
+      "name": "pay_question",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 29,
+      "a": 1734,
+      "b": 1805,
+      "name": "pay_question_cu",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 30,
+      "a": 1805,
+      "b": 1880,
+      "name": "cta_marid",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "mystic",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.2,
+          "z": -1.6,
+          "speaker": null,
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 31,
+      "a": 1880,
+      "b": 1958,
+      "name": "loop_rule",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 32,
+      "a": 1958,
+      "b": 2017,
+      "name": "loop_trust",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 33,
+      "a": 2017,
+      "b": 2040,
+      "name": "loop_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 34,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "EMERALD PACT • 3 WISHES"
+    }
+  ]
+}

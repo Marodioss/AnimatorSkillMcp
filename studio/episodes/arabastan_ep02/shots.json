@@ -1,0 +1,1119 @@
+{
+  "fps": 30,
+  "total_frames": 2100,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 32,
+      "name": "cold_legs",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "shock",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 10
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 2,
+      "a": 32,
+      "b": 66,
+      "name": "cold_legs_still",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "shock",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.35
+      ]
+    },
+    {
+      "id": 3,
+      "a": 66,
+      "b": 130,
+      "name": "open_betrayed",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "sorrow",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ]
+        }
+      ],
+      "location": "valley_snow"
+    },
+    {
+      "id": 4,
+      "a": 130,
+      "b": 183,
+      "name": "open_walk",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "resolve",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 142
+        }
+      ],
+      "location": "stone_hut"
+    },
+    {
+      "id": 5,
+      "a": 183,
+      "b": 245,
+      "name": "open_nobody",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [],
+      "location": "ice_needle",
+      "camTarget": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 6,
+      "a": 245,
+      "b": 323,
+      "name": "goal_wakes",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hit": 255
+        }
+      ],
+      "location": "stone_hut",
+      "locTitle": "A STRANGER'S HUT",
+      "locSub": "SOMEWHERE ABOVE THE CLOUDS"
+    },
+    {
+      "id": 7,
+      "a": 323,
+      "b": 384,
+      "name": "goal_where",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 8,
+      "a": 384,
+      "b": 439,
+      "name": "goal_sleeps",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "serene",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut"
+    },
+    {
+      "id": 9,
+      "a": 439,
+      "b": 480,
+      "name": "goal_food_hand",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "serene",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "extras": [
+        {
+          "kind": "shadow",
+          "x": -0.95,
+          "z": -0.65,
+          "move": [
+            0.15,
+            -0.05
+          ],
+          "scale": 1.1,
+          "seed": 2
+        }
+      ],
+      "camTarget": [
+        -0.1,
+        0.0,
+        -0.8
+      ],
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 10,
+      "a": 480,
+      "b": 535,
+      "name": "goal_food_macro",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "serene",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "camTarget": [
+        -0.44,
+        0.0,
+        -0.75
+      ],
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 11,
+      "a": 535,
+      "b": 601,
+      "name": "goal_show_yourself",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna",
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 12,
+      "a": 601,
+      "b": 655,
+      "name": "obst_vigil",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "resolve",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 13,
+      "a": 655,
+      "b": 709,
+      "name": "obst_food_again",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hit": 688
+        }
+      ],
+      "location": "stone_hut",
+      "camTarget": [
+        -0.44,
+        0.0,
+        -0.75
+      ],
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 14,
+      "a": 709,
+      "b": 760,
+      "name": "obst_impossible",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "dutch_impact",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna",
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 15,
+      "a": 760,
+      "b": 810,
+      "name": "obst_watcher",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.4,
+            0.0,
+            -0.6
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "extras": [
+        {
+          "kind": "shadow",
+          "x": -0.4,
+          "z": -1.45,
+          "scale": 0.95,
+          "seed": 4
+        }
+      ],
+      "camTarget": [
+        0.05,
+        0.0,
+        -0.9
+      ],
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 16,
+      "a": 810,
+      "b": 877,
+      "name": "obst_crawl",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.75
+          ],
+          "costume": "wife",
+          "move": [
+            0.0,
+            0.35
+          ],
+          "hit": 819
+        }
+      ],
+      "location": "ice_needle"
+    },
+    {
+      "id": 17,
+      "a": 877,
+      "b": 918,
+      "name": "obst_no_path",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.0,
+            0.0,
+            -0.3
+          ],
+          "costume": "wife",
+          "hit": 899
+        }
+      ],
+      "location": "ice_needle"
+    },
+    {
+      "id": 18,
+      "a": 918,
+      "b": 1013,
+      "name": "obst_needle_reveal",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "needle_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.3
+          ],
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "ice_needle",
+      "locTitle": "THE ICE NEEDLE",
+      "locSub": "NO WAY DOWN"
+    },
+    {
+      "id": 19,
+      "a": 1013,
+      "b": 1057,
+      "name": "obst_no_way_down",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.3
+          ],
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "ice_needle",
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 20,
+      "a": 1057,
+      "b": 1120,
+      "name": "turn_first_book",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hit": 1079
+        }
+      ],
+      "location": "stone_hut",
+      "camTarget": [
+        -0.05,
+        0.0,
+        -0.45
+      ],
+      "props": [
+        "first_book"
+      ]
+    },
+    {
+      "id": 21,
+      "a": 1120,
+      "b": 1188,
+      "name": "turn_books_grow",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "arc_orbit",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "focus",
+          "pos": [
+            0.2,
+            0.0,
+            -0.6
+          ],
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "props": [
+        "books:0.35",
+        "grow"
+      ]
+    },
+    {
+      "id": 22,
+      "a": 1188,
+      "b": 1262,
+      "name": "turn_book_walls",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            0.2,
+            0.0,
+            -0.6
+          ],
+          "costume": "wife",
+          "hit": 1218
+        }
+      ],
+      "location": "stone_hut",
+      "props": [
+        "books:1",
+        "grow"
+      ]
+    },
+    {
+      "id": 23,
+      "a": 1262,
+      "b": 1333,
+      "name": "turn_cant_read",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "grief",
+          "expr": "sorrow",
+          "pos": [
+            0.2,
+            0.0,
+            -0.6
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna",
+      "props": [
+        "books:1"
+      ]
+    },
+    {
+      "id": 24,
+      "a": 1333,
+      "b": 1402,
+      "name": "turn_primer",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "mystic",
+          "pos": [
+            0.05,
+            0.0,
+            -0.75
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hit": 1378
+        }
+      ],
+      "location": "stone_hut",
+      "camTarget": [
+        -0.35,
+        0.0,
+        -0.95
+      ],
+      "props": [
+        "books:1",
+        "primer"
+      ]
+    },
+    {
+      "id": 25,
+      "a": 1402,
+      "b": 1479,
+      "name": "turn_reading",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "mystic",
+          "pos": [
+            0.05,
+            0.0,
+            -0.75
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna",
+      "props": [
+        "books:1",
+        "primer"
+      ]
+    },
+    {
+      "id": 26,
+      "a": 1479,
+      "b": 1518,
+      "name": "turn_learns",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            0.05,
+            0.0,
+            -0.75
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "hit": 1491
+        }
+      ],
+      "location": "stone_hut",
+      "focusSpeaker": "zayna",
+      "props": [
+        "books:1",
+        "primer"
+      ]
+    },
+    {
+      "id": 27,
+      "a": 1518,
+      "b": 1561,
+      "name": "pay_years",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "resolve",
+          "pos": [
+            0.05,
+            0.0,
+            -0.6
+          ],
+          "costume": "wife",
+          "hit": 1543
+        }
+      ],
+      "location": "stone_hut",
+      "locTitle": "FIVE YEARS LATER",
+      "props": [
+        "books:1",
+        "primer"
+      ]
+    },
+    {
+      "id": 28,
+      "a": 1561,
+      "b": 1611,
+      "name": "pay_spirits",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "mystic",
+          "pos": [
+            0.0,
+            0.55,
+            -0.4
+          ],
+          "costume": "wife",
+          "hit": 1584
+        }
+      ],
+      "location": "ice_needle",
+      "extras": [
+        {
+          "kind": "spirit",
+          "x": -0.55,
+          "y": 0.55,
+          "z": -0.5,
+          "seed": 1
+        },
+        {
+          "kind": "spirit",
+          "x": 0.55,
+          "y": 0.7,
+          "z": -0.55,
+          "facing": -1,
+          "seed": 2
+        },
+        {
+          "kind": "spirit",
+          "x": 0.05,
+          "y": 1.25,
+          "z": -0.75,
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "a": 1611,
+      "b": 1694,
+      "name": "pay_ablaze",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            0.35,
+            0.45,
+            -0.3
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "ringColor": "#ff8a3a",
+          "hit": 1667
+        }
+      ],
+      "location": "ice_needle",
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.9
+      ],
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 30,
+      "a": 1694,
+      "b": 1763,
+      "name": "pay_ashes",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "ominous",
+          "pos": [
+            0.45,
+            0.6,
+            0.0
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "ice_needle",
+      "focusSpeaker": "zayna",
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 31,
+      "a": 1763,
+      "b": 1837,
+      "name": "pay_question",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "arc_orbit",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "stern",
+          "pos": [
+            0.55,
+            0.6,
+            0.0
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "ice_needle",
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.9
+      ],
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 32,
+      "a": 1837,
+      "b": 1924,
+      "name": "cta_needle_burning",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "needle_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "fierce",
+          "pos": [
+            0.6,
+            0.9,
+            0.2
+          ],
+          "facing": -1,
+          "costume": "wife",
+          "move": [
+            0.8,
+            0.4
+          ]
+        }
+      ],
+      "location": "ice_needle",
+      "extras": [
+        {
+          "kind": "spirit",
+          "x": -0.55,
+          "y": 0.55,
+          "z": -0.5,
+          "seed": 1
+        },
+        {
+          "kind": "spirit",
+          "x": 0.55,
+          "y": 0.7,
+          "z": -0.55,
+          "facing": -1,
+          "seed": 2
+        }
+      ],
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 33,
+      "a": 1924,
+      "b": 2040,
+      "name": "loop_watcher",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "push_in_reveal",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "collapse",
+          "expr": "serene",
+          "pos": [
+            0.5,
+            0.0,
+            -0.7
+          ],
+          "facing": -1,
+          "costume": "wife"
+        }
+      ],
+      "location": "stone_hut",
+      "extras": [
+        {
+          "kind": "shadow",
+          "x": -0.2,
+          "z": -0.65,
+          "scale": 1.2,
+          "seed": 3
+        }
+      ],
+      "camTarget": [
+        0.3,
+        0.0,
+        -1.0
+      ],
+      "props": [
+        "food"
+      ]
+    },
+    {
+      "id": 34,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "100 TOMES • 5 WINTERS"
+    }
+  ]
+}

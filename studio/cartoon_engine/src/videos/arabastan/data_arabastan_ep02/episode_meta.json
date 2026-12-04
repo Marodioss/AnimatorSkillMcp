@@ -1,0 +1,436 @@
+{
+  "episode_num": 2,
+  "slug": "arabastan_ep02",
+  "title": "The Hundred Tomes",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "A HUNDRED BOOKS. NO WAY DOWN.",
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "100 TOMES • 5 WINTERS",
+  "hud_right_badge": "ARC I • EP 02",
+  "cta_headline": "WHO FED HER FOR FIVE YEARS?",
+  "cta_subline": "THE UNSEEN HAND NEVER SPOKE.",
+  "cta_keyword": "TOMES",
+  "source_chapters": [
+    12
+  ],
+  "source_pages": [
+    [
+      255,
+      258
+    ]
+  ],
+  "source_page_range": [
+    255,
+    258
+  ],
+  "cast": [
+    "zayna"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "the betrayed sorceress",
+    "goal": "must walk again",
+    "stakes": "Nobody knows where she is",
+    "status": "broken_survivor",
+    "wishes_left": null,
+    "text": "Zayna, the betrayed sorceress, must walk again. Nobody knows where she is."
+  },
+  "cold_open": "Move. Please, just move!",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "narrator",
+        "text": "She wakes in a hut she's never seen."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Where am I? Who brought me here?"
+      },
+      {
+        "speaker": "narrator",
+        "text": "Every night, someone leaves bread, water, and fresh bandages."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Whoever you are, show yourself!"
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "zayna",
+        "text": "I'll stay awake and catch you."
+      },
+      {
+        "speaker": "narrator",
+        "text": "The food still appears."
+      },
+      {
+        "speaker": "zayna",
+        "text": "I never closed my eyes. Someone's watching me."
+      },
+      {
+        "speaker": "narrator",
+        "text": "She crawls outside. No path. The hut sits on a needle of ice."
+      },
+      {
+        "speaker": "zayna",
+        "text": "There's no way down."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "narrator",
+        "text": "Then a book appears. Then another, until a hundred tomes wall her in."
+      },
+      {
+        "speaker": "zayna",
+        "text": "I can't read a single word!"
+      },
+      {
+        "speaker": "narrator",
+        "text": "The hundredth book is a primer for the alphabets of Arbastan's south."
+      },
+      {
+        "speaker": "zayna",
+        "text": "It's teaching me."
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "narrator",
+        "text": "Five years later, spirits carry her. She sets the hut ablaze."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Ashes of books are like any ashes."
+      },
+      {
+        "speaker": "narrator",
+        "text": "What would you burn to keep a secret?"
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Drop a flame if you'd have kept the books.",
+    "loop_line": "Because whoever fed her knows exactly why her legs won't move."
+  },
+  "viewer_question": "What would you burn to keep a secret?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "zayna",
+      "text": "Move. Please, just move!",
+      "emotion": "desperate",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": true,
+      "word_count": 4
+    },
+    {
+      "section": "opener",
+      "speaker": "narrator",
+      "text": "Zayna, the betrayed sorceress, must walk again. Nobody knows where she is.",
+      "emotion": "intrigued",
+      "t_start": 2.0,
+      "t_end": 7.0,
+      "id": 2,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "She wakes in a hut she's never seen.",
+      "emotion": "",
+      "t_start": 7.0,
+      "t_end": 10.42,
+      "id": 3,
+      "lip_sync": false,
+      "word_count": 8
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "Where am I? Who brought me here?",
+      "emotion": "whispers",
+      "t_start": 10.42,
+      "t_end": 13.41,
+      "id": 4,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "Every night, someone leaves bread, water, and fresh bandages.",
+      "emotion": "",
+      "t_start": 13.41,
+      "t_end": 17.26,
+      "id": 5,
+      "lip_sync": false,
+      "word_count": 9
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "Whoever you are, show yourself!",
+      "emotion": "desperate",
+      "t_start": 17.26,
+      "t_end": 19.4,
+      "id": 6,
+      "lip_sync": true,
+      "word_count": 5
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "I'll stay awake and catch you.",
+      "emotion": "determined",
+      "t_start": 19.4,
+      "t_end": 21.96,
+      "id": 7,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "The food still appears.",
+      "emotion": "",
+      "t_start": 21.96,
+      "t_end": 23.67,
+      "id": 8,
+      "lip_sync": false,
+      "word_count": 4
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "I never closed my eyes. Someone's watching me.",
+      "emotion": "shocked",
+      "t_start": 23.67,
+      "t_end": 27.09,
+      "id": 9,
+      "lip_sync": true,
+      "word_count": 8
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "She crawls outside. No path. The hut sits on a needle of ice.",
+      "emotion": "",
+      "t_start": 27.09,
+      "t_end": 32.65,
+      "id": 10,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "There's no way down.",
+      "emotion": "trembling",
+      "t_start": 32.65,
+      "t_end": 34.35,
+      "id": 11,
+      "lip_sync": true,
+      "word_count": 4
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "Then a book appears. Then another, until a hundred tomes wall her in.",
+      "emotion": "",
+      "t_start": 34.35,
+      "t_end": 39.91,
+      "id": 12,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "I can't read a single word!",
+      "emotion": "frustrated",
+      "t_start": 39.91,
+      "t_end": 42.48,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "The hundredth book is a primer for the alphabets of Arbastan's south.",
+      "emotion": "",
+      "t_start": 42.48,
+      "t_end": 47.6,
+      "id": 14,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "It's teaching me.",
+      "emotion": "awed",
+      "t_start": 47.6,
+      "t_end": 48.89,
+      "id": 15,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Five years later, spirits carry her. She sets the hut ablaze.",
+      "emotion": "",
+      "t_start": 48.89,
+      "t_end": 53.59,
+      "id": 16,
+      "lip_sync": false,
+      "word_count": 11
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Ashes of books are like any ashes.",
+      "emotion": "cold",
+      "t_start": 53.59,
+      "t_end": 56.58,
+      "id": 17,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "What would you burn to keep a secret?",
+      "emotion": "",
+      "t_start": 56.58,
+      "t_end": 60.0,
+      "id": 18,
+      "lip_sync": false,
+      "word_count": 8
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Drop a flame if you'd have kept the books.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 63.83,
+      "id": 19,
+      "lip_sync": false,
+      "word_count": 9
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "Because whoever fed her knows exactly why her legs won't move.",
+      "emotion": "suspenseful",
+      "t_start": 63.83,
+      "t_end": 68.5,
+      "id": 20,
+      "lip_sync": false,
+      "word_count": 11
+    }
+  ],
+  "spoken_word_count": 160,
+  "events": [
+    "wakes_in_peak_hut_paralysed",
+    "unseen_benefactor_feeds_her",
+    "hundred_tomes_arrive",
+    "arbastan_primer",
+    "five_years_of_study",
+    "burns_hut_and_tomes"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "self_taught_adept",
+        "location": "peak_hut",
+        "tag": "the betrayed sorceress",
+        "goal": "must walk again",
+        "stakes": "Nobody knows where she is"
+      }
+    }
+  },
+  "continuity_before": {
+    "lead_status": "broken_survivor",
+    "wishes_left": null,
+    "events_told_count": 8
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "frost",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "sorrow",
+          "pose": "kneel_snow"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "shock",
+          "pose": "stand_shock"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "mystic",
+          "pose": "chest_magic"
+        }
+      ],
+      "insert": "burned_grimoire"
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "fierce",
+          "pose": "ember_wrath"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}

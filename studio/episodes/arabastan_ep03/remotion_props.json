@@ -1,0 +1,4061 @@
+{
+  "words": [
+    {
+      "w": "I",
+      "raw": "I",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 0.3,
+      "e": 0.34,
+      "f_start": 9,
+      "f_end": 10,
+      "viseme": "e"
+    },
+    {
+      "w": "know",
+      "raw": "know",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 0.394,
+      "e": 0.65,
+      "f_start": 12,
+      "f_end": 20,
+      "viseme": "o"
+    },
+    {
+      "w": "who",
+      "raw": "who",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 0.73,
+      "e": 0.97,
+      "f_start": 22,
+      "f_end": 29,
+      "viseme": "wq"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 1.03,
+      "e": 1.21,
+      "f_start": 31,
+      "f_end": 36,
+      "viseme": "u"
+    },
+    {
+      "w": "are.",
+      "raw": "are.",
+      "seg": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 1.37,
+      "e": 1.9,
+      "f_start": 41,
+      "f_end": 57,
+      "viseme": "e"
+    },
+    {
+      "w": "Zayna,",
+      "raw": "Zayna,",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 2.535,
+      "e": 3.055,
+      "f_start": 76,
+      "f_end": 92,
+      "viseme": "ai"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 3.075,
+      "e": 3.135,
+      "f_start": 92,
+      "f_end": 94,
+      "viseme": "e"
+    },
+    {
+      "w": "self-taught",
+      "raw": "self-taught",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 3.231,
+      "e": 4.015,
+      "f_start": 97,
+      "f_end": 120,
+      "viseme": "u"
+    },
+    {
+      "w": "sorceress,",
+      "raw": "sorceress,",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 4.095,
+      "e": 4.815,
+      "f_start": 123,
+      "f_end": 144,
+      "viseme": "o"
+    },
+    {
+      "w": "wants",
+      "raw": "wants",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 4.868,
+      "e": 5.135,
+      "f_start": 146,
+      "f_end": 154,
+      "viseme": "wq"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.175,
+      "e": 5.215,
+      "f_start": 155,
+      "f_end": 156,
+      "viseme": "ai"
+    },
+    {
+      "w": "weapon",
+      "raw": "weapon",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.284,
+      "e": 5.695,
+      "f_start": 159,
+      "f_end": 171,
+      "viseme": "wq"
+    },
+    {
+      "w": "against",
+      "raw": "against",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 5.745,
+      "e": 6.095,
+      "f_start": 172,
+      "f_end": 183,
+      "viseme": "e"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 6.115,
+      "e": 6.175,
+      "f_start": 183,
+      "f_end": 185,
+      "viseme": "e"
+    },
+    {
+      "w": "husband.",
+      "raw": "husband.",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 6.235,
+      "e": 6.735,
+      "f_start": 187,
+      "f_end": 202,
+      "viseme": "u"
+    },
+    {
+      "w": "Time",
+      "raw": "Time",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 6.895,
+      "e": 7.535,
+      "f_start": 207,
+      "f_end": 226,
+      "viseme": "e"
+    },
+    {
+      "w": "is",
+      "raw": "is",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 7.588,
+      "e": 7.695,
+      "f_start": 228,
+      "f_end": 231,
+      "viseme": "e"
+    },
+    {
+      "w": "short.",
+      "raw": "short.",
+      "seg": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 7.762,
+      "e": 8.224,
+      "f_start": 233,
+      "f_end": 247,
+      "viseme": "o"
+    },
+    {
+      "w": "In",
+      "raw": "In",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 8.647,
+      "e": 8.727,
+      "f_start": 259,
+      "f_end": 262,
+      "viseme": "e"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 8.787,
+      "e": 8.967,
+      "f_start": 264,
+      "f_end": 269,
+      "viseme": "e"
+    },
+    {
+      "w": "husband's",
+      "raw": "husband's",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 9.027,
+      "e": 9.607,
+      "f_start": 271,
+      "f_end": 288,
+      "viseme": "u"
+    },
+    {
+      "w": "empty",
+      "raw": "empty",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 9.674,
+      "e": 10.007,
+      "f_start": 290,
+      "f_end": 300,
+      "viseme": "e"
+    },
+    {
+      "w": "cottage,",
+      "raw": "cottage,",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 10.077,
+      "e": 10.617,
+      "f_start": 302,
+      "f_end": 319,
+      "viseme": "o"
+    },
+    {
+      "w": "one",
+      "raw": "one",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 10.967,
+      "e": 11.207,
+      "f_start": 329,
+      "f_end": 336,
+      "viseme": "o"
+    },
+    {
+      "w": "ram",
+      "raw": "ram",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 11.307,
+      "e": 11.607,
+      "f_start": 339,
+      "f_end": 348,
+      "viseme": "ai"
+    },
+    {
+      "w": "stays",
+      "raw": "stays",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 11.674,
+      "e": 12.007,
+      "f_start": 350,
+      "f_end": 360,
+      "viseme": "ai"
+    },
+    {
+      "w": "behind.",
+      "raw": "behind.",
+      "seg": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 12.098,
+      "e": 12.646,
+      "f_start": 363,
+      "f_end": 379,
+      "viseme": "mbp"
+    },
+    {
+      "w": "A",
+      "raw": "A",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 12.939,
+      "e": 12.979,
+      "f_start": 388,
+      "f_end": 389,
+      "viseme": "ai"
+    },
+    {
+      "w": "talking",
+      "raw": "talking",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.037,
+      "e": 13.667,
+      "f_start": 391,
+      "f_end": 410,
+      "viseme": "e"
+    },
+    {
+      "w": "ram?",
+      "raw": "ram?",
+      "seg": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 13.827,
+      "e": 14.357,
+      "f_start": 415,
+      "f_end": 431,
+      "viseme": "ai"
+    },
+    {
+      "w": "Climb",
+      "raw": "Climb",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 14.729,
+      "e": 15.076,
+      "f_start": 442,
+      "f_end": 452,
+      "viseme": "e"
+    },
+    {
+      "w": "Mount",
+      "raw": "Mount",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 15.129,
+      "e": 15.396,
+      "f_start": 454,
+      "f_end": 462,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Aryan.",
+      "raw": "Aryan.",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 15.476,
+      "e": 16.036,
+      "f_start": 464,
+      "f_end": 481,
+      "viseme": "ai"
+    },
+    {
+      "w": "Power",
+      "raw": "Power",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 16.223,
+      "e": 17.156,
+      "f_start": 487,
+      "f_end": 515,
+      "viseme": "mbp"
+    },
+    {
+      "w": "waits",
+      "raw": "waits",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 17.223,
+      "e": 17.556,
+      "f_start": 517,
+      "f_end": 527,
+      "viseme": "wq"
+    },
+    {
+      "w": "there.",
+      "raw": "there.",
+      "seg": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "s": 17.663,
+      "e": 18.196,
+      "f_start": 530,
+      "f_end": 546,
+      "viseme": "e"
+    },
+    {
+      "w": "At",
+      "raw": "At",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 18.461,
+      "e": 18.621,
+      "f_start": 554,
+      "f_end": 559,
+      "viseme": "ai"
+    },
+    {
+      "w": "midnight,",
+      "raw": "midnight,",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 18.683,
+      "e": 19.231,
+      "f_start": 560,
+      "f_end": 577,
+      "viseme": "mbp"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 19.501,
+      "e": 19.581,
+      "f_start": 585,
+      "f_end": 587,
+      "viseme": "ai"
+    },
+    {
+      "w": "white",
+      "raw": "white",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 19.648,
+      "e": 19.981,
+      "f_start": 589,
+      "f_end": 599,
+      "viseme": "wq"
+    },
+    {
+      "w": "beard",
+      "raw": "beard",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 20.061,
+      "e": 20.461,
+      "f_start": 602,
+      "f_end": 614,
+      "viseme": "mbp"
+    },
+    {
+      "w": "hangs",
+      "raw": "hangs",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 20.528,
+      "e": 20.861,
+      "f_start": 616,
+      "f_end": 626,
+      "viseme": "ai"
+    },
+    {
+      "w": "above",
+      "raw": "above",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 20.914,
+      "e": 21.181,
+      "f_start": 627,
+      "f_end": 635,
+      "viseme": "o"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.221,
+      "e": 21.341,
+      "f_start": 637,
+      "f_end": 640,
+      "viseme": "e"
+    },
+    {
+      "w": "face.",
+      "raw": "face.",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 21.453,
+      "e": 21.951,
+      "f_start": 644,
+      "f_end": 659,
+      "viseme": "fv"
+    },
+    {
+      "w": "Zaydoun,",
+      "raw": "Zaydoun,",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 22.701,
+      "e": 23.981,
+      "f_start": 681,
+      "f_end": 719,
+      "viseme": "u"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 24.021,
+      "e": 24.141,
+      "f_start": 721,
+      "f_end": 724,
+      "viseme": "e"
+    },
+    {
+      "w": "white-robed",
+      "raw": "white-robed",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 24.194,
+      "e": 24.941,
+      "f_start": 726,
+      "f_end": 748,
+      "viseme": "wq"
+    },
+    {
+      "w": "sage,",
+      "raw": "sage,",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 25.053,
+      "e": 25.551,
+      "f_start": 752,
+      "f_end": 767,
+      "viseme": "e"
+    },
+    {
+      "w": "knows",
+      "raw": "knows",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 25.794,
+      "e": 26.061,
+      "f_start": 774,
+      "f_end": 782,
+      "viseme": "o"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 26.101,
+      "e": 26.221,
+      "f_start": 783,
+      "f_end": 787,
+      "viseme": "e"
+    },
+    {
+      "w": "story.",
+      "raw": "story.",
+      "seg": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 26.314,
+      "e": 26.831,
+      "f_start": 789,
+      "f_end": 805,
+      "viseme": "o"
+    },
+    {
+      "w": "I",
+      "raw": "I",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 27.299,
+      "e": 27.339,
+      "f_start": 819,
+      "f_end": 820,
+      "viseme": "e"
+    },
+    {
+      "w": "can",
+      "raw": "can",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 27.347,
+      "e": 27.467,
+      "f_start": 820,
+      "f_end": 824,
+      "viseme": "ai"
+    },
+    {
+      "w": "make",
+      "raw": "make",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 27.515,
+      "e": 27.707,
+      "f_start": 825,
+      "f_end": 831,
+      "viseme": "mbp"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 27.727,
+      "e": 27.787,
+      "f_start": 832,
+      "f_end": 834,
+      "viseme": "u"
+    },
+    {
+      "w": "strong",
+      "raw": "strong",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 27.844,
+      "e": 28.187,
+      "f_start": 835,
+      "f_end": 846,
+      "viseme": "o"
+    },
+    {
+      "w": "enough",
+      "raw": "enough",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 28.221,
+      "e": 28.427,
+      "f_start": 847,
+      "f_end": 853,
+      "viseme": "u"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 28.454,
+      "e": 28.507,
+      "f_start": 854,
+      "f_end": 855,
+      "viseme": "o"
+    },
+    {
+      "w": "face",
+      "raw": "face",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 28.587,
+      "e": 28.907,
+      "f_start": 858,
+      "f_end": 867,
+      "viseme": "fv"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 28.939,
+      "e": 29.067,
+      "f_start": 868,
+      "f_end": 872,
+      "viseme": "u"
+    },
+    {
+      "w": "husband.",
+      "raw": "husband.",
+      "seg": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 29.147,
+      "e": 29.787,
+      "f_start": 874,
+      "f_end": 894,
+      "viseme": "u"
+    },
+    {
+      "w": "Name",
+      "raw": "Name",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 30.28,
+      "e": 30.387,
+      "f_start": 908,
+      "f_end": 912,
+      "viseme": "e"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 30.435,
+      "e": 30.627,
+      "f_start": 913,
+      "f_end": 919,
+      "viseme": "u"
+    },
+    {
+      "w": "price.",
+      "raw": "price.",
+      "seg": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 30.72,
+      "e": 31.267,
+      "f_start": 922,
+      "f_end": 938,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Every",
+      "raw": "Every",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 31.9,
+      "e": 31.98,
+      "f_start": 957,
+      "f_end": 959,
+      "viseme": "e"
+    },
+    {
+      "w": "gift",
+      "raw": "gift",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 32.076,
+      "e": 32.46,
+      "f_start": 962,
+      "f_end": 974,
+      "viseme": "e"
+    },
+    {
+      "w": "on",
+      "raw": "on",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 32.513,
+      "e": 32.62,
+      "f_start": 975,
+      "f_end": 979,
+      "viseme": "o"
+    },
+    {
+      "w": "this",
+      "raw": "this",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 32.652,
+      "e": 32.78,
+      "f_start": 980,
+      "f_end": 983,
+      "viseme": "e"
+    },
+    {
+      "w": "mountain",
+      "raw": "mountain",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 32.842,
+      "e": 33.34,
+      "f_start": 985,
+      "f_end": 1000,
+      "viseme": "mbp"
+    },
+    {
+      "w": "costs",
+      "raw": "costs",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 33.527,
+      "e": 34.46,
+      "f_start": 1006,
+      "f_end": 1034,
+      "viseme": "o"
+    },
+    {
+      "w": "something.",
+      "raw": "something.",
+      "seg": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 34.54,
+      "e": 35.26,
+      "f_start": 1036,
+      "f_end": 1058,
+      "viseme": "o"
+    },
+    {
+      "w": "For",
+      "raw": "For",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 35.526,
+      "e": 35.766,
+      "f_start": 1066,
+      "f_end": 1073,
+      "viseme": "fv"
+    },
+    {
+      "w": "one",
+      "raw": "one",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 35.846,
+      "e": 36.086,
+      "f_start": 1075,
+      "f_end": 1083,
+      "viseme": "o"
+    },
+    {
+      "w": "month,",
+      "raw": "month,",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.153,
+      "e": 36.646,
+      "f_start": 1085,
+      "f_end": 1099,
+      "viseme": "mbp"
+    },
+    {
+      "w": "he",
+      "raw": "he",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.699,
+      "e": 36.806,
+      "f_start": 1101,
+      "f_end": 1104,
+      "viseme": "e"
+    },
+    {
+      "w": "teaches",
+      "raw": "teaches",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 36.876,
+      "e": 37.366,
+      "f_start": 1106,
+      "f_end": 1121,
+      "viseme": "e"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 37.426,
+      "e": 37.606,
+      "f_start": 1123,
+      "f_end": 1128,
+      "viseme": "e"
+    },
+    {
+      "w": "spells",
+      "raw": "spells",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 37.697,
+      "e": 38.246,
+      "f_start": 1131,
+      "f_end": 1147,
+      "viseme": "e"
+    },
+    {
+      "w": "no",
+      "raw": "no",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 38.406,
+      "e": 38.726,
+      "f_start": 1152,
+      "f_end": 1162,
+      "viseme": "o"
+    },
+    {
+      "w": "one",
+      "raw": "one",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 38.766,
+      "e": 38.886,
+      "f_start": 1163,
+      "f_end": 1167,
+      "viseme": "o"
+    },
+    {
+      "w": "remembers.",
+      "raw": "remembers.",
+      "seg": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 38.958,
+      "e": 39.656,
+      "f_start": 1169,
+      "f_end": 1190,
+      "viseme": "e"
+    },
+    {
+      "w": "Then",
+      "raw": "Then",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 40.015,
+      "e": 40.255,
+      "f_start": 1200,
+      "f_end": 1208,
+      "viseme": "e"
+    },
+    {
+      "w": "he",
+      "raw": "he",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 40.335,
+      "e": 40.495,
+      "f_start": 1210,
+      "f_end": 1215,
+      "viseme": "e"
+    },
+    {
+      "w": "slides",
+      "raw": "slides",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 40.575,
+      "e": 41.055,
+      "f_start": 1217,
+      "f_end": 1232,
+      "viseme": "e"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 41.135,
+      "e": 41.215,
+      "f_start": 1234,
+      "f_end": 1236,
+      "viseme": "ai"
+    },
+    {
+      "w": "gold",
+      "raw": "gold",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 41.295,
+      "e": 41.615,
+      "f_start": 1239,
+      "f_end": 1248,
+      "viseme": "o"
+    },
+    {
+      "w": "ring",
+      "raw": "ring",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 41.711,
+      "e": 42.095,
+      "f_start": 1251,
+      "f_end": 1263,
+      "viseme": "e"
+    },
+    {
+      "w": "with",
+      "raw": "with",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 42.159,
+      "e": 42.415,
+      "f_start": 1265,
+      "f_end": 1272,
+      "viseme": "wq"
+    },
+    {
+      "w": "an",
+      "raw": "an",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 42.495,
+      "e": 42.655,
+      "f_start": 1275,
+      "f_end": 1280,
+      "viseme": "ai"
+    },
+    {
+      "w": "emerald",
+      "raw": "emerald",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 42.735,
+      "e": 43.215,
+      "f_start": 1282,
+      "f_end": 1296,
+      "viseme": "e"
+    },
+    {
+      "w": "onto",
+      "raw": "onto",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 43.295,
+      "e": 43.615,
+      "f_start": 1299,
+      "f_end": 1308,
+      "viseme": "o"
+    },
+    {
+      "w": "her",
+      "raw": "her",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 43.675,
+      "e": 43.855,
+      "f_start": 1310,
+      "f_end": 1316,
+      "viseme": "e"
+    },
+    {
+      "w": "finger.",
+      "raw": "finger.",
+      "seg": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 43.912,
+      "e": 44.335,
+      "f_start": 1317,
+      "f_end": 1330,
+      "viseme": "fv"
+    },
+    {
+      "w": "Three",
+      "raw": "Three",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 44.648,
+      "e": 44.688,
+      "f_start": 1339,
+      "f_end": 1341,
+      "viseme": "e"
+    },
+    {
+      "w": "commands,",
+      "raw": "commands,",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 44.746,
+      "e": 45.365,
+      "f_start": 1342,
+      "f_end": 1361,
+      "viseme": "o"
+    },
+    {
+      "w": "mistress.",
+      "raw": "mistress.",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 45.626,
+      "e": 45.925,
+      "f_start": 1369,
+      "f_end": 1378,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Then",
+      "raw": "Then",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 46.355,
+      "e": 46.675,
+      "f_start": 1391,
+      "f_end": 1400,
+      "viseme": "e"
+    },
+    {
+      "w": "set",
+      "raw": "set",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 46.715,
+      "e": 46.835,
+      "f_start": 1401,
+      "f_end": 1405,
+      "viseme": "e"
+    },
+    {
+      "w": "me",
+      "raw": "me",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 46.888,
+      "e": 46.995,
+      "f_start": 1407,
+      "f_end": 1410,
+      "viseme": "mbp"
+    },
+    {
+      "w": "free.",
+      "raw": "free.",
+      "seg": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "s": 47.075,
+      "e": 47.555,
+      "f_start": 1412,
+      "f_end": 1427,
+      "viseme": "fv"
+    },
+    {
+      "w": "Free",
+      "raw": "Free",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 47.925,
+      "e": 47.965,
+      "f_start": 1438,
+      "f_end": 1439,
+      "viseme": "fv"
+    },
+    {
+      "w": "him",
+      "raw": "him",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 48.017,
+      "e": 48.197,
+      "f_start": 1441,
+      "f_end": 1446,
+      "viseme": "e"
+    },
+    {
+      "w": "after",
+      "raw": "after",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 48.237,
+      "e": 48.437,
+      "f_start": 1447,
+      "f_end": 1453,
+      "viseme": "e"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 48.457,
+      "e": 48.517,
+      "f_start": 1454,
+      "f_end": 1456,
+      "viseme": "e"
+    },
+    {
+      "w": "third,",
+      "raw": "third,",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 48.597,
+      "e": 49.047,
+      "f_start": 1458,
+      "f_end": 1471,
+      "viseme": "e"
+    },
+    {
+      "w": "or",
+      "raw": "or",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 49.69,
+      "e": 49.797,
+      "f_start": 1491,
+      "f_end": 1494,
+      "viseme": "o"
+    },
+    {
+      "w": "give",
+      "raw": "give",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 49.829,
+      "e": 49.957,
+      "f_start": 1495,
+      "f_end": 1499,
+      "viseme": "e"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 49.977,
+      "e": 50.037,
+      "f_start": 1499,
+      "f_end": 1501,
+      "viseme": "e"
+    },
+    {
+      "w": "ring",
+      "raw": "ring",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 50.101,
+      "e": 50.357,
+      "f_start": 1503,
+      "f_end": 1511,
+      "viseme": "e"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 50.384,
+      "e": 50.437,
+      "f_start": 1512,
+      "f_end": 1513,
+      "viseme": "o"
+    },
+    {
+      "w": "someone",
+      "raw": "someone",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 50.497,
+      "e": 50.917,
+      "f_start": 1515,
+      "f_end": 1528,
+      "viseme": "o"
+    },
+    {
+      "w": "worthy.",
+      "raw": "worthy.",
+      "seg": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 50.986,
+      "e": 51.477,
+      "f_start": 1530,
+      "f_end": 1544,
+      "viseme": "wq"
+    },
+    {
+      "w": "Then",
+      "raw": "Then",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 51.871,
+      "e": 51.911,
+      "f_start": 1556,
+      "f_end": 1557,
+      "viseme": "e"
+    },
+    {
+      "w": "I'll",
+      "raw": "I'll",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 51.943,
+      "e": 52.063,
+      "f_start": 1558,
+      "f_end": 1562,
+      "viseme": "e"
+    },
+    {
+      "w": "spend",
+      "raw": "spend",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 52.13,
+      "e": 52.463,
+      "f_start": 1564,
+      "f_end": 1574,
+      "viseme": "e"
+    },
+    {
+      "w": "them",
+      "raw": "them",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 52.495,
+      "e": 52.623,
+      "f_start": 1575,
+      "f_end": 1579,
+      "viseme": "e"
+    },
+    {
+      "w": "like",
+      "raw": "like",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 52.687,
+      "e": 52.943,
+      "f_start": 1581,
+      "f_end": 1588,
+      "viseme": "e"
+    },
+    {
+      "w": "blood.",
+      "raw": "blood.",
+      "seg": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "s": 53.023,
+      "e": 53.583,
+      "f_start": 1591,
+      "f_end": 1607,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Never",
+      "raw": "Never",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 53.951,
+      "e": 53.991,
+      "f_start": 1619,
+      "f_end": 1620,
+      "viseme": "e"
+    },
+    {
+      "w": "ride",
+      "raw": "ride",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 54.048,
+      "e": 54.304,
+      "f_start": 1621,
+      "f_end": 1629,
+      "viseme": "e"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 54.331,
+      "e": 54.384,
+      "f_start": 1630,
+      "f_end": 1632,
+      "viseme": "o"
+    },
+    {
+      "w": "Arbastan",
+      "raw": "Arbastan",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 54.464,
+      "e": 55.104,
+      "f_start": 1634,
+      "f_end": 1653,
+      "viseme": "ai"
+    },
+    {
+      "w": "without",
+      "raw": "without",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 55.214,
+      "e": 55.984,
+      "f_start": 1656,
+      "f_end": 1680,
+      "viseme": "wq"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 56.024,
+      "e": 56.064,
+      "f_start": 1681,
+      "f_end": 1682,
+      "viseme": "ai"
+    },
+    {
+      "w": "coven.",
+      "raw": "coven.",
+      "seg": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "s": 56.144,
+      "e": 56.544,
+      "f_start": 1684,
+      "f_end": 1696,
+      "viseme": "o"
+    },
+    {
+      "w": "Would",
+      "raw": "Would",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 56.81,
+      "e": 57.05,
+      "f_start": 1704,
+      "f_end": 1712,
+      "viseme": "wq"
+    },
+    {
+      "w": "you",
+      "raw": "you",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.09,
+      "e": 57.21,
+      "f_start": 1713,
+      "f_end": 1716,
+      "viseme": "u"
+    },
+    {
+      "w": "spend",
+      "raw": "spend",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.277,
+      "e": 57.61,
+      "f_start": 1718,
+      "f_end": 1728,
+      "viseme": "e"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.658,
+      "e": 57.85,
+      "f_start": 1730,
+      "f_end": 1736,
+      "viseme": "u"
+    },
+    {
+      "w": "first",
+      "raw": "first",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 57.903,
+      "e": 58.17,
+      "f_start": 1737,
+      "f_end": 1745,
+      "viseme": "fv"
+    },
+    {
+      "w": "wish",
+      "raw": "wish",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.282,
+      "e": 58.73,
+      "f_start": 1748,
+      "f_end": 1762,
+      "viseme": "wq"
+    },
+    {
+      "w": "on",
+      "raw": "on",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.783,
+      "e": 58.89,
+      "f_start": 1763,
+      "f_end": 1767,
+      "viseme": "o"
+    },
+    {
+      "w": "revenge?",
+      "raw": "revenge?",
+      "seg": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 58.97,
+      "e": 59.58,
+      "f_start": 1769,
+      "f_end": 1787,
+      "viseme": "e"
+    },
+    {
+      "w": "Comment",
+      "raw": "Comment",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.252,
+      "e": 60.34,
+      "f_start": 1808,
+      "f_end": 1810,
+      "viseme": "o"
+    },
+    {
+      "w": "what",
+      "raw": "what",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.388,
+      "e": 60.58,
+      "f_start": 1812,
+      "f_end": 1817,
+      "viseme": "wq"
+    },
+    {
+      "w": "your",
+      "raw": "your",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 60.66,
+      "e": 60.98,
+      "f_start": 1820,
+      "f_end": 1829,
+      "viseme": "u"
+    },
+    {
+      "w": "first",
+      "raw": "first",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.047,
+      "e": 61.38,
+      "f_start": 1831,
+      "f_end": 1841,
+      "viseme": "fv"
+    },
+    {
+      "w": "wish",
+      "raw": "wish",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.428,
+      "e": 61.62,
+      "f_start": 1843,
+      "f_end": 1849,
+      "viseme": "wq"
+    },
+    {
+      "w": "would",
+      "raw": "would",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.647,
+      "e": 61.78,
+      "f_start": 1849,
+      "f_end": 1853,
+      "viseme": "wq"
+    },
+    {
+      "w": "be.",
+      "raw": "be.",
+      "seg": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 61.887,
+      "e": 62.15,
+      "f_start": 1857,
+      "f_end": 1864,
+      "viseme": "mbp"
+    },
+    {
+      "w": "Three",
+      "raw": "Three",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.779,
+      "e": 62.832,
+      "f_start": 1883,
+      "f_end": 1885,
+      "viseme": "e"
+    },
+    {
+      "w": "wishes,",
+      "raw": "wishes,",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 62.923,
+      "e": 63.522,
+      "f_start": 1888,
+      "f_end": 1906,
+      "viseme": "wq"
+    },
+    {
+      "w": "one",
+      "raw": "one",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 63.972,
+      "e": 64.272,
+      "f_start": 1919,
+      "f_end": 1928,
+      "viseme": "o"
+    },
+    {
+      "w": "rule,",
+      "raw": "rule,",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 64.368,
+      "e": 64.802,
+      "f_start": 1931,
+      "f_end": 1944,
+      "viseme": "u"
+    },
+    {
+      "w": "and",
+      "raw": "and",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.192,
+      "e": 65.312,
+      "f_start": 1956,
+      "f_end": 1959,
+      "viseme": "ai"
+    },
+    {
+      "w": "the",
+      "raw": "the",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.352,
+      "e": 65.472,
+      "f_start": 1961,
+      "f_end": 1964,
+      "viseme": "e"
+    },
+    {
+      "w": "last",
+      "raw": "last",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 65.568,
+      "e": 65.952,
+      "f_start": 1967,
+      "f_end": 1979,
+      "viseme": "ai"
+    },
+    {
+      "w": "voice",
+      "raw": "voice",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.032,
+      "e": 66.432,
+      "f_start": 1981,
+      "f_end": 1993,
+      "viseme": "fv"
+    },
+    {
+      "w": "she",
+      "raw": "she",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.492,
+      "e": 66.672,
+      "f_start": 1995,
+      "f_end": 2000,
+      "viseme": "e"
+    },
+    {
+      "w": "trusted",
+      "raw": "trusted",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 66.742,
+      "e": 67.232,
+      "f_start": 2002,
+      "f_end": 2017,
+      "viseme": "u"
+    },
+    {
+      "w": "belonged",
+      "raw": "belonged",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 67.33,
+      "e": 68.112,
+      "f_start": 2020,
+      "f_end": 2043,
+      "viseme": "mbp"
+    },
+    {
+      "w": "to",
+      "raw": "to",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.219,
+      "e": 68.432,
+      "f_start": 2047,
+      "f_end": 2053,
+      "viseme": "o"
+    },
+    {
+      "w": "a",
+      "raw": "a",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.472,
+      "e": 68.512,
+      "f_start": 2054,
+      "f_end": 2055,
+      "viseme": "ai"
+    },
+    {
+      "w": "ram.",
+      "raw": "ram.",
+      "seg": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "s": 68.672,
+      "e": 69.232,
+      "f_start": 2060,
+      "f_end": 2077,
+      "viseme": "ai"
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "scene": 1,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "start": 0.132,
+      "end": 2.031,
+      "dur": 1.899,
+      "f_start": 4,
+      "f_end": 61,
+      "word_count": 5,
+      "text": "I know who you are."
+    },
+    {
+      "id": 2,
+      "scene": 2,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 2.454,
+      "end": 8.224,
+      "dur": 5.771,
+      "f_start": 74,
+      "f_end": 247,
+      "word_count": 13,
+      "text": "Zayna, the self-taught sorceress, wants a weapon against her husband. Time is short."
+    },
+    {
+      "id": 3,
+      "scene": 3,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 8.647,
+      "end": 12.646,
+      "dur": 3.998,
+      "f_start": 259,
+      "f_end": 379,
+      "word_count": 9,
+      "text": "In her husband's empty cottage, one ram stays behind."
+    },
+    {
+      "id": 4,
+      "scene": 3,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 12.911,
+      "end": 14.391,
+      "dur": 1.48,
+      "f_start": 387,
+      "f_end": 432,
+      "word_count": 3,
+      "text": "A talking ram?"
+    },
+    {
+      "id": 5,
+      "scene": 3,
+      "speaker": "ram",
+      "actor": "ram",
+      "lip_sync": true,
+      "start": 14.657,
+      "end": 18.196,
+      "dur": 3.539,
+      "f_start": 440,
+      "f_end": 546,
+      "word_count": 6,
+      "text": "Climb Mount Aryan. Power waits there."
+    },
+    {
+      "id": 6,
+      "scene": 4,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 18.461,
+      "end": 27.021,
+      "dur": 8.56,
+      "f_start": 554,
+      "f_end": 811,
+      "word_count": 16,
+      "text": "At midnight, a white beard hangs above her face. Zaydoun, the white-robed sage, knows her story."
+    },
+    {
+      "id": 7,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "start": 27.287,
+      "end": 29.787,
+      "dur": 2.5,
+      "f_start": 819,
+      "f_end": 894,
+      "word_count": 10,
+      "text": "I can make you strong enough to face your husband."
+    },
+    {
+      "id": 8,
+      "scene": 4,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 30.053,
+      "end": 31.344,
+      "dur": 1.29,
+      "f_start": 902,
+      "f_end": 940,
+      "word_count": 3,
+      "text": "Name your price."
+    },
+    {
+      "id": 9,
+      "scene": 4,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "start": 31.609,
+      "end": 35.26,
+      "dur": 3.651,
+      "f_start": 948,
+      "f_end": 1058,
+      "word_count": 7,
+      "text": "Every gift on this mountain costs something."
+    },
+    {
+      "id": 10,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 35.526,
+      "end": 39.749,
+      "dur": 4.224,
+      "f_start": 1066,
+      "f_end": 1192,
+      "word_count": 10,
+      "text": "For one month, he teaches her spells no one remembers."
+    },
+    {
+      "id": 11,
+      "scene": 5,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 40.015,
+      "end": 44.335,
+      "dur": 4.32,
+      "f_start": 1200,
+      "f_end": 1330,
+      "word_count": 12,
+      "text": "Then he slides a gold ring with an emerald onto her finger."
+    },
+    {
+      "id": 12,
+      "scene": 5,
+      "speaker": "marid",
+      "actor": "marid",
+      "lip_sync": true,
+      "start": 44.601,
+      "end": 47.555,
+      "dur": 2.954,
+      "f_start": 1338,
+      "f_end": 1427,
+      "word_count": 7,
+      "text": "Three commands, mistress. Then set me free."
+    },
+    {
+      "id": 13,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "start": 47.821,
+      "end": 51.477,
+      "dur": 3.656,
+      "f_start": 1435,
+      "f_end": 1544,
+      "word_count": 12,
+      "text": "Free him after the third, or give the ring to someone worthy."
+    },
+    {
+      "id": 14,
+      "scene": 6,
+      "speaker": "zayna",
+      "actor": "zayna",
+      "lip_sync": true,
+      "start": 51.743,
+      "end": 53.583,
+      "dur": 1.84,
+      "f_start": 1552,
+      "f_end": 1607,
+      "word_count": 6,
+      "text": "Then I'll spend them like blood."
+    },
+    {
+      "id": 15,
+      "scene": 6,
+      "speaker": "zaydoun",
+      "actor": "zaydoun",
+      "lip_sync": true,
+      "start": 53.849,
+      "end": 56.544,
+      "dur": 2.695,
+      "f_start": 1615,
+      "f_end": 1696,
+      "word_count": 7,
+      "text": "Never ride to Arbastan without a coven."
+    },
+    {
+      "id": 16,
+      "scene": 6,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 56.81,
+      "end": 59.704,
+      "dur": 2.894,
+      "f_start": 1704,
+      "f_end": 1791,
+      "word_count": 8,
+      "text": "Would you spend your first wish on revenge?"
+    },
+    {
+      "id": 17,
+      "scene": 7,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 59.969,
+      "end": 62.34,
+      "dur": 2.371,
+      "f_start": 1799,
+      "f_end": 1870,
+      "word_count": 7,
+      "text": "Comment what your first wish would be."
+    },
+    {
+      "id": 18,
+      "scene": 8,
+      "speaker": "narrator",
+      "actor": "narrator",
+      "lip_sync": false,
+      "start": 62.606,
+      "end": 69.232,
+      "dur": 6.626,
+      "f_start": 1878,
+      "f_end": 2077,
+      "word_count": 14,
+      "text": "Three wishes, one rule, and the last voice she trusted belonged to a ram."
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 28,
+      "name": "cold_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 13
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 2,
+      "a": 28,
+      "b": 73,
+      "name": "cold_ram_react",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "recoil",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 3,
+      "a": 73,
+      "b": 143,
+      "name": "open_flight",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.5,
+            -0.3
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "ice_needle",
+      "props": [
+        "fire"
+      ]
+    },
+    {
+      "id": 4,
+      "a": 143,
+      "b": 204,
+      "name": "open_weapon",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "costume": "wife",
+          "pos": [
+            0.0,
+            0.0,
+            -0.35
+          ],
+          "hit": 160
+        }
+      ],
+      "location": "mountain_path"
+    },
+    {
+      "id": 5,
+      "a": 204,
+      "b": 256,
+      "name": "open_malik",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "malik",
+          "action": "power",
+          "expr": "ominous",
+          "pos": [
+            0.0,
+            0.0,
+            -0.6
+          ]
+        }
+      ],
+      "location": "summit_circle",
+      "extras": [
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": -0.95,
+          "z": -0.55,
+          "seed": 1
+        },
+        {
+          "kind": "mage",
+          "mode": "kneel",
+          "x": 0.95,
+          "z": -0.6,
+          "facing": -1,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "a": 256,
+      "b": 326,
+      "name": "goal_cottage",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "walk_in",
+          "expr": "sorrow",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "shepherd_hut",
+      "locTitle": "THE EMPTY COTTAGE",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "a": 326,
+      "b": 385,
+      "name": "goal_ram_close",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 8,
+      "a": 385,
+      "b": 439,
+      "name": "goal_talking_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 9,
+      "a": 439,
+      "b": 484,
+      "name": "goal_ram_speaks",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 10,
+      "a": 484,
+      "b": 551,
+      "name": "goal_power_waits",
+      "light": "warm",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "shock",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.7
+      ]
+    },
+    {
+      "id": 11,
+      "a": 551,
+      "b": 624,
+      "name": "obst_midnight",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "crane_down",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "wake",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hit": 603
+        }
+      ],
+      "location": "aryan_sanctum",
+      "locTitle": "MOUNT ARYAN",
+      "locSub": "THE SAGE'S SANCTUM",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "a": 624,
+      "b": 678,
+      "name": "obst_beard",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 13,
+      "a": 678,
+      "b": 771,
+      "name": "obst_sage_reveal",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 14,
+      "a": 771,
+      "b": 816,
+      "name": "obst_knows",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "shock",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 15,
+      "a": 816,
+      "b": 905,
+      "name": "obst_offer",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "kneel",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.05,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 16,
+      "a": 905,
+      "b": 954,
+      "name": "obst_price",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 17,
+      "a": 954,
+      "b": 1003,
+      "name": "obst_cost",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 18,
+      "a": 1003,
+      "b": 1063,
+      "name": "obst_cost_react",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 19,
+      "a": 1063,
+      "b": 1128,
+      "name": "turn_training",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "arc_orbit",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "fierce",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1107
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.75,
+          "z": -1.0,
+          "facing": -1,
+          "speaker": null,
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "a": 1128,
+      "b": 1197,
+      "name": "turn_training_cu",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "focus",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1170
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 21,
+      "a": 1197,
+      "b": 1296,
+      "name": "turn_ring",
+      "light": "frost",
+      "insert": "emerald_ring",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "THE EMERALD PACT",
+      "insertSub": "THREE COMMANDS"
+    },
+    {
+      "id": 22,
+      "a": 1296,
+      "b": 1336,
+      "name": "turn_ring_glow",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "cast_spell",
+          "expr": "mystic",
+          "pos": [
+            -0.1,
+            0.0,
+            -0.5
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1318
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 23,
+      "a": 1336,
+      "b": 1435,
+      "name": "turn_marid",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "shock",
+          "pos": [
+            -0.4,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hit": 1343
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.2,
+          "z": -1.6,
+          "speaker": "marid",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        -0.1,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": 24,
+      "a": 1435,
+      "b": 1488,
+      "name": "pay_rule",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "low_hero",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.45,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "id": 25,
+      "a": 1488,
+      "b": 1553,
+      "name": "pay_rule_listen",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "focus",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 26,
+      "a": 1553,
+      "b": 1616,
+      "name": "pay_vow",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "talk",
+          "expr": "fierce",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "focusSpeaker": "zayna"
+    },
+    {
+      "id": 27,
+      "a": 1616,
+      "b": 1701,
+      "name": "pay_warning",
+      "light": "alert",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "two_shot",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "stern",
+          "pos": [
+            -0.35,
+            0.0,
+            -0.45
+          ],
+          "facing": 1,
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "sage",
+          "x": 0.45,
+          "z": -0.75,
+          "facing": -1,
+          "speaker": "zaydoun",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.05,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": 28,
+      "a": 1701,
+      "b": 1734,
+      "name": "pay_question",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 29,
+      "a": 1734,
+      "b": 1805,
+      "name": "pay_question_cu",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "fierce",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e",
+          "hold": true
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 30,
+      "a": 1805,
+      "b": 1880,
+      "name": "cta_marid",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "establish_wide",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "summon",
+          "expr": "mystic",
+          "pos": [
+            -0.45,
+            0.0,
+            -0.3
+          ],
+          "facing": 1,
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum",
+      "extras": [
+        {
+          "kind": "marid",
+          "x": 0.2,
+          "z": -1.6,
+          "speaker": null,
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.0,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 31,
+      "a": 1880,
+      "b": 1958,
+      "name": "loop_rule",
+      "light": "mystic",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "pullback_vista",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "power",
+          "expr": "resolve",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife",
+          "ringColor": "#3dff9e"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 32,
+      "a": 1958,
+      "b": 2017,
+      "name": "loop_trust",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "face_cu",
+      "actors": [
+        {
+          "id": "zayna",
+          "action": "idle",
+          "expr": "sorrow",
+          "pos": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "costume": "wife"
+        }
+      ],
+      "location": "aryan_sanctum"
+    },
+    {
+      "id": 33,
+      "a": 2017,
+      "b": 2040,
+      "name": "loop_ram",
+      "light": "frost",
+      "insert": null,
+      "cInf": 0.0,
+      "world": "frost",
+      "rig": true,
+      "camera": "prop_macro",
+      "actors": [],
+      "location": "shepherd_hut",
+      "extras": [
+        {
+          "kind": "ram",
+          "x": 0.35,
+          "z": -0.9,
+          "facing": -1,
+          "speaker": "ram",
+          "seed": 1
+        }
+      ],
+      "camTarget": [
+        0.35,
+        0.0,
+        -0.9
+      ]
+    },
+    {
+      "id": 34,
+      "a": 2040,
+      "b": 2100,
+      "name": "cta_endcard",
+      "light": "frost",
+      "insert": "cta_endcard",
+      "cInf": 0.0,
+      "world": "frost",
+      "insertTitle": "TALES OF THE NINE RINGS",
+      "insertSub": "EMERALD PACT • 3 WISHES"
+    }
+  ],
+  "episodeMeta": {
+    "episode_num": 3,
+    "slug": "arabastan_ep03",
+    "title": "The Emerald Pact",
+    "arc_id": "arc1_emerald_oath",
+    "arc_title": "Arc 1: The Emerald Oath",
+    "world_preset": "frost",
+    "hook_headline": "THREE COMMANDS. THEN SET HIM FREE.",
+    "hud_left_label": "TALES OF THE NINE RINGS",
+    "hud_left_value": "EMERALD PACT • 3 WISHES",
+    "hud_right_badge": "ARC I • EP 03",
+    "cta_headline": "THREE WISHES. ONE RULE.",
+    "cta_subline": "FREE THE MARID WHEN IT ENDS.",
+    "cta_keyword": "PACT",
+    "source_chapters": [
+      1
+    ],
+    "source_pages": [
+      [
+        31,
+        36
+      ]
+    ],
+    "source_page_range": [
+      31,
+      36
+    ],
+    "cast": [
+      "zayna"
+    ],
+    "template_windows_sec": {
+      "cold_open": [
+        0.0,
+        2.0
+      ],
+      "opener": [
+        2.0,
+        7.0
+      ],
+      "story": [
+        7.0,
+        60.0
+      ],
+      "cliffhanger": [
+        60.0,
+        70.0
+      ]
+    },
+    "premise": {
+      "lead": "zayna",
+      "name": "Zayna",
+      "tag": "the self-taught sorceress",
+      "goal": "wants a weapon against her husband",
+      "stakes": "Time is short",
+      "status": "self_taught_adept",
+      "wishes_left": null,
+      "text": "Zayna, the self-taught sorceress, wants a weapon against her husband. Time is short."
+    },
+    "cold_open": "I know who you are.",
+    "beats": {
+      "goal": [
+        {
+          "speaker": "narrator",
+          "text": "In her husband's empty cottage, one ram stays behind."
+        },
+        {
+          "speaker": "zayna",
+          "text": "A talking ram?"
+        },
+        {
+          "speaker": "ram",
+          "text": "Climb Mount Aryan. Power waits there."
+        }
+      ],
+      "obstacle": [
+        {
+          "speaker": "narrator",
+          "text": "At midnight, a white beard hangs above her face. Zaydoun, the white-robed sage, knows her story."
+        },
+        {
+          "speaker": "zaydoun",
+          "text": "I can make you strong enough to face your husband."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Name your price."
+        },
+        {
+          "speaker": "zaydoun",
+          "text": "Every gift on this mountain costs something."
+        }
+      ],
+      "turn": [
+        {
+          "speaker": "narrator",
+          "text": "For one month, he teaches her spells no one remembers."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then he slides a gold ring with an emerald onto her finger."
+        },
+        {
+          "speaker": "marid",
+          "text": "Three commands, mistress. Then set me free."
+        }
+      ],
+      "payoff": [
+        {
+          "speaker": "zaydoun",
+          "text": "Free him after the third, or give the ring to someone worthy."
+        },
+        {
+          "speaker": "zayna",
+          "text": "Then I'll spend them like blood."
+        },
+        {
+          "speaker": "zaydoun",
+          "text": "Never ride to Arbastan without a coven."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Would you spend your first wish on revenge?"
+        }
+      ]
+    },
+    "cliffhanger": {
+      "cta": "Comment what your first wish would be.",
+      "loop_line": "Three wishes, one rule, and the last voice she trusted belonged to a ram."
+    },
+    "viewer_question": "Would you spend your first wish on revenge?",
+    "narration": [
+      {
+        "section": "cold_open",
+        "speaker": "ram",
+        "text": "I know who you are.",
+        "emotion": "whispers",
+        "t_start": 0.0,
+        "t_end": 2.0,
+        "id": 1,
+        "lip_sync": true,
+        "word_count": 5
+      },
+      {
+        "section": "opener",
+        "speaker": "narrator",
+        "text": "Zayna, the self-taught sorceress, wants a weapon against her husband. Time is short.",
+        "emotion": "intrigued",
+        "t_start": 2.0,
+        "t_end": 7.0,
+        "id": 2,
+        "lip_sync": false,
+        "word_count": 13
+      },
+      {
+        "section": "goal",
+        "speaker": "narrator",
+        "text": "In her husband's empty cottage, one ram stays behind.",
+        "emotion": "",
+        "t_start": 7.0,
+        "t_end": 11.11,
+        "id": 3,
+        "lip_sync": false,
+        "word_count": 9
+      },
+      {
+        "section": "goal",
+        "speaker": "zayna",
+        "text": "A talking ram?",
+        "emotion": "shocked",
+        "t_start": 11.11,
+        "t_end": 12.48,
+        "id": 4,
+        "lip_sync": true,
+        "word_count": 3
+      },
+      {
+        "section": "goal",
+        "speaker": "ram",
+        "text": "Climb Mount Aryan. Power waits there.",
+        "emotion": "mysterious",
+        "t_start": 12.48,
+        "t_end": 15.22,
+        "id": 5,
+        "lip_sync": true,
+        "word_count": 6
+      },
+      {
+        "section": "obstacle",
+        "speaker": "narrator",
+        "text": "At midnight, a white beard hangs above her face. Zaydoun, the white-robed sage, knows her story.",
+        "emotion": "",
+        "t_start": 15.22,
+        "t_end": 22.53,
+        "id": 6,
+        "lip_sync": false,
+        "word_count": 16
+      },
+      {
+        "section": "obstacle",
+        "speaker": "zaydoun",
+        "text": "I can make you strong enough to face your husband.",
+        "emotion": "calm",
+        "t_start": 22.53,
+        "t_end": 27.1,
+        "id": 7,
+        "lip_sync": true,
+        "word_count": 10
+      },
+      {
+        "section": "obstacle",
+        "speaker": "zayna",
+        "text": "Name your price.",
+        "emotion": "fierce",
+        "t_start": 27.1,
+        "t_end": 28.47,
+        "id": 8,
+        "lip_sync": true,
+        "word_count": 3
+      },
+      {
+        "section": "obstacle",
+        "speaker": "zaydoun",
+        "text": "Every gift on this mountain costs something.",
+        "emotion": "ominous",
+        "t_start": 28.47,
+        "t_end": 31.67,
+        "id": 9,
+        "lip_sync": true,
+        "word_count": 7
+      },
+      {
+        "section": "turn",
+        "speaker": "narrator",
+        "text": "For one month, he teaches her spells no one remembers.",
+        "emotion": "",
+        "t_start": 31.67,
+        "t_end": 36.24,
+        "id": 10,
+        "lip_sync": false,
+        "word_count": 10
+      },
+      {
+        "section": "turn",
+        "speaker": "narrator",
+        "text": "Then he slides a gold ring with an emerald onto her finger.",
+        "emotion": "",
+        "t_start": 36.24,
+        "t_end": 41.72,
+        "id": 11,
+        "lip_sync": false,
+        "word_count": 12
+      },
+      {
+        "section": "turn",
+        "speaker": "marid",
+        "text": "Three commands, mistress. Then set me free.",
+        "emotion": "rumbling",
+        "t_start": 41.72,
+        "t_end": 44.92,
+        "id": 12,
+        "lip_sync": true,
+        "word_count": 7
+      },
+      {
+        "section": "payoff",
+        "speaker": "zaydoun",
+        "text": "Free him after the third, or give the ring to someone worthy.",
+        "emotion": "grave",
+        "t_start": 44.92,
+        "t_end": 50.41,
+        "id": 13,
+        "lip_sync": true,
+        "word_count": 12
+      },
+      {
+        "section": "payoff",
+        "speaker": "zayna",
+        "text": "Then I'll spend them like blood.",
+        "emotion": "fierce",
+        "t_start": 50.41,
+        "t_end": 53.15,
+        "id": 14,
+        "lip_sync": true,
+        "word_count": 6
+      },
+      {
+        "section": "payoff",
+        "speaker": "zaydoun",
+        "text": "Never ride to Arbastan without a coven.",
+        "emotion": "warning",
+        "t_start": 53.15,
+        "t_end": 56.34,
+        "id": 15,
+        "lip_sync": true,
+        "word_count": 7
+      },
+      {
+        "section": "payoff",
+        "speaker": "narrator",
+        "text": "Would you spend your first wish on revenge?",
+        "emotion": "",
+        "t_start": 56.34,
+        "t_end": 60.0,
+        "id": 16,
+        "lip_sync": false,
+        "word_count": 8
+      },
+      {
+        "section": "cta",
+        "speaker": "narrator",
+        "text": "Comment what your first wish would be.",
+        "emotion": "warm",
+        "t_start": 60.0,
+        "t_end": 62.83,
+        "id": 17,
+        "lip_sync": false,
+        "word_count": 7
+      },
+      {
+        "section": "loop",
+        "speaker": "narrator",
+        "text": "Three wishes, one rule, and the last voice she trusted belonged to a ram.",
+        "emotion": "suspenseful",
+        "t_start": 62.83,
+        "t_end": 68.5,
+        "id": 18,
+        "lip_sync": false,
+        "word_count": 14
+      }
+    ],
+    "spoken_word_count": 155,
+    "events": [
+      "speaking_ram",
+      "journey_to_mt_aryan",
+      "sage_of_aryan_offer",
+      "month_of_training",
+      "ring_three_command_law",
+      "coven_warning"
+    ],
+    "state_delta": {
+      "characters": {
+        "zayna": {
+          "status": "pact_bound",
+          "location": "mt_aryan",
+          "rings_held": [
+            "emerald_pact_ring"
+          ],
+          "wishes_left": 3,
+          "tag": "the self-taught sorceress",
+          "goal": "wants a weapon against her husband",
+          "stakes": "Time is short"
+        }
+      },
+      "rings": {
+        "emerald_pact_ring": "zayna"
+      }
+    },
+    "continuity_before": {
+      "lead_status": "self_taught_adept",
+      "wishes_left": null,
+      "events_told_count": 14
+    },
+    "shot_beats": [
+      {
+        "world": "frost",
+        "light": "warm",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "shock",
+            "pose": "stand_shock"
+          }
+        ],
+        "insert": null
+      },
+      {
+        "world": "frost",
+        "light": "mystic",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "calm",
+            "pose": "stand_beads"
+          }
+        ],
+        "insert": "nine_rings_codex"
+      },
+      {
+        "world": "frost",
+        "light": "mystic",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "mystic",
+            "pose": "raise_emerald_ring"
+          }
+        ],
+        "insert": "emerald_ring"
+      },
+      {
+        "world": "frost",
+        "light": "alert",
+        "actors": [
+          {
+            "id": "zayna",
+            "expr": "resolve",
+            "pose": "stand_ring"
+          }
+        ],
+        "insert": null
+      }
+    ]
+  },
+  "audioFile": "mix_arabastan_ep03.wav"
+}

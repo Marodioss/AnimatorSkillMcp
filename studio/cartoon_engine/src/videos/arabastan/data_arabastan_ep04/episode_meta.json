@@ -1,0 +1,428 @@
+{
+  "episode_num": 4,
+  "slug": "arabastan_ep04",
+  "title": "Wish One: Summit of Cinders",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "WISH ONE: THE SUMMIT FALLS.",
+  "hook_banner": "THEY THREW HER TO THE WOLVES. SHE CAME BACK.",
+  "premise_card": false,
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "WISH 1 / 3 SPENT",
+  "hud_right_badge": "ARC I • EP 04",
+  "cta_headline": "ONE MAN LEFT ALIVE.",
+  "cta_subline": "THE ARCHMAGE IS CLIMBING.",
+  "cta_keyword": "SUMMIT",
+  "source_chapters": [
+    1
+  ],
+  "source_pages": [
+    [
+      37,
+      39
+    ]
+  ],
+  "source_page_range": [
+    37,
+    39
+  ],
+  "cast": [
+    "zayna"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "the ring-bearing sorceress",
+    "goal": "storms her husband's summit",
+    "stakes": "She has three wishes, no allies",
+    "status": "pact_bound",
+    "wishes_left": 3,
+    "text": "Zayna, the ring-bearing sorceress, storms her husband's summit. She has three wishes, no allies."
+  },
+  "cold_open": "Back from the wolves, little stray?",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "zayna",
+        "text": "Miss me, old men?"
+      },
+      {
+        "speaker": "elder_mage",
+        "text": "Kill her!"
+      },
+      {
+        "speaker": "zayna",
+        "text": "You first."
+      },
+      {
+        "speaker": "narrator",
+        "text": "The three old mages who threw her to the wolves never laugh again."
+      },
+      {
+        "speaker": "narrator",
+        "text": "At the summit, thirty mages wait, with spirits in borrowed shapes and captive girls in iron chains."
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "council_mage",
+        "text": "The Archmage's runaway wife? Chain her with the others, and feed her to the spirits."
+      },
+      {
+        "speaker": "zayna",
+        "text": "I came for my husband. Not you."
+      },
+      {
+        "speaker": "council_mage",
+        "text": "Then you'll die on your knees."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "narrator",
+        "text": "She strokes the emerald ring."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Marid. Wish one."
+      },
+      {
+        "speaker": "marid",
+        "text": "Name it, mistress. Anything."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Take them all. Spare the women, and one man."
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "narrator",
+        "text": "Screams. Then silence. Chains fall, the captives walk free, and one mage kneels, shaking, in the snow."
+      },
+      {
+        "speaker": "council_mage",
+        "text": "He's coming! The Archmage is already climbing!"
+      },
+      {
+        "speaker": "zayna",
+        "text": "Good. Let him climb. I'll be waiting."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Would you have spared even one?"
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Comment SPARE or TAKE for that last mage.",
+    "loop_line": "She takes his stone throne. Two wishes left, and she's no one's stray."
+  },
+  "viewer_question": "Would you have spared even one?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "elder_mage",
+      "text": "Back from the wolves, little stray?",
+      "emotion": "mocking",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": false,
+      "word_count": 6
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "Miss me, old men?",
+      "emotion": "cold",
+      "t_start": 7.0,
+      "t_end": 8.71,
+      "id": 2,
+      "lip_sync": true,
+      "word_count": 4
+    },
+    {
+      "section": "goal",
+      "speaker": "elder_mage",
+      "text": "Kill her!",
+      "emotion": "furious",
+      "t_start": 8.71,
+      "t_end": 9.56,
+      "id": 3,
+      "lip_sync": false,
+      "word_count": 2
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "You first.",
+      "emotion": "cold",
+      "t_start": 9.56,
+      "t_end": 10.42,
+      "id": 4,
+      "lip_sync": true,
+      "word_count": 2
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "The three old mages who threw her to the wolves never laugh again.",
+      "emotion": "",
+      "t_start": 10.42,
+      "t_end": 15.98,
+      "id": 5,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "At the summit, thirty mages wait, with spirits in borrowed shapes and captive girls in iron chains.",
+      "emotion": "",
+      "t_start": 15.98,
+      "t_end": 23.24,
+      "id": 6,
+      "lip_sync": false,
+      "word_count": 17
+    },
+    {
+      "section": "obstacle",
+      "speaker": "council_mage",
+      "text": "The Archmage's runaway wife? Chain her with the others, and feed her to the spirits.",
+      "emotion": "sneering",
+      "t_start": 23.24,
+      "t_end": 29.65,
+      "id": 7,
+      "lip_sync": false,
+      "word_count": 15
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "I came for my husband. Not you.",
+      "emotion": "defiant",
+      "t_start": 29.65,
+      "t_end": 32.65,
+      "id": 8,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "obstacle",
+      "speaker": "council_mage",
+      "text": "Then you'll die on your knees.",
+      "emotion": "laughing",
+      "t_start": 32.65,
+      "t_end": 35.21,
+      "id": 9,
+      "lip_sync": false,
+      "word_count": 6
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "She strokes the emerald ring.",
+      "emotion": "",
+      "t_start": 35.21,
+      "t_end": 37.35,
+      "id": 10,
+      "lip_sync": false,
+      "word_count": 5
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "Marid. Wish one.",
+      "emotion": "commanding",
+      "t_start": 37.35,
+      "t_end": 38.63,
+      "id": 11,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "turn",
+      "speaker": "marid",
+      "text": "Name it, mistress. Anything.",
+      "emotion": "rumbling",
+      "t_start": 38.63,
+      "t_end": 40.34,
+      "id": 12,
+      "lip_sync": true,
+      "word_count": 4
+    },
+    {
+      "section": "turn",
+      "speaker": "zayna",
+      "text": "Take them all. Spare the women, and one man.",
+      "emotion": "commanding",
+      "t_start": 40.34,
+      "t_end": 44.19,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 9
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Screams. Then silence. Chains fall, the captives walk free, and one mage kneels, shaking, in the snow.",
+      "emotion": "",
+      "t_start": 44.19,
+      "t_end": 51.45,
+      "id": 14,
+      "lip_sync": false,
+      "word_count": 17
+    },
+    {
+      "section": "payoff",
+      "speaker": "council_mage",
+      "text": "He's coming! The Archmage is already climbing!",
+      "emotion": "terrified",
+      "t_start": 51.45,
+      "t_end": 54.44,
+      "id": 15,
+      "lip_sync": false,
+      "word_count": 7
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Good. Let him climb. I'll be waiting.",
+      "emotion": "cold",
+      "t_start": 54.44,
+      "t_end": 57.44,
+      "id": 16,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Would you have spared even one?",
+      "emotion": "",
+      "t_start": 57.44,
+      "t_end": 60.0,
+      "id": 17,
+      "lip_sync": false,
+      "word_count": 6
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Comment SPARE or TAKE for that last mage.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 63.24,
+      "id": 18,
+      "lip_sync": false,
+      "word_count": 8
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "She takes his stone throne. Two wishes left, and she's no one's stray.",
+      "emotion": "suspenseful",
+      "t_start": 63.24,
+      "t_end": 68.5,
+      "id": 19,
+      "lip_sync": false,
+      "word_count": 13
+    }
+  ],
+  "spoken_word_count": 151,
+  "events": [
+    "three_torturers_slain",
+    "summit_council_gathering",
+    "wish_one_marid",
+    "captives_freed",
+    "survivor_names_archmage",
+    "takes_stone_throne"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "summit_victor",
+        "location": "mt_sulaym_summit",
+        "wishes_left": 2,
+        "tag": "the ring-bearing sorceress",
+        "goal": "storms her husband's summit",
+        "stakes": "She has {wishes_left} wishes, no allies"
+      }
+    }
+  },
+  "continuity_before": {
+    "lead_status": "pact_bound",
+    "wishes_left": 3,
+    "events_told_count": 20
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "stern",
+          "pose": "walk_stride"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "frost",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "calm",
+          "pose": "stand_cloak"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "fierce",
+          "pose": "ember_wrath"
+        }
+      ],
+      "insert": "emerald_ring"
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "serene",
+          "pose": "throne_calm"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "episode_num": 3,
+  "slug": "arabastan_ep03",
+  "title": "The Emerald Pact",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "THREE COMMANDS. THEN SET HIM FREE.",
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "EMERALD PACT • 3 WISHES",
+  "hud_right_badge": "ARC I • EP 03",
+  "cta_headline": "THREE WISHES. ONE RULE.",
+  "cta_subline": "FREE THE MARID WHEN IT ENDS.",
+  "cta_keyword": "PACT",
+  "source_chapters": [
+    1
+  ],
+  "source_pages": [
+    [
+      31,
+      36
+    ]
+  ],
+  "source_page_range": [
+    31,
+    36
+  ],
+  "cast": [
+    "zayna"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "the self-taught sorceress",
+    "goal": "wants a weapon against her husband",
+    "stakes": "Time is short",
+    "status": "self_taught_adept",
+    "wishes_left": null,
+    "text": "Zayna, the self-taught sorceress, wants a weapon against her husband. Time is short."
+  },
+  "cold_open": "I know who you are.",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "narrator",
+        "text": "In her husband's empty cottage, one ram stays behind."
+      },
+      {
+        "speaker": "zayna",
+        "text": "A talking ram?"
+      },
+      {
+        "speaker": "ram",
+        "text": "Climb Mount Aryan. Power waits there."
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "narrator",
+        "text": "At midnight, a white beard hangs above her face. Zaydoun, the white-robed sage, knows her story."
+      },
+      {
+        "speaker": "zaydoun",
+        "text": "I can make you strong enough to face your husband."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Name your price."
+      },
+      {
+        "speaker": "zaydoun",
+        "text": "Every gift on this mountain costs something."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "narrator",
+        "text": "For one month, he teaches her spells no one remembers."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Then he slides a gold ring with an emerald onto her finger."
+      },
+      {
+        "speaker": "marid",
+        "text": "Three commands, mistress. Then set me free."
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "zaydoun",
+        "text": "Free him after the third, or give the ring to someone worthy."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Then I'll spend them like blood."
+      },
+      {
+        "speaker": "zaydoun",
+        "text": "Never ride to Arbastan without a coven."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Would you spend your first wish on revenge?"
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Comment what your first wish would be.",
+    "loop_line": "Three wishes, one rule, and the last voice she trusted belonged to a ram."
+  },
+  "viewer_question": "Would you spend your first wish on revenge?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "ram",
+      "text": "I know who you are.",
+      "emotion": "whispers",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": true,
+      "word_count": 5
+    },
+    {
+      "section": "opener",
+      "speaker": "narrator",
+      "text": "Zayna, the self-taught sorceress, wants a weapon against her husband. Time is short.",
+      "emotion": "intrigued",
+      "t_start": 2.0,
+      "t_end": 7.0,
+      "id": 2,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "In her husband's empty cottage, one ram stays behind.",
+      "emotion": "",
+      "t_start": 7.0,
+      "t_end": 11.11,
+      "id": 3,
+      "lip_sync": false,
+      "word_count": 9
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "A talking ram?",
+      "emotion": "shocked",
+      "t_start": 11.11,
+      "t_end": 12.48,
+      "id": 4,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "goal",
+      "speaker": "ram",
+      "text": "Climb Mount Aryan. Power waits there.",
+      "emotion": "mysterious",
+      "t_start": 12.48,
+      "t_end": 15.22,
+      "id": 5,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "At midnight, a white beard hangs above her face. Zaydoun, the white-robed sage, knows her story.",
+      "emotion": "",
+      "t_start": 15.22,
+      "t_end": 22.53,
+      "id": 6,
+      "lip_sync": false,
+      "word_count": 16
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zaydoun",
+      "text": "I can make you strong enough to face your husband.",
+      "emotion": "calm",
+      "t_start": 22.53,
+      "t_end": 27.1,
+      "id": 7,
+      "lip_sync": true,
+      "word_count": 10
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "Name your price.",
+      "emotion": "fierce",
+      "t_start": 27.1,
+      "t_end": 28.47,
+      "id": 8,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zaydoun",
+      "text": "Every gift on this mountain costs something.",
+      "emotion": "ominous",
+      "t_start": 28.47,
+      "t_end": 31.67,
+      "id": 9,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "For one month, he teaches her spells no one remembers.",
+      "emotion": "",
+      "t_start": 31.67,
+      "t_end": 36.24,
+      "id": 10,
+      "lip_sync": false,
+      "word_count": 10
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "Then he slides a gold ring with an emerald onto her finger.",
+      "emotion": "",
+      "t_start": 36.24,
+      "t_end": 41.72,
+      "id": 11,
+      "lip_sync": false,
+      "word_count": 12
+    },
+    {
+      "section": "turn",
+      "speaker": "marid",
+      "text": "Three commands, mistress. Then set me free.",
+      "emotion": "rumbling",
+      "t_start": 41.72,
+      "t_end": 44.92,
+      "id": 12,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "payoff",
+      "speaker": "zaydoun",
+      "text": "Free him after the third, or give the ring to someone worthy.",
+      "emotion": "grave",
+      "t_start": 44.92,
+      "t_end": 50.41,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 12
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Then I'll spend them like blood.",
+      "emotion": "fierce",
+      "t_start": 50.41,
+      "t_end": 53.15,
+      "id": 14,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "payoff",
+      "speaker": "zaydoun",
+      "text": "Never ride to Arbastan without a coven.",
+      "emotion": "warning",
+      "t_start": 53.15,
+      "t_end": 56.34,
+      "id": 15,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "Would you spend your first wish on revenge?",
+      "emotion": "",
+      "t_start": 56.34,
+      "t_end": 60.0,
+      "id": 16,
+      "lip_sync": false,
+      "word_count": 8
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Comment what your first wish would be.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 62.83,
+      "id": 17,
+      "lip_sync": false,
+      "word_count": 7
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "Three wishes, one rule, and the last voice she trusted belonged to a ram.",
+      "emotion": "suspenseful",
+      "t_start": 62.83,
+      "t_end": 68.5,
+      "id": 18,
+      "lip_sync": false,
+      "word_count": 14
+    }
+  ],
+  "spoken_word_count": 155,
+  "events": [
+    "speaking_ram",
+    "journey_to_mt_aryan",
+    "sage_of_aryan_offer",
+    "month_of_training",
+    "ring_three_command_law",
+    "coven_warning"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "pact_bound",
+        "location": "mt_aryan",
+        "rings_held": [
+          "emerald_pact_ring"
+        ],
+        "wishes_left": 3,
+        "tag": "the self-taught sorceress",
+        "goal": "wants a weapon against her husband",
+        "stakes": "Time is short"
+      }
+    },
+    "rings": {
+      "emerald_pact_ring": "zayna"
+    }
+  },
+  "continuity_before": {
+    "lead_status": "self_taught_adept",
+    "wishes_left": null,
+    "events_told_count": 14
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "warm",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "shock",
+          "pose": "stand_shock"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "calm",
+          "pose": "stand_beads"
+        }
+      ],
+      "insert": "nine_rings_codex"
+    },
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "mystic",
+          "pose": "raise_emerald_ring"
+        }
+      ],
+      "insert": "emerald_ring"
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "resolve",
+          "pose": "stand_ring"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}

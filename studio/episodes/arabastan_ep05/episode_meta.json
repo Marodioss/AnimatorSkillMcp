@@ -1,0 +1,403 @@
+{
+  "episode_num": 5,
+  "slug": "arabastan_ep05",
+  "title": "The Throne of Ash",
+  "arc_id": "arc1_emerald_oath",
+  "arc_title": "Arc 1: The Emerald Oath",
+  "world_preset": "frost",
+  "hook_headline": "SHE WON WITHOUT A WISH.",
+  "hook_banner": "POV: THE HUSBAND WHO PUSHED YOU OFF A CLIFF IS BACK",
+  "hook_style": "pov",
+  "hook_choices": [],
+  "premise_card": false,
+  "hud_left_label": "TALES OF THE NINE RINGS",
+  "hud_left_value": "THRONE OF ASH • 2 WISHES KEPT",
+  "hud_right_badge": "ARC I • EP 05",
+  "cta_headline": "HIS STAFF IS BROKEN.",
+  "cta_subline": "HIS WARNING IS NOT.",
+  "cta_keyword": "THRONE",
+  "source_chapters": [
+    1,
+    12
+  ],
+  "source_pages": [
+    [
+      39,
+      40
+    ],
+    [
+      253,
+      254
+    ]
+  ],
+  "source_page_range": [
+    39,
+    254
+  ],
+  "cast": [
+    "zayna",
+    "malik"
+  ],
+  "template_windows_sec": {
+    "cold_open": [
+      0.0,
+      2.0
+    ],
+    "opener": [
+      2.0,
+      7.0
+    ],
+    "story": [
+      7.0,
+      60.0
+    ],
+    "cliffhanger": [
+      60.0,
+      70.0
+    ]
+  },
+  "premise": {
+    "lead": "zayna",
+    "name": "Zayna",
+    "tag": "the summit's conqueror",
+    "goal": "waits for her husband",
+    "stakes": "Her ring holds two wishes",
+    "status": "summit_victor",
+    "wishes_left": 2,
+    "text": "Zayna, the summit's conqueror, waits for her husband. Her ring holds two wishes."
+  },
+  "cold_open": "Hello, wife. Comfortable on my throne?",
+  "beats": {
+    "goal": [
+      {
+        "speaker": "zayna",
+        "text": "You pushed me off a cliff, Malik, my own husband."
+      },
+      {
+        "speaker": "malik",
+        "text": "And you climbed back, Zayna, my little stray. With a ring? Two wishes? Use them."
+      },
+      {
+        "speaker": "narrator",
+        "text": "The Grand Archmage raises his black staff. They duel until dawn, frost against black fire, until the snow itself melts."
+      }
+    ],
+    "obstacle": [
+      {
+        "speaker": "malik",
+        "text": "Use the ring! Or die proud!"
+      },
+      {
+        "speaker": "narrator",
+        "text": "Twice she reaches for the ring. Twice she stops."
+      },
+      {
+        "speaker": "zayna",
+        "text": "No wish. I'll do this with my own hands."
+      }
+    ],
+    "turn": [
+      {
+        "speaker": "narrator",
+        "text": "Her frost cuts his face open. The most powerful man on the mountain falls to his knees, bleeding."
+      },
+      {
+        "speaker": "malik",
+        "text": "I still love you. I always did."
+      },
+      {
+        "speaker": "narrator",
+        "text": "Last time, she believed him, and he threw her off a cliff. Would you believe him now?"
+      }
+    ],
+    "payoff": [
+      {
+        "speaker": "zayna",
+        "text": "Not this time."
+      },
+      {
+        "speaker": "narrator",
+        "text": "She snaps his black staff. His power drains into the snow like smoke."
+      },
+      {
+        "speaker": "malik",
+        "text": "You won't survive the dunes alone."
+      },
+      {
+        "speaker": "zayna",
+        "text": "Watch me."
+      }
+    ]
+  },
+  "cliffhanger": {
+    "cta": "Comment what Malik deserves next.",
+    "loop_line": "She leaves him on his own throne, powerless, at the edge of a cliff."
+  },
+  "viewer_question": "Would you believe him now?",
+  "narration": [
+    {
+      "section": "cold_open",
+      "speaker": "malik",
+      "text": "Hello, wife. Comfortable on my throne?",
+      "emotion": "mocking",
+      "t_start": 0.0,
+      "t_end": 2.0,
+      "id": 1,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "goal",
+      "speaker": "zayna",
+      "text": "You pushed me off a cliff, Malik, my own husband.",
+      "emotion": "cold",
+      "t_start": 7.0,
+      "t_end": 10.93,
+      "id": 2,
+      "lip_sync": true,
+      "word_count": 10
+    },
+    {
+      "section": "goal",
+      "speaker": "malik",
+      "text": "And you climbed back, Zayna, my little stray. With a ring? Two wishes? Use them.",
+      "emotion": "mocking",
+      "t_start": 10.93,
+      "t_end": 16.81,
+      "id": 3,
+      "lip_sync": true,
+      "word_count": 15
+    },
+    {
+      "section": "goal",
+      "speaker": "narrator",
+      "text": "The Grand Archmage raises his black staff. They duel until dawn, frost against black fire, until the snow itself melts.",
+      "emotion": "",
+      "t_start": 16.81,
+      "t_end": 24.67,
+      "id": 4,
+      "lip_sync": false,
+      "word_count": 20
+    },
+    {
+      "section": "obstacle",
+      "speaker": "malik",
+      "text": "Use the ring! Or die proud!",
+      "emotion": "furious",
+      "t_start": 24.67,
+      "t_end": 27.02,
+      "id": 5,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "obstacle",
+      "speaker": "narrator",
+      "text": "Twice she reaches for the ring. Twice she stops.",
+      "emotion": "",
+      "t_start": 27.02,
+      "t_end": 30.56,
+      "id": 6,
+      "lip_sync": false,
+      "word_count": 9
+    },
+    {
+      "section": "obstacle",
+      "speaker": "zayna",
+      "text": "No wish. I'll do this with my own hands.",
+      "emotion": "fierce",
+      "t_start": 30.56,
+      "t_end": 34.09,
+      "id": 7,
+      "lip_sync": true,
+      "word_count": 9
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "Her frost cuts his face open. The most powerful man on the mountain falls to his knees, bleeding.",
+      "emotion": "",
+      "t_start": 34.09,
+      "t_end": 41.16,
+      "id": 8,
+      "lip_sync": false,
+      "word_count": 18
+    },
+    {
+      "section": "turn",
+      "speaker": "malik",
+      "text": "I still love you. I always did.",
+      "emotion": "pleading",
+      "t_start": 41.16,
+      "t_end": 43.9,
+      "id": 9,
+      "lip_sync": true,
+      "word_count": 7
+    },
+    {
+      "section": "turn",
+      "speaker": "narrator",
+      "text": "Last time, she believed him, and he threw her off a cliff. Would you believe him now?",
+      "emotion": "",
+      "t_start": 43.9,
+      "t_end": 50.58,
+      "id": 10,
+      "lip_sync": false,
+      "word_count": 17
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Not this time.",
+      "emotion": "cold",
+      "t_start": 50.58,
+      "t_end": 51.76,
+      "id": 11,
+      "lip_sync": true,
+      "word_count": 3
+    },
+    {
+      "section": "payoff",
+      "speaker": "narrator",
+      "text": "She snaps his black staff. His power drains into the snow like smoke.",
+      "emotion": "",
+      "t_start": 51.76,
+      "t_end": 56.86,
+      "id": 12,
+      "lip_sync": false,
+      "word_count": 13
+    },
+    {
+      "section": "payoff",
+      "speaker": "malik",
+      "text": "You won't survive the dunes alone.",
+      "emotion": "bitter",
+      "t_start": 56.86,
+      "t_end": 59.21,
+      "id": 13,
+      "lip_sync": true,
+      "word_count": 6
+    },
+    {
+      "section": "payoff",
+      "speaker": "zayna",
+      "text": "Watch me.",
+      "emotion": "cold",
+      "t_start": 59.21,
+      "t_end": 60.0,
+      "id": 14,
+      "lip_sync": true,
+      "word_count": 2
+    },
+    {
+      "section": "cta",
+      "speaker": "narrator",
+      "text": "Comment what Malik deserves next.",
+      "emotion": "warm",
+      "t_start": 60.0,
+      "t_end": 62.24,
+      "id": 15,
+      "lip_sync": false,
+      "word_count": 5
+    },
+    {
+      "section": "loop",
+      "speaker": "narrator",
+      "text": "She leaves him on his own throne, powerless, at the edge of a cliff.",
+      "emotion": "suspenseful",
+      "t_start": 62.24,
+      "t_end": 68.5,
+      "id": 16,
+      "lip_sync": false,
+      "word_count": 14
+    }
+  ],
+  "spoken_word_count": 160,
+  "events": [
+    "malik_returns_to_summit",
+    "dawn_duel",
+    "zayna_refuses_wish",
+    "malik_pleads_love",
+    "malik_staff_broken"
+  ],
+  "state_delta": {
+    "characters": {
+      "zayna": {
+        "status": "throne_victor",
+        "location": "mt_sulaym_summit",
+        "tag": "the summit's conqueror",
+        "goal": "waits for her husband",
+        "stakes": "Her ring holds {wishes_left} wishes"
+      },
+      "malik": {
+        "status": "powerless",
+        "location": "mt_sulaym_summit"
+      }
+    }
+  },
+  "continuity_before": {
+    "lead_status": "summit_victor",
+    "wishes_left": 2,
+    "events_told_count": 26
+  },
+  "shot_beats": [
+    {
+      "world": "frost",
+      "light": "mystic",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "calm",
+          "pose": "throne_calm"
+        }
+      ],
+      "insert": null
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "fierce",
+          "pose": "duel_cast_emerald"
+        },
+        {
+          "id": "malik",
+          "expr": "fierce",
+          "pose": "duel_cast_crimson"
+        }
+      ],
+      "insert": "macro_clash_impact"
+    },
+    {
+      "world": "frost",
+      "light": "alert",
+      "actors": [
+        {
+          "id": "malik",
+          "expr": "sorrow",
+          "pose": "kneel_defeated"
+        },
+        {
+          "id": "zayna",
+          "expr": "stern",
+          "pose": "stand_command"
+        }
+      ],
+      "insert": "macro_ring_restraint"
+    },
+    {
+      "world": "frost",
+      "light": "frost",
+      "actors": [
+        {
+          "id": "zayna",
+          "expr": "resolve",
+          "pose": "cliff_overlook_back"
+        }
+      ],
+      "insert": null
+    }
+  ]
+}
